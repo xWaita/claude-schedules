@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Claude Schedules</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<style>
+:root {
+  --bg: #f3f5f8; --surface: #ffffff; --ink: #121a24; --ink-2: #44505e; --muted: #74808e; --rule: #dbe1e8;
+  --band: #121a24; --band-ink: #eef2f6; --band-muted: #9aa7b6; --accent: #3448c5;
+  --font-display: "Archivo Narrow", "Arial Narrow", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e131a; --surface: #141a21; --ink: #e8edf2; --ink-2: #b4bfcb; --muted: #8492a2; --rule: #263140;
+    --band: #070a0e; --accent: #8c9bff; color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1rem/1.55 var(--font-body); }
+a { color: var(--accent); text-underline-offset: 2px; }
+.wrap {
+  max-width: 1120px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+header { background: var(--band); color: var(--band-ink); }
+header .wrap { padding-block: 28px 24px; }
+h1 { margin: 0; font: 700 1.125rem/1 var(--font-display); letter-spacing: 0.14em; text-transform: uppercase; }
+header p { margin: 8px 0 0; color: var(--band-muted); font-size: 0.875rem; }
+main { padding-block: 28px; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+.card {
+  background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 6px;
+  padding: 18px 20px; min-width: 0;
+}
+.card h2 { margin: 0; font: 700 1.5rem/1.1 var(--font-display); }
+.card h2 a { color: inherit; text-decoration: none; }
+.card h2 a:hover { color: var(--accent); }
+.cadence { margin: 4px 0 10px; font: 500 0.75rem/1.4 var(--font-data); color: var(--muted); }
+.desc { margin: 0 0 12px; color: var(--ink-2); }
+.more { display: inline-block; font-weight: 600; }
+footer .wrap { padding-block: 8px 32px; color: var(--muted); font-size: 0.75rem; }
+@media (max-width: 720px) { main { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Claude Schedules</h1>
+    <p>Pages written by scheduled Claude Code cloud runs.</p>
+  </div>
+</header>
+<main class="wrap">
+  <article class="card">
+    <h2><a href="market-wrap/">Market Wrap</a></h2>
+    <p class="cadence">Sun–Fri · 17:30 New York</p>
+    <p class="desc">Global cross-asset wrap after the US close: dashboard, drivers, week-ahead calendar and an outlook with scored calls.</p>
+    <a class="more" href="market-wrap/">All wraps →</a>
+  </article>
+</main>
+<footer>
+  <div class="wrap">Not investment advice.</div>
+</footer>
+</body>
+</html>

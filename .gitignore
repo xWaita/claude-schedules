@@ -1,0 +1,17 @@
+__pycache__/
+.ruff_cache/
+
+# Generated binaries never enter version control (see CLAUDE.md); hand-made shared assets live in <schedule>/assets/.
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.pdf
+*.zip
+*.gz
+*.tar
+*.parquet
+*.sqlite
+*.db
+!/*/assets/**
