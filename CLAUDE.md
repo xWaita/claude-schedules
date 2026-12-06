@@ -31,4 +31,4 @@ Manage them at https://claude.ai/code/routines, where each routine is named afte
 1. Invoke the `market-wrap` skill with base dir `market-wrap`. It writes `market-wrap/wraps/<date>/` and rebuilds the archive page `market-wrap/index.html`.
 2. If the skill failed or `render` never succeeded, commit nothing and end with the error.
 3. `git add market-wrap && git commit -m "market-wrap: <date>"`, then `git pull --rebase origin main && git push origin main`. If the push is rejected, repeat the pull and push once.
-4. End with the skill's report, the pushed commit's SHA, and the wrap's published URL: `https://xwaita.github.io/claude-schedules/market-wrap/wraps/<date>/`. Pages deploys about a minute after the push, so the URL can 404 briefly.
+4. End with the skill's report as the summary, then the pushed commit's SHA. The very last line is the wrap's published URL alone: `https://xwaita.github.io/claude-schedules/market-wrap/wraps/<date>/`. Pages deploys about a minute after the push, so the URL can 404 briefly.
