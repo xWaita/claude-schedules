@@ -1,0 +1,955 @@
+{
+ "date": "2026-12-06",
+ "rows": [
+  {
+   "id": "fxs:5d3f462a-9cb4-4d51-8d21-8c1743073721",
+   "date": "2026-12-07",
+   "time_utc": "07:00",
+   "region": "DE",
+   "event": "Factory Orders n.s.a. (YoY)",
+   "consensus": "",
+   "prior": "3.3%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:ad4a13d3-f533-43ea-acf0-6fa0d87b59b8",
+   "date": "2026-12-07",
+   "time_utc": "07:00",
+   "region": "DE",
+   "event": "Factory Orders s.a. (MoM)",
+   "consensus": "1.0%",
+   "prior": "4.4%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:7c7ddda6-bf09-4e0f-8ad7-dba9b7f94768",
+   "date": "2026-12-07",
+   "time_utc": "09:15",
+   "region": "UK",
+   "event": "BoE's Governor Bailey speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:27200c1d-9996-4172-826c-91e73f95de4f",
+   "date": "2026-12-07",
+   "time_utc": "09:30",
+   "region": "EZ",
+   "event": "Sentix Investor Confidence",
+   "consensus": "",
+   "prior": "2.4",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:db076a7c-7501-446d-858f-796fda3dde6d",
+   "date": "2026-12-07",
+   "time_utc": "10:00",
+   "region": "EZ",
+   "event": "Employment Change (QoQ)",
+   "consensus": "0.0%",
+   "prior": "0.0%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:6d89c89f-4cbb-49df-869d-bbb6814b2d55",
+   "date": "2026-12-07",
+   "time_utc": "10:00",
+   "region": "EZ",
+   "event": "Gross Domestic Product s.a. (QoQ)",
+   "consensus": "0.4%",
+   "prior": "0.4%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:a24055a4-860f-40fa-923e-e9c1984b34f9",
+   "date": "2026-12-07",
+   "time_utc": "10:00",
+   "region": "EZ",
+   "event": "Gross Domestic Product s.a. (YoY)",
+   "consensus": "1.3%",
+   "prior": "1.3%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:7ed626d8-f79e-40a7-ac68-207768e238fb",
+   "date": "2026-12-07",
+   "time_utc": "10:30",
+   "region": "UK",
+   "event": "BoE's Breeden speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:27e70306-9b69-48b2-983d-240d014fd8dc",
+   "date": "2026-12-07",
+   "time_utc": "11:30",
+   "region": "UK",
+   "event": "BoE's Ramsden speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:68274342-5ddb-4262-ade1-b53dce8c682b",
+   "date": "2026-12-07",
+   "time_utc": "18:00",
+   "region": "US",
+   "event": "3-Year Note Auction",
+   "consensus": "",
+   "prior": "4.627%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:c9d5af20-0824-4590-b1f2-8ab23241ed67",
+   "date": "2026-12-07",
+   "time_utc": "23:30",
+   "region": "JP",
+   "event": "Labor Cash Earnings (YoY)",
+   "consensus": "3.8%",
+   "prior": "4.6%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:7ef69a70-24bb-4498-aa26-5ce05fe53e3a",
+   "date": "2026-12-07",
+   "time_utc": "23:50",
+   "region": "JP",
+   "event": "Current Account n.s.a.",
+   "consensus": "\u00a52769.0",
+   "prior": "\u00a52372.0",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:1541d767-5d09-46fa-a80f-b6f33a7cd1a4",
+   "date": "2026-12-07",
+   "time_utc": "23:50",
+   "region": "JP",
+   "event": "Gross Domestic Product (QoQ)",
+   "consensus": "0.0%",
+   "prior": "0.0%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:40e118e1-20b4-4468-ac7c-d14cc6ef7002",
+   "date": "2026-12-07",
+   "time_utc": "23:50",
+   "region": "JP",
+   "event": "Gross Domestic Product Annualized",
+   "consensus": "\u22120.1%",
+   "prior": "\u22120.1%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:4981b6df-c407-45e0-9690-6805534697e0",
+   "date": "2026-12-07",
+   "time_utc": "23:50",
+   "region": "JP",
+   "event": "Gross Domestic Product Deflator (YoY)",
+   "consensus": "2.4%",
+   "prior": "2.4%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:f4ebc9bc-a372-436c-802d-3cecd0569c30",
+   "date": "2026-12-08",
+   "time_utc": "00:01",
+   "region": "UK",
+   "event": "BRC Like-For-Like Retail Sales (YoY)",
+   "consensus": "1.3%",
+   "prior": "1.1%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:4ef0982c-cd7d-4881-8284-23a1599c9392",
+   "date": "2026-12-08",
+   "time_utc": "03:00",
+   "region": "CN",
+   "event": "Exports (YoY)",
+   "consensus": "",
+   "prior": "35.2%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:c8f5bc5f-35ef-4c8f-8a1c-abff4d77d1a7",
+   "date": "2026-12-08",
+   "time_utc": "03:00",
+   "region": "CN",
+   "event": "Exports (YoY) CNY",
+   "consensus": "",
+   "prior": "28.7%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:3b97d20c-ab3b-4f2e-9d0f-874614f17b9e",
+   "date": "2026-12-08",
+   "time_utc": "03:00",
+   "region": "CN",
+   "event": "Imports (YoY)",
+   "consensus": "",
+   "prior": "41.6%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:2a1b2663-83a4-4b20-be25-df110bb234da",
+   "date": "2026-12-08",
+   "time_utc": "03:00",
+   "region": "CN",
+   "event": "Imports (YoY) CNY",
+   "consensus": "",
+   "prior": "34.7%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:caf96b47-58ad-4447-8fa9-87476c1efceb",
+   "date": "2026-12-08",
+   "time_utc": "03:00",
+   "region": "CN",
+   "event": "Trade Balance CNY",
+   "consensus": "",
+   "prior": "712.78",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:7c36e370-26ba-473d-ad3b-ac7a5852883a",
+   "date": "2026-12-08",
+   "time_utc": "03:00",
+   "region": "CN",
+   "event": "Trade Balance USD",
+   "consensus": "$122.0",
+   "prior": "$105.28",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:3b83018e-e187-4ceb-adb6-f73ac6c19498",
+   "date": "2026-12-08",
+   "time_utc": "03:00",
+   "region": "ID",
+   "event": "Consumer Confidence",
+   "consensus": "",
+   "prior": "119.9",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:ea4d4c31-f535-4dce-983b-4f0362089c00",
+   "date": "2026-12-08",
+   "time_utc": "03:30",
+   "region": "AU",
+   "event": "RBA Interest Rate Decision",
+   "consensus": "4.85%",
+   "prior": "4.85%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:23f13ea9-087f-4d7e-9127-452eaee84daa",
+   "date": "2026-12-08",
+   "time_utc": "03:30",
+   "region": "AU",
+   "event": "RBA Monetary Policy Statement",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:72dd0db9-b19b-4228-a224-0a9d4ed99a3c",
+   "date": "2026-12-08",
+   "time_utc": "03:30",
+   "region": "AU",
+   "event": "RBA Rate Statement",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:c5a2c7fe-a12b-42bc-ac46-a7e71caea7ab",
+   "date": "2026-12-08",
+   "time_utc": "04:30",
+   "region": "AU",
+   "event": "RBA Press Conference",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:cd50d25b-70f6-402c-8a83-7453a73080f5",
+   "date": "2026-12-08",
+   "time_utc": "07:00",
+   "region": "DE",
+   "event": "Industrial Production n.s.a. w.d.a. (YoY)",
+   "consensus": "",
+   "prior": "0.4%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:94a42ce5-52c9-410b-abfd-2715b9f67488",
+   "date": "2026-12-08",
+   "time_utc": "07:00",
+   "region": "DE",
+   "event": "Industrial Production s.a. (MoM)",
+   "consensus": "0.2%",
+   "prior": "0.7%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:16970454-1bc7-4a3d-9ff7-39e559f9a5c5",
+   "date": "2026-12-08",
+   "time_utc": "10:30",
+   "region": "UK",
+   "event": "10-y Bond Auction",
+   "consensus": "",
+   "prior": "5.418%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:9e1b8daa-8791-4cbf-a0cb-5943d9b4d58f",
+   "date": "2026-12-08",
+   "time_utc": "13:15",
+   "region": "US",
+   "event": "ADP Employment Change 4-week average",
+   "consensus": "",
+   "prior": "21.0",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:e893c262-adfd-44cc-b11b-5848b55b4f4f",
+   "date": "2026-12-08",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Nonfarm Productivity",
+   "consensus": "",
+   "prior": "3.6%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:ce4cf7f1-8a42-4559-bb1e-5af9214da5ff",
+   "date": "2026-12-08",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Unit Labor Costs",
+   "consensus": "",
+   "prior": "\u22120.7%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:07139a1f-47ee-4fd4-83f6-e40e65d9e87a",
+   "date": "2026-12-08",
+   "time_utc": "18:00",
+   "region": "US",
+   "event": "10-Year Note Auction",
+   "consensus": "",
+   "prior": "5.02%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:bf33e13c-eb58-440b-8cb0-2f0e2b96d10f",
+   "date": "2026-12-08",
+   "time_utc": "23:00",
+   "region": "KR",
+   "event": "Gross Domestic Product Growth (QoQ)",
+   "consensus": "1.0%",
+   "prior": "1.0%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:38af29be-e910-467a-8696-eb2bcf265c2f",
+   "date": "2026-12-09",
+   "time_utc": "01:00",
+   "region": "NZ",
+   "event": "RBNZ Interest Rate Decision",
+   "consensus": "3.0%",
+   "prior": "2.75%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:78234ab9-639b-4eaa-abe9-276ffdaa5d13",
+   "date": "2026-12-09",
+   "time_utc": "01:00",
+   "region": "NZ",
+   "event": "RBNZ Monetary Policy Review",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:2c9912b5-d057-4034-a07d-8a4fd8f3052e",
+   "date": "2026-12-09",
+   "time_utc": "01:30",
+   "region": "CN",
+   "event": "Consumer Price Index (MoM)",
+   "consensus": "\u22120.2%",
+   "prior": "0.0%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:bad17b15-08fb-473a-9dfd-2efa6cb93319",
+   "date": "2026-12-09",
+   "time_utc": "01:30",
+   "region": "CN",
+   "event": "Consumer Price Index (YoY)",
+   "consensus": "0.6%",
+   "prior": "0.7%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:9fbd4268-4edf-4298-a982-4c790df33fb8",
+   "date": "2026-12-09",
+   "time_utc": "01:30",
+   "region": "CN",
+   "event": "Producer Price Index (YoY)",
+   "consensus": "5.2%",
+   "prior": "5.7%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:7dbf4d77-2a1b-498c-9d33-c65948e09a90",
+   "date": "2026-12-09",
+   "time_utc": "02:00",
+   "region": "NZ",
+   "event": "RBNZ Press Conference",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:1e484a7b-8f0f-4e47-bf0f-417ec7de19e6",
+   "date": "2026-12-09",
+   "time_utc": "07:00",
+   "region": "DE",
+   "event": "Trade Balance s.a.",
+   "consensus": "\u20ac17.2",
+   "prior": "\u20ac15.6",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:2cdcfad8-b308-4800-a35d-b9a75ef8d9ce",
+   "date": "2026-12-09",
+   "time_utc": "09:10",
+   "region": "EZ",
+   "event": "ECB's President Lagarde speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:a1fcd012-893a-4e7e-9ad7-9bd68a4f2184",
+   "date": "2026-12-09",
+   "time_utc": "12:00",
+   "region": "MX",
+   "event": "Headline Inflation",
+   "consensus": "",
+   "prior": "0.65%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:0347ad38-fdb2-4956-a7ff-41c758f9105c",
+   "date": "2026-12-09",
+   "time_utc": "12:55",
+   "region": "EZ",
+   "event": "ECB's Lane speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:2fe660b2-f71f-43c9-ba87-73b65b8f5d0f",
+   "date": "2026-12-09",
+   "time_utc": "14:30",
+   "region": "EZ",
+   "event": "ECB's Sleijpen speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:d7d14404-e3b9-42b7-8924-39a570b78a34",
+   "date": "2026-12-09",
+   "time_utc": "14:45",
+   "region": "CA",
+   "event": "BoC Interest Rate Decision",
+   "consensus": "2.75%",
+   "prior": "2.5%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:17b71778-d51e-470d-9072-ed973720c8aa",
+   "date": "2026-12-09",
+   "time_utc": "14:45",
+   "region": "CA",
+   "event": "BoC Monetary Policy Statement",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:a70b02a4-9025-42e2-94ae-7e4966d64ad7",
+   "date": "2026-12-09",
+   "time_utc": "15:00",
+   "region": "US",
+   "event": "Existing Home Sales Change (MoM)",
+   "consensus": "",
+   "prior": "\u22125.5%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:51b3da2e-9b11-492b-95a2-5d0d90d966b7",
+   "date": "2026-12-09",
+   "time_utc": "15:30",
+   "region": "CA",
+   "event": "BoC Press Conference",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:f445a517-993a-4206-8135-717c7c859dc2",
+   "date": "2026-12-09",
+   "time_utc": "18:00",
+   "region": "EZ",
+   "event": "ECB's Elderson speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:d142a5bd-a02b-40d2-ad06-45387bc5543a",
+   "date": "2026-12-09",
+   "time_utc": "18:00",
+   "region": "EZ",
+   "event": "ECB's Nagel speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:0f5a2e3a-6db9-4a82-9624-600da78dde70",
+   "date": "2026-12-09",
+   "time_utc": "19:00",
+   "region": "US",
+   "event": "Fed Interest Rate Decision",
+   "consensus": "4.25%",
+   "prior": "4.0%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:aaa8dbe3-191c-4112-bc06-658211f04879",
+   "date": "2026-12-09",
+   "time_utc": "19:00",
+   "region": "US",
+   "event": "Fed Monetary Policy Statement",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:ac41acfc-a738-4066-bd15-2dd1cee91dd8",
+   "date": "2026-12-09",
+   "time_utc": "19:00",
+   "region": "US",
+   "event": "FOMC Economic Projections",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:e471c5ef-8293-4620-b51b-9fe162df8f24",
+   "date": "2026-12-09",
+   "time_utc": "19:00",
+   "region": "US",
+   "event": "Interest Rate Projections - 1st year",
+   "consensus": "",
+   "prior": "4.1%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:3f5cb5b3-0104-4f40-9451-d4661b345909",
+   "date": "2026-12-09",
+   "time_utc": "19:00",
+   "region": "US",
+   "event": "Interest Rate Projections - 2nd year",
+   "consensus": "",
+   "prior": "3.9%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:ad96a1c8-4113-44a8-8d36-8af7892237c7",
+   "date": "2026-12-09",
+   "time_utc": "19:00",
+   "region": "US",
+   "event": "Interest Rate Projections - 3rd year",
+   "consensus": "",
+   "prior": "3.6%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:891d5b3c-32cd-4cab-a2f8-b9401a40f048",
+   "date": "2026-12-09",
+   "time_utc": "19:00",
+   "region": "US",
+   "event": "Interest Rate Projections - Current",
+   "consensus": "",
+   "prior": "4.1%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:c8a61f38-7d2a-40f7-b80e-bdfb9989d953",
+   "date": "2026-12-09",
+   "time_utc": "19:00",
+   "region": "US",
+   "event": "Interest Rate Projections - Longer",
+   "consensus": "",
+   "prior": "3.2%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:e65f5992-b1d8-42a2-8660-e6d84ae40eec",
+   "date": "2026-12-09",
+   "time_utc": "19:30",
+   "region": "US",
+   "event": "FOMC Press Conference",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:1c69fe1f-3c96-4c4c-86cc-52055b644927",
+   "date": "2026-12-09",
+   "time_utc": "21:00",
+   "region": "BR",
+   "event": "Interest Rate Decision",
+   "consensus": "",
+   "prior": "13.75%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:36b639e7-0f6a-469e-9ec2-09e93c390ecf",
+   "date": "2026-12-10",
+   "time_utc": "00:00",
+   "region": "AU",
+   "event": "Consumer Inflation Expectations",
+   "consensus": "",
+   "prior": "5.3%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:3b7cd01c-22a5-43f0-87d5-5f168db0f5db",
+   "date": "2026-12-10",
+   "time_utc": "07:00",
+   "region": "DE",
+   "event": "Harmonized Index of Consumer Prices (MoM)",
+   "consensus": "\u22120.6%",
+   "prior": "\u22120.6%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:daea703a-7c66-4bd1-846c-b3283b9c5f6b",
+   "date": "2026-12-10",
+   "time_utc": "07:00",
+   "region": "DE",
+   "event": "Harmonized Index of Consumer Prices (YoY)",
+   "consensus": "2.7%",
+   "prior": "2.7%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:29b4b04e-4684-402e-8fd6-ebf689bf51c5",
+   "date": "2026-12-10",
+   "time_utc": "08:30",
+   "region": "CH",
+   "event": "SNB Interest Rate Decision",
+   "consensus": "0.0%",
+   "prior": "0.0%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:edc24fc6-02ef-4215-bfff-69fdf24e7c44",
+   "date": "2026-12-10",
+   "time_utc": "08:30",
+   "region": "CH",
+   "event": "SNB Monetary Policy Assessment",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:f3d8f8f2-c4e7-4083-b125-5c18a61ea2ca",
+   "date": "2026-12-10",
+   "time_utc": "09:00",
+   "region": "CH",
+   "event": "SNB Press Conference",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:7b03a2b6-3239-45a7-b9c0-b92e71c1619f",
+   "date": "2026-12-10",
+   "time_utc": "09:40",
+   "region": "ES",
+   "event": "3-y Bond Auction",
+   "consensus": "",
+   "prior": "3.313%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:cb8fbf85-c2f5-40eb-aafa-11d52c0c3ef0",
+   "date": "2026-12-10",
+   "time_utc": "09:40",
+   "region": "ES",
+   "event": "5-y Bond Auction",
+   "consensus": "",
+   "prior": "3.475%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:022138ca-a232-48f6-b998-25989d273757",
+   "date": "2026-12-10",
+   "time_utc": "11:00",
+   "region": "TR",
+   "event": "CBRT Interest Rate Decision",
+   "consensus": "36.0%",
+   "prior": "36.0%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:f48d1081-4638-4349-838c-2c331fffef8f",
+   "date": "2026-12-10",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Consumer Price Index (MoM)",
+   "consensus": "0.0%",
+   "prior": "0.4%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:d66ce668-ef72-48d4-a230-a91c1eb8e758",
+   "date": "2026-12-10",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Consumer Price Index (YoY)",
+   "consensus": "3.7%",
+   "prior": "3.7%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:d7957d51-b4f6-40da-b91a-51c273ac6ae2",
+   "date": "2026-12-10",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Consumer Price Index ex Food & Energy (MoM)",
+   "consensus": "0.2%",
+   "prior": "0.3%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:5e9d6b21-a7fd-47a4-b0eb-5b99d98deba8",
+   "date": "2026-12-10",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Consumer Price Index ex Food & Energy (YoY)",
+   "consensus": "2.9%",
+   "prior": "2.6%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:582021b2-95d8-4ee5-8acc-e1a0b5b69c7b",
+   "date": "2026-12-10",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Initial Jobless Claims",
+   "consensus": "189.0",
+   "prior": "181.0",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:1cd62e99-5a9c-4633-933a-e972d5108087",
+   "date": "2026-12-10",
+   "time_utc": "14:00",
+   "region": "EZ",
+   "event": "ECB's Elderson speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:345c35da-3ad3-422d-9120-53d9defc15f0",
+   "date": "2026-12-10",
+   "time_utc": "18:00",
+   "region": "US",
+   "event": "30-Year Bond Auction",
+   "consensus": "",
+   "prior": "5.441%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:1367429f-f532-4d38-a69f-5e3971ef9fe6",
+   "date": "2026-12-10",
+   "time_utc": "19:00",
+   "region": "US",
+   "event": "Monthly Budget Statement",
+   "consensus": "",
+   "prior": "$\u2212404.1",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:71858387-b4d8-4e58-8498-054965336d0f",
+   "date": "2026-12-10",
+   "time_utc": "21:30",
+   "region": "NZ",
+   "event": "Business NZ PMI",
+   "consensus": "",
+   "prior": "54.9",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:d221af64-88c0-484b-b454-f5668ad58e1a",
+   "date": "2026-12-11",
+   "time_utc": "07:00",
+   "region": "UK",
+   "event": "Gross Domestic Product (MoM)",
+   "consensus": "0.1%",
+   "prior": "0.2%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:dbd9fc56-6591-4400-b5e9-053e0a9508da",
+   "date": "2026-12-11",
+   "time_utc": "07:00",
+   "region": "UK",
+   "event": "Industrial Production (MoM)",
+   "consensus": "\u22120.1%",
+   "prior": "0.3%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:f422f284-baf6-4021-9631-73b937575109",
+   "date": "2026-12-11",
+   "time_utc": "07:00",
+   "region": "UK",
+   "event": "Manufacturing Production (MoM)",
+   "consensus": "\u22120.1%",
+   "prior": "0.7%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:09ea5fe4-cbb2-4b23-89ee-33ed2e889ee9",
+   "date": "2026-12-11",
+   "time_utc": "07:45",
+   "region": "FR",
+   "event": "Consumer Price Index (EU norm) (YoY)",
+   "consensus": "3.2%",
+   "prior": "3.2%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:20ae2c40-b7f2-40d2-b051-944798e35f5a",
+   "date": "2026-12-11",
+   "time_utc": "09:30",
+   "region": "UK",
+   "event": "Consumer Inflation Expectations",
+   "consensus": "",
+   "prior": "3.2%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:066586c1-055d-4ded-8c19-29758fc1eb52",
+   "date": "2026-12-11",
+   "time_utc": "10:15",
+   "region": "EZ",
+   "event": "ECB's Cipollone speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:db284d29-eb22-4d16-91ba-a96afcb2bce8",
+   "date": "2026-12-11",
+   "time_utc": "14:00",
+   "region": "EZ",
+   "event": "ECB's Panetta speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:a4ead147-7050-40ca-af72-c0aef3ea80bf",
+   "date": "2026-12-11",
+   "time_utc": "14:40",
+   "region": "US",
+   "event": "Fed's Goolsbee speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:b1cb9d50-4008-4d52-b12f-b8af2c5f6976",
+   "date": "2026-12-11",
+   "time_utc": "19:00",
+   "region": "US",
+   "event": "Fed's Waller speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:187d3cdb-d7b3-4584-8bf2-d8fefbcddfca",
+   "date": "2026-12-11",
+   "time_utc": "19:15",
+   "region": "US",
+   "event": "Fed's Cook speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:b6c03ace-2203-45cb-8f8b-66004810fa3f",
+   "date": "2026-12-11",
+   "time_utc": "",
+   "region": "EZ",
+   "event": "Eurogroup Meeting",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:003eda31-80c9-4999-b0ee-a2e0a28f3d8c",
+   "date": "2026-12-13",
+   "time_utc": "21:30",
+   "region": "NZ",
+   "event": "Business NZ PSI",
+   "consensus": "",
+   "prior": "51.7",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:b37be552-c38d-401d-af80-9292ca0c5246",
+   "date": "2026-12-13",
+   "time_utc": "23:50",
+   "region": "JP",
+   "event": "Tankan Large All Industry Capex",
+   "consensus": "",
+   "prior": "11.3%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:5907dc02-8cc2-4974-bddd-a24269092fbb",
+   "date": "2026-12-13",
+   "time_utc": "23:50",
+   "region": "JP",
+   "event": "Tankan Large Manufacturing Index",
+   "consensus": "",
+   "prior": "24.0",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:9542d861-edec-4067-ba8e-d432b6581469",
+   "date": "2026-12-13",
+   "time_utc": "23:50",
+   "region": "JP",
+   "event": "Tankan Large Manufacturing Outlook",
+   "consensus": "",
+   "prior": "21.0",
+   "importance": "medium"
+  }
+ ]
+}
