@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-08",
+  "edition": "weekday",
+  "headline": "Software-led bounce lifts Wall Street and cools the VIX on the eve of the Fed",
+  "dek": "The Nasdaq 100 rose 0.90% and the VIX fell 6.15% to 21.83 as Monday's AI selloff paused, while Europe slipped for a third day and the RBA held at 4.85%. A 25bp Fed hike, Broadcom's results and US CPI all land in the next 42 hours.",
+  "takeaways": [
+    "<b>Nasdaq 100 +0.90%, S&amp;P 500 +0.48%</b>: a rebound led by software stocks (Yahoo Finance) after Monday's Nvidia- and Tesla-led drop. Nvidia ended just below flat (Yahoo live blog), with its delayed 10-Q due Wednesday. The Russell 2000 fell 0.32% as homebuilders slid after Toll Brothers' results.",
+    "<b>VIX −6.15% to 21.83</b>: implied vol eased from Monday's 23.26 even with three event risks ahead. Traders see a 25bp hike to 4.00–4.25% on Wednesday as more than fully priced (investingLive).",
+    "<b>STOXX Europe 600 −0.27%</b>: a third straight loss on pre-Fed caution, led by ThyssenKrupp (about −11%, on a weaker cash-flow forecast) and Moonpig (−19%, on a half-year miss).",
+    "<b>AUD/USD −0.11% to 0.6579</b>: the RBA held at 4.85% by a unanimous vote, down from a 6–3 split in November. It kept a hawkish tone with no cut signal, but its forecast of rising unemployment capped the aussie.",
+    "<b>Brent +0.92% to $90.72, US natural gas +3.45%</b>: crude recovered part of Monday's −2.39%, but no wire gave a cause. Brent sits $1.28 under the $92 line our weekly call watches."
+  ],
+  "sections": [
+    {
+      "id": "equities",
+      "title": "Equities",
+      "body_html": "<p>US stocks recovered part of Monday's AI-led selloff. The Nasdaq 100 rose 0.90% to 26,691.38, the S&amp;P 500 0.48% to 7,257.08 and the Dow 0.63% to 50,738.80. Yahoo Finance credited software stocks for the rebound. Nvidia ended just below flat (Yahoo live blog), after Monday's −5.7% drop on a delayed quarterly filing that its finance team expects to finalise on Wednesday (AP, single source on the detail). Tesla fell again after Monday's −10% on the end of its merger talks with SpaceX (Irish Times; size not given). Small caps lagged: the Russell 2000 fell 0.32% as homebuilders including Toll Brothers, D.R. Horton and Lennar slid after Toll's weaker fourth-quarter net income.</p><p>Europe fell for a third session on pre-Fed caution, with the STOXX Europe 600 down 0.27% and the CAC 40 down 0.43%. ThyssenKrupp lost about 11% on a larger negative free-cash-flow forecast and Moonpig 19% on a first-half miss. Banks (Société Générale −2.3%) and UK grocers also fell, while upgrades lifted Dassault Aviation and Burberry.</p><p>In Asia, the Hang Seng rose about 1% intraday after Chinese leaders pledged more economic support (AP/AFP). The dashboard's Asian rows still show Monday's closes. Tuesday's closes for Tokyo, Hong Kong, Shanghai, Seoul and Mumbai were not confirmed by run time, and intraday reports on the Nikkei conflict.</p>",
+      "extra_rows": [
+        {"label": "Nvidia", "change": "≈0.0%", "direction": "flat", "note": "Just below flat (Yahoo live blog); −5.7% on 7 Dec"},
+        {"label": "ThyssenKrupp", "change": "≈−11%", "direction": "down", "note": "Larger negative free-cash-flow forecast"},
+        {"label": "Moonpig", "change": "−19%", "direction": "down", "note": "First-half sales and profit miss"},
+        {"label": "Société Générale", "change": "−2.3%", "direction": "down", "note": "European banks lower"},
+        {"label": "Hang Seng (intraday)", "value": "22,581.94", "change": "≈+1%", "direction": "up", "note": "Intraday, not the close; China stimulus pledge"}
+      ]
+    },
+    {
+      "id": "rates",
+      "title": "Rates",
+      "body_html": "<p>Treasuries held steady before the Fed. The US 10Y ended flat at 5.004% after rising about 1bp in the morning. The 5Y rose 1.1bp to 4.848% and the 13-week bill 1.5bp to 4.247%, as the front end firmed into an expected 25bp hike to 4.00–4.25%. Markets price about 50bp more tightening over the next year (investingLive). The $39bn 10-year reopening was due at 18:00 UTC; its result was not found by run time.</p><p>JGBs rallied after Japan's third-quarter GDP was revised to −0.8% annualised. The 10Y fell about 5–6bp to near 2.69%, even with a BoJ hike to 1.5% on 17–18 December seen as a done deal. The latest Bund 10Y figure found was 3.21% on Monday; no Gilt level was found for Tuesday.</p>",
+      "extra_rows": [
+        {"label": "UST 2Y (morning)", "value": "4.817%", "change": "+2.1bp", "direction": "up", "note": "Morning snapshot, not the close (investingLive)"},
+        {"label": "JGB 10Y", "value": "≈2.69%", "change": "−5 to −6bp", "direction": "down", "note": "Q3 GDP revised to −0.8% annualised"},
+        {"label": "Bund 10Y", "value": "3.21%", "change": "−1bp", "direction": "down", "note": "7 Dec close; 8 Dec not found"}
+      ]
+    },
+    {
+      "id": "fx",
+      "title": "FX",
+      "body_html": "<p>The dollar firmed early into the Fed, then gave the gains back in US hours, leaving the US Dollar Index at 104.73 (+0.08%). No outlet attributed the reversal. USD/JPY rose 0.22% to 160.66, above the 160 line where Finance Minister Katayama has warned of decisive action. A report that Washington stands ready to back Tokyo is single-source (Babypips, 4 Dec).</p><p>The RBA held its cash rate at 4.85% unanimously, after five hikes this year. It called inflation \"elevated and broadly based\" and said it sees inflation above 3% for most of 2027. AUD/USD rose to about 0.6604 after the decision, then slid to about 0.6563 (investingLive), and closed at 0.6579 (−0.11%). The PBOC set USD/CNY at 6.7062, weaker than the 6.6635 estimate. USD/CNY rose 0.26% to 6.6738.</p>",
+      "extra_rows": [
+        {"label": "PBOC USD/CNY fix", "value": "6.7062", "note": "Weaker than the 6.6635 estimate"}
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities",
+      "body_html": "<p>Crude recovered part of Monday's slide: Brent rose 0.92% to $90.72 and WTI 0.85% to $82.28. No wire report gave a cause for Tuesday's move. The backdrop is still bearish, with Brent down 4.29% on the week after record US output, rising commercial stocks and soft US jobs data (late-week reports). OPEC+ has held output steady since its 1 November meeting, and the Iran war still disrupts flows. US natural gas rose 3.45% to $3.597, with no reported cause.</p><p>Gold was flat at $3,783.60 (−0.03%) after a 4.30% weekly gain, holding above the $3,700 line in our weekly call. Silver rose 0.34% to $45.22 and copper 0.62% to $5.581. No dated driver for the metals was found.</p>"
+    },
+    {
+      "id": "crypto",
+      "title": "Crypto",
+      "body_html": "<p>Bitcoin was little changed at $47,476 (−0.40%) after Monday's relief rally stalled below $48,000. It is still down 20.37% on the week and 36.35% on the month. Ether fell 1.33% to $1,433, while Solana rose 1.12% to $59.84. Total crypto market cap is $1.76T (−2.99% in 24h), with Bitcoin dominance at 54.4%.</p><p>The latest derivatives data found are from 4 December: futures open interest of about $40.2–40.5B and $1.12B of liquidations in 24 hours (CoinGlass via Cryptonomist). Daily spot ETF flow figures for this week were not found. One outlet blamed AI and quantum-computing worries for the selloff (single source, unconfirmed).</p>",
+      "extra_rows": [
+        {"label": "BTC futures open interest", "value": "$40.2–40.5B", "note": "As of 4 Dec (CoinGlass); stale"},
+        {"label": "BTC liquidations (24h)", "value": "$1.12B", "note": "24h to 4 Dec; stale"}
+      ]
+    },
+    {
+      "id": "volatility-credit",
+      "title": "Volatility & credit",
+      "body_html": "<p>The VIX fell 6.15% to 21.83, unwinding most of Monday's rise but still 13.34% higher on the week. The MOVE index slipped 0.78% to 93.51. Credit was calm: HYG rose 0.07% and LQD 0.02%. No IG or HY spread levels in bp were found.</p>"
+    }
+  ],
+  "events": [
+    {"title": "RBA holds at 4.85% with a unanimous vote", "impact": "high", "body_html": "<p>The RBA paused after five hikes this year, in a unanimous vote after November's 6–3 split. It sees inflation above 3% for most of 2027 and gave no cut signal. Goldman now expects a first cut around August 2027. The aussie faded, with AUD/USD closing at 0.6579.</p>"},
+    {"title": "AI selloff pauses as software leads a rebound", "impact": "medium", "body_html": "<p>US indices bounced after Monday's Nvidia (−5.7%) and Tesla (−10%) losses. Yahoo Finance credited software stocks. Nvidia's delayed 10-Q is due Wednesday, the same day as the Fed and Broadcom's results (AP, single source on the timing).</p>"},
+    {"title": "China trade beats on imports; leaders pledge more support", "impact": "medium", "body_html": "<p>November exports rose 30.2% y/y (consensus 30.5%) and imports 41.8% (consensus 40.0%), for a $117.5B surplus. A pledge of more economic support lifted the Hang Seng about 1% intraday.</p>"},
+    {"title": "Japan cuts Q3 GDP to −0.8% annualised", "impact": "medium", "body_html": "<p>The downward revision pulled the JGB 10Y down about 5–6bp to near 2.69%. A BoJ hike to 1.5% on 17–18 December is still seen as a done deal, while USD/JPY holds above 160.</p>"},
+    {"title": "Europe falls for a third day on stock-specific hits", "impact": "low", "body_html": "<p>ThyssenKrupp (about −11%) and Moonpig (−19%) led losses, and banks and UK grocers also fell. Investors avoided large positions before Warsh's first big decision of the month.</p>"}
+  ],
+  "calendar_include": [
+    "fxs:4ef0982c-cd7d-4881-8284-23a1599c9392",
+    "fxs:e893c262-adfd-44cc-b11b-5848b55b4f4f",
+    "fxs:07139a1f-47ee-4fd4-83f6-e40e65d9e87a",
+    "fxs:9fbd4268-4edf-4298-a982-4c790df33fb8",
+    "fxs:345c35da-3ad3-422d-9120-53d9defc15f0",
+    "fxs:582021b2-95d8-4ee5-8acc-e1a0b5b69c7b",
+    "fxs:d221af64-88c0-484b-b454-f5668ad58e1a",
+    "fxs:b1cb9d50-4008-4d52-b12f-b8af2c5f6976",
+    "fxs:65d715f5-b083-44da-a84f-1609380e9a14"
+  ],
+  "calendar": [
+    {"date": "2026-12-08", "time_utc": "", "region": "US", "event": "AutoZone earnings, before open", "consensus": "$35.24–36.06", "prior": "$31.04", "importance": "medium"},
+    {"date": "2026-12-08", "time_utc": "", "region": "US", "event": "Synopsys earnings, after close", "consensus": "$3.09–4.12", "prior": "$1.90", "importance": "medium"},
+    {"date": "2026-12-08", "time_utc": "", "region": "US", "event": "Lululemon earnings, after close (single source)", "consensus": "$0.98–1.01", "prior": "$2.59", "importance": "medium"},
+    {"date": "2026-12-08", "time_utc": "", "region": "US", "event": "GameStop earnings, time not announced (single source)", "consensus": "$0.20–0.29", "prior": "$0.24", "importance": "low"},
+    {"date": "2026-12-09", "time_utc": "21:15", "region": "US", "event": "Broadcom earnings, after close", "consensus": "$3.45–3.83", "prior": "$1.61", "importance": "high"},
+    {"date": "2026-12-09", "time_utc": "", "region": "US", "event": "Adobe earnings, after close", "consensus": "$5.11–6.33", "prior": "$4.55", "importance": "high"},
+    {"date": "2026-12-09", "time_utc": "", "region": "US", "event": "Nvidia 10-Q filing expected (AP, single source)", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2026-12-10", "time_utc": "", "region": "US", "event": "Ciena earnings, before open", "consensus": "$1.77–2.08", "prior": "$0.64", "importance": "medium"},
+    {"date": "2026-12-10", "time_utc": "", "region": "US", "event": "Costco earnings, after close", "consensus": "$4.88–4.93", "prior": "$4.34", "importance": "medium"},
+    {"date": "2026-12-14", "time_utc": "", "region": "US", "event": "Oracle fiscal Q2 earnings", "consensus": "", "prior": "", "importance": "high"}
+  ],
+  "outlook": {
+    "horizon": "Week of 7 Dec",
+    "summary_html": "<p>The same four catalysts, now one day closer. The <b>Fed</b> (Wed 9 Dec, 19:00 UTC) is expected to hike 25bp to 4.00–4.25%, a move traders see as more than fully priced. The dots and Warsh's press conference will decide the front end. <b>Broadcom</b> and Adobe report after Wednesday's close, with options implying moves of about 10% and 11%, and Nvidia's delayed 10-Q is due the same day. <b>US CPI</b> (Thu 10 Dec, 13:30 UTC) is expected to show core at +0.2% m/m and 2.9% y/y, and the Cleveland Fed nowcast agrees at +0.21%. <b>Crypto deleveraging</b> has stalled into a range near $47,500.</p><p>How they interact: Tuesday's bounce and the lower VIX leave less of a cushion if Broadcom guides cautiously. The Fed and Broadcom land within about two hours of each other, and Asia's Thursday open prices both before CPI. A slower-hike Fed and a clean Broadcom quarter favour the Nasdaq 100 and Bitcoin. A hot core print the next morning would push the 10Y toward 5.10% and the dollar above 105 whatever happened on Wednesday.</p>",
+    "net": [
+      {"key": "NDX", "lean": "two-way", "event": "broadcom-earnings", "level": "26,000", "why": "Round number about 2.6% below Tuesday's close; a cautious Broadcom guide would test it"},
+      {"key": "VIX", "lean": "up", "event": "fomc-dec", "level": "25", "why": "Round number; implied vol fell into three event risks, so there is room to reprice"},
+      {"key": "US5Y", "lean": "two-way", "event": "fomc-dec", "level": "4.95%", "why": "Event level; a hawkish dot plot would break it"},
+      {"key": "US10Y", "lean": "two-way", "event": "us-cpi", "level": "5.10%", "why": "Top of the recent range; a hot core print would break it"},
+      {"key": "DXY", "lean": "two-way", "event": "fomc-dec", "level": "105.00", "why": "Round number just above Tuesday's 104.73"},
+      {"key": "USDJPY", "lean": "flat", "event": "fomc-dec", "level": "162", "why": "Tokyo intervention risk above 160 caps the upside"},
+      {"key": "GOLD", "lean": "two-way", "event": "fomc-dec", "level": "$3,700", "why": "Support under the $3,783.60 close; a hawkish Fed tests it"},
+      {"key": "BTC", "lean": "two-way", "event": "crypto-deleveraging", "level": "$50,000", "why": "Round-number resistance; about $41,000 is the downside line"}
+    ],
+    "events": [
+      {
+        "id": "fomc-dec",
+        "title": "FOMC decision, dot plot and Warsh press conference",
+        "when": "2026-12-09",
+        "time_utc": "19:00",
+        "resolves": "",
+        "why": "A 25bp hike is more than fully priced, so the dots and guidance decide the front end, the dollar and risk appetite.",
+        "scenarios": [
+          {"id": "hike-slower", "name": "25bp hike, signals a slower pace", "probability": "50%", "body_html": "<p>Upper bound goes to 4.25% and the dots trim 2027 hikes, citing November's −6,000 payrolls. Confirmed by the 5Y falling below 4.80%.</p>"},
+          {"id": "hike-hawkish", "name": "25bp hike, dots keep more hikes coming", "probability": "40%", "body_html": "<p>The dots match the roughly 50bp of extra tightening the market prices, and Warsh calls inflation the binding risk. Confirmed by the 5Y above 4.95% and the DXY above 105.50.</p>"},
+          {"id": "hold", "name": "Hold after the jobs miss", "probability": "10%", "body_html": "<p>The Fed skips at 3.75–4.00% despite pricing for a hike. Confirmed by a sharp bull-steepening and a weaker dollar.</p>"}
+        ],
+        "assets": [
+          {"key": "US5Y", "moves": {"hike-slower": {"dir": "down", "target": "4.72–4.80%"}, "hike-hawkish": {"dir": "up", "target": "4.95–5.05%"}, "hold": {"dir": "down", "target": "<4.70%"}}},
+          {"key": "DXY", "moves": {"hike-slower": {"dir": "down", "target": "103.8–104.4"}, "hike-hawkish": {"dir": "up", "target": "105.5–106.5"}, "hold": {"dir": "down", "target": "<103.8"}}},
+          {"key": "NDX", "moves": {"hike-slower": {"dir": "up"}, "hike-hawkish": {"dir": "down"}, "hold": {"dir": "up"}}},
+          {"key": "GOLD", "moves": {"hike-slower": {"dir": "up", "target": "$3,850–3,950"}, "hike-hawkish": {"dir": "down", "target": "$3,650–3,750"}, "hold": {"dir": "up", "target": ">$3,950"}}}
+        ]
+      },
+      {
+        "id": "broadcom-earnings",
+        "title": "Broadcom results (with Adobe), after Wednesday's close",
+        "when": "2026-12-09",
+        "time_utc": "21:15",
+        "resolves": "",
+        "why": "The first big AI-hardware report since the AI-funding scare, landing on the day Nvidia's delayed 10-Q is due; options imply about a 10% move.",
+        "scenarios": [
+          {"id": "beat-raise", "name": "Beat and raised AI guidance steadies chips", "probability": "42%", "body_html": "<p>EPS above the $3.45–3.83 consensus range and revenue above about $34.9B, with AI guidance raised. Confirmed by Broadcom up after hours and the KOSPI rising on Thursday.</p>"},
+          {"id": "beat-cautious", "name": "Beat, but cautious guidance keeps the selling going", "probability": "38%", "body_html": "<p>The numbers clear the bar, but the outlook or customer comments echo the AI-funding doubts. Confirmed by Broadcom falling despite the beat.</p>"},
+          {"id": "capex-warning", "name": "Miss or a warning that AI capex is slowing", "probability": "20%", "body_html": "<p>Revenue or AI guidance falls short, or a large customer cuts orders. Confirmed by a double-digit after-hours drop and the Nasdaq 100 under 26,000.</p>"}
+        ],
+        "assets": [
+          {"key": "NDX", "moves": {"beat-raise": {"dir": "up", "target": "27,000+"}, "beat-cautious": {"dir": "down", "target": "26,000–26,500"}, "capex-warning": {"dir": "down", "target": "<26,000"}}},
+          {"key": "KOSPI", "moves": {"beat-raise": {"dir": "up"}, "beat-cautious": {"dir": "down"}, "capex-warning": {"dir": "down"}}},
+          {"label": "Broadcom", "moves": {"beat-raise": {"dir": "up"}, "beat-cautious": {"dir": "down"}, "capex-warning": {"dir": "down", "target": "−10% or more"}}},
+          {"key": "VIX", "moves": {"beat-raise": {"dir": "down", "target": "<20"}, "beat-cautious": {"dir": "up"}, "capex-warning": {"dir": "up", "target": ">27"}}}
+        ]
+      },
+      {
+        "id": "us-cpi",
+        "title": "US November CPI",
+        "when": "2026-12-10",
+        "time_utc": "13:30",
+        "resolves": "",
+        "why": "Core is expected at 2.9% y/y from 2.6%, and the Cleveland Fed nowcast shows +0.21% m/m. The print decides whether more hikes stay priced and where the 10Y ends the week.",
+        "scenarios": [
+          {"id": "in-line", "name": "Core +0.2% m/m, in line", "probability": "52%", "body_html": "<p>Core matches consensus and the nowcast, while headline falls 0.1% m/m on energy. Confirmed by the 10Y holding 4.95–5.05%.</p>"},
+          {"id": "hot-core", "name": "Core +0.3% m/m or more", "probability": "28%", "body_html": "<p>Core beats and keeps more 2027 hikes priced. Confirmed by the 10Y above 5.10% and the DXY above 105.</p>"},
+          {"id": "soft-core", "name": "Core +0.1% m/m or less", "probability": "20%", "body_html": "<p>Core undershoots and backs a slower Fed. Confirmed by the 10Y under 4.95% and gold above $3,850.</p>"}
+        ],
+        "assets": [
+          {"key": "US10Y", "moves": {"in-line": {"dir": "flat", "target": "4.95–5.05%"}, "hot-core": {"dir": "up", "target": "5.10–5.20%"}, "soft-core": {"dir": "down", "target": "<4.95%"}}},
+          {"key": "DXY", "moves": {"in-line": {"dir": "flat"}, "hot-core": {"dir": "up", "target": ">105"}, "soft-core": {"dir": "down", "target": "<104"}}},
+          {"key": "GOLD", "moves": {"in-line": {"dir": "flat"}, "hot-core": {"dir": "down"}, "soft-core": {"dir": "up", "target": ">$3,850"}}}
+        ]
+      },
+      {
+        "id": "crypto-deleveraging",
+        "title": "Crypto deleveraging and ETF outflows",
+        "when": "ongoing",
+        "time_utc": "",
+        "resolves": "Bitcoin closing above $52,000 or below the late-week low near $41,000",
+        "why": "Bitcoin is down 36% in a month, and open interest rebuilt to about $40B into the drop, so leverage can still unwind.",
+        "scenarios": [
+          {"id": "range", "name": "Bounce fades into a $40–52k range", "probability": "55%", "body_html": "<p>The relief rally stalls below $48,000 and price chops sideways through the Fed and CPI. Confirmed by Bitcoin holding $44,000–50,000 into Friday.</p>"},
+          {"id": "relief", "name": "Relief rally clears $52k", "probability": "25%", "body_html": "<p>A slower Fed and a strong Broadcom quarter lift risk assets and squeeze shorts. Confirmed by a daily close above $52,000.</p>"},
+          {"id": "new-low", "name": "Bitcoin breaks Friday's low", "probability": "20%", "body_html": "<p>A hawkish Fed or an AI-led equity drop forces another leverage flush. Confirmed by Bitcoin below about $41,000.</p>"}
+        ],
+        "assets": [
+          {"key": "BTC", "moves": {"range": {"dir": "flat", "target": "$44,000–50,000"}, "relief": {"dir": "up", "target": ">$52,000"}, "new-low": {"dir": "down", "target": "<$41,000"}}},
+          {"key": "ETH", "moves": {"range": {"dir": "flat"}, "relief": {"dir": "up", "target": ">$1,600"}, "new-low": {"dir": "down", "target": "<$1,250"}}},
+          {"key": "SOL", "moves": {"range": {"dir": "flat"}, "relief": {"dir": "up"}, "new-low": {"dir": "down"}}}
+        ]
+      }
+    ],
+    "calls": [
+      {"id": "20261208-1", "text": "The Nasdaq 100 ends the week above 26,000", "horizon": "week", "check": "NDX >= 26000 on 2026-12-11", "event": "broadcom-earnings"},
+      {"id": "20261208-2", "text": "The US 5Y ends the week below 4.95%", "horizon": "week", "check": "US5Y < 4.95 on 2026-12-11", "event": "fomc-dec"},
+      {"id": "20261208-3", "text": "The US Dollar Index ends the week below 105.50", "horizon": "week", "check": "DXY < 105.5 on 2026-12-11", "event": "us-cpi"},
+      {"id": "20261208-4", "text": "Bitcoin holds $44,000 into Friday", "horizon": "week", "check": "BTC >= 44000 on 2026-12-11", "event": "crypto-deleveraging"}
+    ]
+  },
+  "scorecard": {
+    "wrap_date": "2026-12-07",
+    "items": [
+      {"id": "20261207-1", "text": "The S&P 500 ends the week above 7,100", "result": "pending", "note": "Now 7,257.08, +0.48%", "horizon": "week", "check": "SPX >= 7100 on 2026-12-11"},
+      {"id": "20261207-2", "text": "The VIX ends the week below 25", "result": "pending", "note": "Now 21.83, −6.15%", "horizon": "week", "check": "VIX < 25 on 2026-12-11"},
+      {"id": "20261207-3", "text": "Brent ends the week below $92", "result": "pending", "note": "Now $90.72, +0.92%", "horizon": "week", "check": "BRENT < 92 on 2026-12-11"},
+      {"id": "20261207-4", "text": "USD/JPY stays below 162 into Friday", "result": "pending", "note": "Now 160.66, +0.22%", "horizon": "week", "check": "USDJPY < 162 on 2026-12-11"},
+      {"id": "20261206-1", "text": "The Fed hikes 25bp, taking the upper bound to 4.25%", "result": "pending", "note": "Resolves Wed 9 Dec; investingLive reports the hike more than fully priced", "horizon": "week", "check": "Fed target upper bound = 4.25% on 2026-12-09 (FOMC statement)"},
+      {"id": "20261206-2", "text": "Bitcoin holds above $40,000 into Friday", "result": "pending", "note": "Now $47,476, −0.40%", "horizon": "week", "check": "BTC >= 40000 on 2026-12-11"},
+      {"id": "20261206-3", "text": "The US 10Y ends the week below 5.10%", "result": "pending", "note": "Now 5.004%, +0.0bp", "horizon": "week", "check": "US10Y < 5.10 on 2026-12-11"},
+      {"id": "20261206-4", "text": "Gold holds $3,700 through the Fed and CPI", "result": "pending", "note": "Now $3,783.60, −0.03%", "horizon": "week", "check": "GOLD >= 3700 on 2026-12-11"}
+    ]
+  },
+  "sources": [
+    {"title": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html", "publisher": "Yahoo Finance", "date": "2026-12-08"},
+    {"title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower", "url": "https://www.usnews.com/news/us/articles/2026-12-08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower", "publisher": "AP via US News", "date": "2026-12-08"},
+    {"title": "Asian stocks mixed amid AI jitters, Chinese shares lead gains", "url": "https://fxstreet.com/news/asian-stocks-mixed-amid-ai-jitters-chinese-shares-lead-gains-202612080425", "publisher": "FXStreet", "date": "2026-12-08"},
+    {"title": "European shares fall in late trading as investors eye Fed decision", "url": "https://www.irishtimes.com/business/2026/12/08/european-shares-fall-in-late-trading-as-investors-eye-fed-decision/", "publisher": "Irish Times", "date": "2026-12-08"},
+    {"title": "AI jitters and failed Tesla-SpaceX talks", "url": "https://orientink.substack.com/p/ai-jitters-and-failed-tesla-spacex", "publisher": "Orient Ink", "date": "2026-12-07"},
+    {"title": "Broadcom, Adobe, Ciena earnings; Fed hike; CPI week", "url": "https://journalarta.com/en/2026/12/09/broadcom-adobe-ciena-earnings-fed-hike-cpi-week/", "publisher": "JournalArta", "date": "2026-12-08"},
+    {"title": "RBA leaves cash rate unchanged at 4.85% as widely expected", "url": "https://investinglive.com/central-banks/rba-leaves-cash-rate-unchanged-at-4-85-as-widely-expected/", "publisher": "investingLive", "date": "2026-12-08"},
+    {"title": "investingLive Asia-Pacific market news: Asian stocks shake off early tech jitters", "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-shake-off-early-tech-jitters/", "publisher": "investingLive", "date": "2026-12-08"},
+    {"title": "Morning kickstart: dollar rises as the Fed convenes and markets expect a hike", "url": "https://investinglive.com/technical-analysis/morning-kickstart-dollar-rises-as-the-fed-convenes-and-markets-expect-a-hike", "publisher": "investingLive", "date": "2026-12-08"},
+    {"title": "Market outlook for the week of 7th–11th December", "url": "https://investinglive.com/forex/market-outlook-for-the-week-of-7th-11th-december", "publisher": "investingLive", "date": "2026-12-07"},
+    {"title": "Japan 10-year government bond yield", "url": "https://tradingeconomics.com/japan/government-bond-yield", "publisher": "Trading Economics", "date": "2026-12-08"},
+    {"title": "Germany 10-year bond yield", "url": "https://tradingeconomics.com/germany/government-bond-yield", "publisher": "Trading Economics", "date": "2026-12-07"},
+    {"title": "Japan, US send warning as USD/JPY nears 160", "url": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04", "publisher": "Babypips", "date": "2026-12-04"},
+    {"title": "Brent settles lower on rising stocks and weak jobs data", "url": "https://www.nationthailand.com/news/world/40074290", "publisher": "Nation Thailand", "date": "2026-12-04"},
+    {"title": "OPEC+ keeps December oil output targets steady as Iran war disrupts flows", "url": "https://www.staradvertiser.com/2026/11/01/breaking-news/opec-keeps-december-oil-output-targets-steady-as-iran-war-disrupt-flows/", "publisher": "Star Advertiser", "date": "2026-11-01"},
+    {"title": "Bitcoin futures open interest", "url": "https://en.cryptonomist.ch/2026/12/04/bitcoin-futures-open-interest/", "publisher": "The Cryptonomist", "date": "2026-12-04"},
+    {"title": "Crypto today: Bitcoin, Ethereum, XRP extend relief rally", "url": "https://fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-extend-relief-rally-202612071000", "publisher": "FXStreet", "date": "2026-12-07"},
+    {"title": "Earnings calendar, week of December 7, 2026", "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026", "publisher": "StockTitan", "date": "2026-12-07"},
+    {"title": "Newsquawk weekly US earnings estimates, 7–11 December 2026", "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-us-earnings-estimates-7-11th-december-2026-snps-adbe-avgo-the-highlights", "publisher": "Newsquawk", "date": "2026-12"},
+    {"title": "Tentative auction schedule, Q4 2026", "url": "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf", "publisher": "US Treasury", "date": ""}
+  ]
+}
