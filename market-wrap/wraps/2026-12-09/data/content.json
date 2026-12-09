@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-09",
+  "edition": "weekday",
+  "headline": "Fed hikes and pencils in more for 2027, but chips and Broadcom keep Wall Street level",
+  "dek": "The Fed raised rates 25bp to 4.00–4.25% and lifted its 2027 median dot to 4.6%, yet the US 10Y fell 6.7bp to 4.937% and the S&P 500 closed flat as semiconductors rallied. Broadcom then beat after the bell; US CPI lands Thursday at 13:30 UTC.",
+  "takeaways": [
+    "<b>Fed +25bp to 4.00–4.25%, 12–0</b>: the hike was priced, but the 2027 median dot rose to 4.6% from 4.1%, implying two more hikes next year (Federal Reserve SEP). Stocks fell about 0.9% intraday on the dots, then recovered to close flat (Yahoo Finance).",
+    "<b>US 10Y −6.7bp to 4.937%, US 5Y −7.0bp to 4.778%</b>: Treasuries rallied through the decision and the 10Y closed back below 5%. No wire attributed the move; one reading is that the market had already priced more than the dots added.",
+    "<b>Nasdaq 100 +0.60%, S&amp;P 500 +0.01%</b>: semiconductors led (SOXX up more than 3%, Micron up 8–9% as a CHIPS Act buyback restriction expired) while Microsoft fell more than 3% (Yahoo Finance). After the close Broadcom reported $35.4bn of revenue and guided to about $38.7bn, ahead of the $34.8bn it had guided for this quarter (8-K).",
+    "<b>Bitcoin +5.75% to $50,261</b>: it reclaimed $50,000 on a $418M spot ETF inflow, the largest in over a month (The Block, single source). K33 says last week's drop to about $41,000 was likely the cycle low; Glassnode warns leverage has not reset.",
+    "<b>Silver +3.98%, gold +1.63% to $3,858.80</b>: metals rallied with lower yields and a softer dollar (DXY −0.15%), but no outlet gave a cause. Oil stayed heavy after EIA reported crude, gasoline and distillate builds all above forecasts."
+  ],
+  "sections": [
+    {
+      "id": "equities",
+      "title": "Equities",
+      "body_html": "<p>US stocks absorbed a hawkish hike. The Dow, S&amp;P 500 and Nasdaq each fell about 0.9% after the statement and dot plot, then recovered to close flat (Yahoo Finance live blog). The S&amp;P 500 ended at 7,258.07 (+0.01%) and the Dow at 50,735.17 (−0.01%). The Nasdaq 100 rose 0.60% to 26,852.44 and the Russell 2000 0.68% to 2,734.85, both helped by lower yields. Semiconductors drove the gain: SOXX rose more than 3%, Nvidia about 2% and Micron 8–9% after the expiry of a CHIPS Act buyback restriction. Microsoft fell more than 3% before the decision, Tesla about 2%, and defensives slipped. Crypto-linked stocks (Strategy, Coinbase, Robinhood, Circle) rose 3–5% with bitcoin. JPMorgan gained 0.7% after guiding 2027 expenses to $116–117bn against $114bn expected.</p><p>After the bell, Broadcom's fiscal fourth quarter beat its guidance. Revenue was $35.4bn (+97% y/y) against about $34.8bn guided, and AI semiconductor revenue was $22.3bn against $21.7bn. Non-GAAP EPS was $3.91 against a $3.76–3.82 consensus. It guided first-quarter revenue to about $38.7bn, with $26.0bn from AI (8-K). Its after-hours share move and Adobe's results were not confirmed by run time. Lululemon fell about 6% after hours on a 9% revenue drop, −13% comparable sales, a trimmed full-year outlook and an exit from footwear.</p><p>Europe rallied ahead of the Fed: the DAX rose 0.84%, the CAC 40 0.79% and the STOXX Europe 600 0.43%, its first gain in four sessions. No sector driver was reported. The ASX 200 fell 0.56%. The dashboard's other Asian rows still show Tuesday's closes, and Wednesday's closes for Tokyo, Hong Kong, Shanghai, Seoul and Mumbai were not confirmed by run time.</p>",
+      "extra_rows": [
+        {"label": "Micron", "change": "+8 to +9%", "direction": "up", "note": "CHIPS Act buyback restriction expired"},
+        {"label": "iShares Semiconductor ETF (SOXX)", "change": ">+3%", "direction": "up", "note": "Led the Fed-day recovery"},
+        {"label": "Nvidia", "change": "≈+2%", "direction": "up", "note": "Semis bid into Broadcom"},
+        {"label": "Microsoft", "change": "≈−3%", "direction": "down", "note": "Before the decision; size at close not confirmed"},
+        {"label": "Broadcom FQ4 revenue", "value": "$35.4bn", "change": "+97% y/y", "direction": "up", "note": "vs ≈$34.8bn guide; FQ1 guide ≈$38.7bn"},
+        {"label": "Lululemon (after hours)", "change": "≈−6%", "direction": "down", "note": "Comps −13%, guidance trimmed"},
+        {"label": "JPMorgan", "change": "+0.7%", "direction": "up", "note": "2027 expenses guided to $116–117bn"}
+      ]
+    },
+    {
+      "id": "rates",
+      "title": "Rates",
+      "body_html": "<p>The FOMC raised the target range 25bp to 4.00–4.25% in a 12–0 vote, its second hike of 2026. The statement said activity is \"expanding at a strong pace\" and inflation \"remains elevated\". The median dot for end-2027 rose to 4.6% from 4.1%, which implies about two more hikes next year, and the longer-run dot rose to 3.4% from 3.2%. The SEP sees core PCE at 3.3% this year and 2.7% in 2027. Chair Warsh said \"the committee will deliver price stability\" (Yahoo Finance). Fuller press-conference lines were not found by run time.</p><p>Treasuries rallied anyway. The US 5Y fell 7.0bp to 4.778%, the 10Y 6.7bp to 4.937% and the 30Y 5.5bp to 5.312%; the 3-month bill was little changed at 4.243%. The 10Y is 13.9bp lower on the week and back below 5%. No wire attributed the rally. A plausible reading is that the roughly 50bp of extra tightening already priced matched or exceeded the new dots. UST 2Y, Bund, Gilt and JGB closes were not found by run time.</p>",
+      "extra_rows": [
+        {"label": "Fed funds target (upper)", "value": "4.25%", "change": "+25bp", "direction": "up", "note": "12–0 vote"},
+        {"label": "FOMC median dot, end-2027", "value": "4.6%", "change": "+50bp vs Sept", "direction": "up", "note": "Implies ≈2 more hikes"},
+        {"label": "FOMC longer-run dot", "value": "3.4%", "change": "+20bp vs Sept", "direction": "up", "note": "Neutral rate estimate"}
+      ]
+    },
+    {
+      "id": "fx",
+      "title": "FX",
+      "body_html": "<p>The dollar eased after the Fed: the US Dollar Index fell 0.15% to 104.586, in line with lower Treasury yields. EUR/USD rose 0.21% to 1.0894 and GBP/USD 0.41% to 1.3051. USD/JPY rose 0.17% to 160.972 and stays above the 160 line where Tokyo has warned of action. AUD/USD rose 0.31% to 0.6600. No outlet attributed the day's FX moves.</p><p>The Bank of Canada raised its overnight rate 25bp to 2.75%, as forecast. It said there was less slack than it had assessed, set no preset path and noted that new US tariffs weigh on fourth-quarter exports. Its next decision is on 27 January 2027.</p>",
+      "extra_rows": [
+        {"label": "BoC overnight rate", "value": "2.75%", "change": "+25bp", "direction": "up", "note": "As forecast; next decision 27 Jan"}
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities",
+      "body_html": "<p>Oil drifted after a bearish EIA report. Commercial crude stocks rose 2.4M bbl against 1.3M expected, gasoline 4.4M against 1.7M and distillates 5.9M against 1.9M (Reuters). Brent slipped 0.24% to $88.13 and WTI ended flat at $82.35 (+0.07%). Supply headlines, a Houthi drone strike on a Saudi gas facility and new US sanctions on an Iranian oil shipping network, only cushioned the move. Brent is down 7.55% on the week, but its row is roll-tagged, so part of that is the contract change. US natural gas rose 1.97% to $3.678; no driver was found.</p><p>Metals rallied into and after the Fed. Gold rose 1.63% to $3,858.80, above Kitco's $3,821 resistance, and silver gained 3.98% to $47.16. Copper rose 1.97% to $5.6905; its and silver's rows are roll-tagged. No reporter explained the move; it coincided with the fall in yields and the dollar. China's central bank extended its gold buying to a 25th month in November, adding about 20t, while global gold ETFs saw about $1.6B of outflows (Kitco).</p>",
+      "extra_rows": [
+        {"label": "EIA crude stocks", "value": "424.6M bbl", "change": "+2.4M 1W", "direction": "up", "note": "vs +1.3M expected"},
+        {"label": "EIA gasoline stocks", "value": "223.2M bbl", "change": "+4.4M 1W", "direction": "up", "note": "vs +1.7M expected"},
+        {"label": "EIA distillate stocks", "value": "112.7M bbl", "change": "+5.9M 1W", "direction": "up", "note": "vs +1.9M expected"}
+      ]
+    },
+    {
+      "id": "crypto",
+      "title": "Crypto",
+      "body_html": "<p>Bitcoin rose 5.75% to $50,261 at run time, back above $50,000 for the first time since last week's slide to about $41,000. It hit about $50,974 before the Fed, dipped below $49,700 on the decision and recovered (GN Crypto). Ether rose 5.20% to $1,508 and Solana 3.70% to $62.20. Total crypto market cap is $1.83T (+1.09% in 24h), with bitcoin dominance at 55.3%.</p><p>Flows turned: US spot bitcoin ETFs took in $418M, the largest daily inflow in over a month (The Block headline, single source). That follows $1.80B of outflows in the week to 4 December, a sixth straight weekly loss. K33 says the cycle low is \"materially\" more likely in, after bitcoin touched Glassnode's CVDD level for the first time in nearly four years. Glassnode and Bitfinex warn that derivatives leverage was not cleared out, unlike at past lows. A House hearing on AI threats to cryptography on Thursday keeps the quantum-risk theme in the headlines.</p>",
+      "extra_rows": [
+        {"label": "US spot BTC ETF flow", "value": "+$418M", "direction": "up", "note": "Latest daily figure; single source"},
+        {"label": "US spot BTC ETF flow, week to 4 Dec", "value": "−$1.80B", "direction": "down", "note": "Sixth straight weekly outflow"},
+        {"label": "US spot ETH ETF flow, week to 4 Dec", "value": "−$364.6M", "direction": "down", "note": "Tenth straight weekly outflow"}
+      ]
+    },
+    {
+      "id": "volatility-credit",
+      "title": "Volatility & credit",
+      "body_html": "<p>Implied volatility fell once the Fed was out. The VIX dropped 5.04% to 20.73 and the MOVE index 5.11% to 88.74. Credit firmed with Treasuries: LQD rose 0.42% and HYG 0.17%. IG and HY spread levels in bp were not found.</p>"
+    }
+  ],
+  "events": [
+    {"title": "Fed hikes 25bp to 4.00–4.25% and lifts its 2027 dot to 4.6%", "impact": "high", "body_html": "<p>A unanimous second hike of 2026, with a statement that calls growth strong and inflation elevated. The 2027 median dot rose 50bp to 4.6%, implying about two more hikes. Stocks dipped about 0.9% on the dots, then recovered, and the 10Y closed down 6.7bp, so the market had already priced most of the path.</p>"},
+    {"title": "Broadcom beats and guides to about $38.7bn", "impact": "high", "body_html": "<p>Fiscal fourth-quarter revenue was $35.4bn (+97% y/y) and AI revenue $22.3bn (+245%), both above guidance. Non-GAAP EPS was $3.91. The first-quarter guide doubles revenue y/y. Semis had already rallied more than 3% into the print, so Thursday's open tests how much was priced.</p>"},
+    {"title": "Bank of Canada hikes 25bp to 2.75%", "impact": "medium", "body_html": "<p>The hike was as forecast. The Bank said there was less slack than it had assessed and committed to no preset path. October CPI was 3.1%, and Canada's own CPI on 14 December is the next test.</p>"},
+    {"title": "EIA shows outsized product builds", "impact": "medium", "body_html": "<p>Crude rose 2.4M bbl, gasoline 4.4M and distillates 5.9M, two to three times forecast on products. Together with talk of a 2027 surplus, the report keeps Brent below $90 despite Gulf strike headlines.</p>"},
+    {"title": "Bitcoin reclaims $50,000 on ETF inflows", "impact": "medium", "body_html": "<p>A $418M spot ETF inflow (single source) and pre-Fed positioning lifted bitcoin 5.75%. K33 calls last week's low the likely cycle bottom; Glassnode says leverage has not reset, so a second flush is still possible.</p>"}
+  ],
+  "calendar_include": [
+    "fxs:582021b2-95d8-4ee5-8acc-e1a0b5b69c7b",
+    "fxs:345c35da-3ad3-422d-9120-53d9defc15f0",
+    "fxs:d221af64-88c0-484b-b454-f5668ad58e1a",
+    "fxs:a4ead147-7050-40ca-af72-c0aef3ea80bf",
+    "fxs:b1cb9d50-4008-4d52-b12f-b8af2c5f6976",
+    "fxs:187d3cdb-d7b3-4584-8bf2-d8fefbcddfca",
+    "fxs:65d715f5-b083-44da-a84f-1609380e9a14"
+  ],
+  "calendar": [
+    {"date": "2026-12-09", "time_utc": "", "region": "US", "event": "Broadcom FQ4 earnings, after close (reported: $3.91)", "consensus": "$3.76–3.82", "prior": "", "importance": "high"},
+    {"date": "2026-12-09", "time_utc": "", "region": "US", "event": "Adobe FQ4 earnings, after close", "consensus": "$6.09–6.33", "prior": "$5.50", "importance": "medium"},
+    {"date": "2026-12-10", "time_utc": "", "region": "US", "event": "House hearing on AI threats to cryptography", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2026-12-12", "time_utc": "", "region": "CR", "region_name": "Crypto", "event": "MemeCore and Unibase token unlocks, ≈$55M combined (unconfirmed)", "consensus": "", "prior": "", "importance": "low"},
+    {"date": "2026-12-14", "time_utc": "", "region": "US", "event": "Oracle FQ2 earnings, after close", "consensus": "", "prior": "", "importance": "high"}
+  ],
+  "outlook": {
+    "horizon": "Rest of the week of 7 Dec",
+    "summary_html": "<p>With the Fed out of the way, <b>US November CPI</b> on Thursday decides whether the market accepts the 2027 dots. Consensus is +0.2% m/m core, and a hot core print would put the 10Y back above 5% and undo Wednesday's rally. The <b>Broadcom and Adobe reaction</b> on Thursday's open decides whether the chip-led recovery in the Nasdaq 100 holds; it lands three hours before CPI, so a soft print would compound a good open and a hot one would cap it. <b>Bitcoin</b> has rebounded to $50,000 on the first big ETF inflow in a month, but leverage has not reset, so it remains the most rate-sensitive asset if CPI runs hot.</p>",
+    "net": [
+      {"key": "NDX", "lean": "up", "event": "ai-earnings", "level": "26,500", "why": "Round number about 1.3% below Wednesday's close; holding it keeps the chip-led recovery intact"},
+      {"key": "US10Y", "lean": "two-way", "event": "us-cpi", "level": "5.00%", "why": "Round number just recrossed; a hot core print would retake it"},
+      {"key": "DXY", "lean": "two-way", "event": "us-cpi", "level": "105.00", "why": "Round number above Wednesday's 104.59"},
+      {"key": "GOLD", "lean": "up", "event": "us-cpi", "level": "$3,800", "why": "Broken resistance now support; a hot CPI would test it"},
+      {"key": "VIX", "lean": "down", "event": "us-cpi", "level": "22", "why": "Round number just above Wednesday's 20.73; event risk now narrows to CPI"},
+      {"key": "BTC", "lean": "two-way", "event": "crypto-deleveraging", "level": "$52,000", "why": "Top of the range scenario; about $46,000 is the downside line"}
+    ],
+    "events": [
+      {
+        "id": "us-cpi", "title": "US November CPI", "when": "2026-12-10", "time_utc": "13:30",
+        "resolves": "", "why": "The first inflation print after a hawkish dot plot; it sets whether the 10Y stays below 5% and the dollar below 105.",
+        "scenarios": [
+          {"id": "in-line", "name": "Core +0.2% m/m, in line", "probability": "50%", "body_html": "<p>Core matches consensus and headline is about −0.1% on energy. Confirmed by the 10Y holding 4.85–5.00% and the VIX easing toward 20.</p>"},
+          {"id": "hot-core", "name": "Core +0.3% m/m or more", "probability": "30%", "body_html": "<p>A third hot core month validates the 2027 dots and adds pricing for a March hike. Confirmed by the 10Y back above 5.00% and the DXY above 105.</p>"},
+          {"id": "soft-core", "name": "Core +0.1% m/m or less", "probability": "20%", "body_html": "<p>Core cools and markets start to doubt the 2027 hikes. Confirmed by the 5Y below 4.70% and gold above $3,900.</p>"}
+        ],
+        "assets": [
+          {"key": "US10Y", "moves": {"in-line": {"dir": "flat", "target": "4.85–5.00%"}, "hot-core": {"dir": "up", "target": "5.00–5.10%"}, "soft-core": {"dir": "down", "target": "<4.85%"}}},
+          {"key": "DXY", "moves": {"in-line": {"dir": "flat", "target": "104.2–105.0"}, "hot-core": {"dir": "up", "target": "105.0–105.8"}, "soft-core": {"dir": "down", "target": "<104.2"}}},
+          {"key": "GOLD", "moves": {"in-line": {"dir": "flat", "target": "$3,800–3,900"}, "hot-core": {"dir": "down", "target": "$3,740–3,800"}, "soft-core": {"dir": "up", "target": ">$3,900"}}},
+          {"key": "RUT", "moves": {"in-line": {"dir": "up"}, "hot-core": {"dir": "down"}, "soft-core": {"dir": "up"}}}
+        ]
+      },
+      {
+        "id": "ai-earnings", "title": "Broadcom and Adobe reaction at Thursday's open", "when": "2026-12-10", "time_utc": "14:30",
+        "resolves": "", "why": "Semis led Wednesday's Fed-day recovery; Broadcom's guide decides whether that leadership holds into Oracle on 14 December.",
+        "scenarios": [
+          {"id": "semis-extend", "name": "Broadcom's guide extends the chip rally", "probability": "50%", "body_html": "<p>The $38.7bn guide and AI beat outweigh positioning. Confirmed by the Nasdaq 100 closing above 27,000.</p>"},
+          {"id": "sell-the-news", "name": "Beat priced in; chips fade", "probability": "35%", "body_html": "<p>After a 3%+ semis run into the print, holders take profits. Confirmed by the Nasdaq 100 closing below 26,700 despite the beat.</p>"},
+          {"id": "software-drag", "name": "Adobe disappoints and drags software", "probability": "15%", "body_html": "<p>A weak Adobe guide under its new CEO reopens the AI-disruption trade against software. Confirmed by the Nasdaq 100 closing below 26,500.</p>"}
+        ],
+        "assets": [
+          {"key": "NDX", "moves": {"semis-extend": {"dir": "up", "target": ">27,000"}, "sell-the-news": {"dir": "down", "target": "26,500–26,700"}, "software-drag": {"dir": "down", "target": "<26,500"}}},
+          {"key": "SPX", "moves": {"semis-extend": {"dir": "up", "target": ">7,300"}, "sell-the-news": {"dir": "flat"}, "software-drag": {"dir": "down", "target": "<7,200"}}},
+          {"label": "Broadcom (AVGO)", "moves": {"semis-extend": {"dir": "up"}, "sell-the-news": {"dir": "down"}, "software-drag": {"dir": "flat"}}}
+        ]
+      },
+      {
+        "id": "crypto-deleveraging", "title": "Crypto deleveraging and ETF outflows", "when": "ongoing", "time_utc": "",
+        "resolves": "a week of net ETF inflows with bitcoin above $52,000, or a break of last week's ≈$41,000 low",
+        "why": "Bitcoin has bounced about 23% from the low, but leverage has not reset and ETF flows turned only once.",
+        "scenarios": [
+          {"id": "range", "name": "Bounce stalls in a $44–52k range", "probability": "50%", "body_html": "<p>Inflows are patchy and rallies meet supply from underwater holders. Confirmed by bitcoin failing at $52,000 again.</p>"},
+          {"id": "relief", "name": "Relief rally clears $52k", "probability": "32%", "body_html": "<p>ETF inflows continue for several days and shorts cover. Confirmed by a daily close above $52,000.</p>"},
+          {"id": "new-low", "name": "Bitcoin breaks Friday's low", "probability": "18%", "body_html": "<p>A hot CPI or quantum-risk headlines force a second liquidation leg. Confirmed by a close below $44,000.</p>"}
+        ],
+        "assets": [
+          {"key": "BTC", "moves": {"range": {"dir": "flat", "target": "$44,000–52,000"}, "relief": {"dir": "up", "target": "$52,000–56,000"}, "new-low": {"dir": "down", "target": "<$41,000"}}},
+          {"key": "ETH", "moves": {"range": {"dir": "flat", "target": "$1,350–1,600"}, "relief": {"dir": "up", "target": ">$1,600"}, "new-low": {"dir": "down", "target": "<$1,300"}}},
+          {"key": "SOL", "moves": {"range": {"dir": "flat"}, "relief": {"dir": "up"}, "new-low": {"dir": "down"}}}
+        ]
+      }
+    ],
+    "calls": [
+      {"id": "20261209-1", "text": "The US 10Y ends the week below 5.00%", "horizon": "week", "check": "US10Y < 5.00 on 2026-12-11", "event": "us-cpi"},
+      {"id": "20261209-2", "text": "The Nasdaq 100 closes above 26,500 on Thursday", "horizon": "next session", "check": "NDX >= 26500 on 2026-12-10", "event": "ai-earnings"},
+      {"id": "20261209-3", "text": "Gold holds $3,800 into Friday", "horizon": "week", "check": "GOLD >= 3800 on 2026-12-11", "event": "us-cpi"},
+      {"id": "20261209-4", "text": "Bitcoin holds $46,000 into Friday", "horizon": "week", "check": "BTC >= 46000 on 2026-12-11", "event": "crypto-deleveraging"},
+      {"id": "20261209-5", "text": "The VIX ends the week below 22", "horizon": "week", "check": "VIX < 22 on 2026-12-11", "event": "us-cpi"}
+    ]
+  },
+  "scorecard": {
+    "wrap_date": "2026-12-08",
+    "items": [
+      {"id": "20261206-1", "text": "The Fed hikes 25bp, taking the upper bound to 4.25%", "result": "hit", "note": "FOMC raised the range to 4.00–4.25%, 12–0"},
+      {"id": "20261208-1", "text": "The Nasdaq 100 ends the week above 26,000", "result": "pending", "note": "Now 26,852.44, +0.60%", "horizon": "week", "check": "NDX >= 26000 on 2026-12-11"},
+      {"id": "20261208-2", "text": "The US 5Y ends the week below 4.95%", "result": "pending", "note": "Now 4.778%, −7.0bp", "horizon": "week", "check": "US5Y < 4.95 on 2026-12-11"},
+      {"id": "20261208-3", "text": "The US Dollar Index ends the week below 105.50", "result": "pending", "note": "Now 104.586, −0.15%", "horizon": "week", "check": "DXY < 105.5 on 2026-12-11"},
+      {"id": "20261208-4", "text": "Bitcoin holds $44,000 into Friday", "result": "pending", "note": "Now $50,261, +5.75%", "horizon": "week", "check": "BTC >= 44000 on 2026-12-11"},
+      {"id": "20261207-1", "text": "The S&P 500 ends the week above 7,100", "result": "pending", "note": "Now 7,258.07, +0.01%", "horizon": "week", "check": "SPX >= 7100 on 2026-12-11"},
+      {"id": "20261207-2", "text": "The VIX ends the week below 25", "result": "pending", "note": "Now 20.73, −5.04%", "horizon": "week", "check": "VIX < 25 on 2026-12-11"},
+      {"id": "20261207-3", "text": "Brent ends the week below $92", "result": "pending", "note": "Now $88.13, −0.24%", "horizon": "week", "check": "BRENT < 92 on 2026-12-11"},
+      {"id": "20261207-4", "text": "USD/JPY stays below 162 into Friday", "result": "pending", "note": "Now 160.972, +0.17%", "horizon": "week", "check": "USDJPY < 162 on 2026-12-11"},
+      {"id": "20261206-2", "text": "Bitcoin holds above $40,000 into Friday", "result": "pending", "note": "Now $50,261", "horizon": "week", "check": "BTC >= 40000 on 2026-12-11"},
+      {"id": "20261206-3", "text": "The US 10Y ends the week below 5.10%", "result": "pending", "note": "Now 4.937%, −6.7bp", "horizon": "week", "check": "US10Y < 5.10 on 2026-12-11"},
+      {"id": "20261206-4", "text": "Gold holds $3,700 through the Fed and CPI", "result": "pending", "note": "Now $3,858.80, +1.63%", "horizon": "week", "check": "GOLD >= 3700 on 2026-12-11"}
+    ]
+  },
+  "sources": [
+    {"title": "FOMC statement, 9 December 2026", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm", "publisher": "Federal Reserve", "date": "2026-12-09"},
+    {"title": "Summary of Economic Projections, 9 December 2026", "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm", "publisher": "Federal Reserve", "date": "2026-12-09"},
+    {"title": "Bank of Canada raises policy rate", "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/", "publisher": "Bank of Canada", "date": "2026-12-09"},
+    {"title": "Stock market today: Wednesday, December 9", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html", "publisher": "Yahoo Finance", "date": "2026-12-09"},
+    {"title": "Broadcom fourth quarter fiscal 2026 results (8-K exhibit 99)", "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm", "publisher": "Broadcom / SEC", "date": "2026-12-09"},
+    {"title": "Fed, Broadcom and CPI: the 18 hours that could define year-end", "url": "https://www.zacks.com/commentary/3043164/fed-broadcom-and-cpi-the-18-hours-that-could-define-year-end", "publisher": "Zacks", "date": "2026-12-09"},
+    {"title": "US crude stocks, gasoline and distillate inventories rise, EIA says", "url": "https://boereport.com/2026/12/09/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says-2/", "publisher": "Reuters via BOE Report", "date": "2026-12-09"},
+    {"title": "Brent crude oil price today, December 9", "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment", "publisher": "HDFC Sky", "date": "2026-12-09"},
+    {"title": "Gold rebounds toward $3,800, silver jumps ahead of Fed", "url": "https://www.kitco.com/news/article/2026-12-09/gold-rebounds-toward-3800-silver-jumps-over-1-fed-rate-announcement-kitco", "publisher": "Kitco", "date": "2026-12-09"},
+    {"title": "Bitcoin likely hit cycle low in last week's selloff, K33 says", "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605", "publisher": "The Block", "date": "2026-12-09"},
+    {"title": "Fed hikes rates, bitcoin reclaims $50,000", "url": "https://www.gncrypto.news/news/fed-hikes-rates-bitcoin-reclaims-50000/", "publisher": "GN Crypto", "date": "2026-12-09"},
+    {"title": "Bitcoin ETF outflows, first week of December", "url": "https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026", "publisher": "StockAnalysis", "date": "2026-12-07"},
+    {"title": "Oracle sets the date for its Q2 FY2027 earnings announcement", "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx", "publisher": "Oracle", "date": "2026-12-07"},
+    {"title": "Adobe to announce Q4 FY2026 earnings results on Dec 9", "url": "https://finviz.com/news/428037/adobe-to-announce-q4-fy2026-earnings-results-on-dec-9-2026", "publisher": "Finviz", "date": "2026-12"},
+    {"title": "Weekly unlock digest, Dec 7–13", "url": "https://tokenomist.ai/research/weekly-unlock-digest-dec-7-13-2026-bitcoin-breaks-below-45k-2", "publisher": "Tokenomist", "date": "2026-12"}
+  ]
+}
