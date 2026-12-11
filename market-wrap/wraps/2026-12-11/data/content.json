@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-11",
+  "edition": "weekday",
+  "headline": "Chips lead a Nasdaq rebound as oil sinks 6% on Middle East truce hopes",
+  "dek": "The Nasdaq 100 rose 1.28% and the Philadelphia chip index 4.24% after Thursday's AI-led rout, while Brent fell 6.16% to its lowest since August and dragged energy stocks down. The S&P 500 still lost 3.16% on the week, and Oracle on Monday is the next test.",
+  "takeaways": [
+    "<b>Nasdaq 100 +1.28%, S&amp;P 500 +0.28%, Dow −0.31%</b>: semiconductors bought back Thursday's sell-off, and all 30 members of the Philadelphia chip index rose. The S&amp;P 500 still fell 3.16% on the week.",
+    "<b>Brent −6.16%, WTI −6.06%</b>: hopes of Middle East de-escalation and 2027 glut fears pushed crude to its lowest since August. The energy ETF XLE fell 4.79%, and airlines rallied as much as 11%.",
+    "<b>US 10Y −4.6bp to 4.883%</b>: Treasuries firmed as oil slid, even as Chicago Fed President Goolsbee said inflation progress has at best stalled.",
+    "<b>EUR/USD −0.93%, GBP/USD −1.02%, AUD/USD −1.13%</b>: the dashboard's 1D window takes in Thursday's late dollar surge. The DXY slipped 0.17% on Friday but posted a seventh straight weekly gain, its 1W change +0.57%.",
+    "<b>VIX −11.36% to 23.25</b>: implied volatility eased from Thursday's spike but stays above 20 ahead of Oracle, US PPI and retail sales, and the ECB and BoE."
+  ],
+  "sections": [
+    {
+      "id": "equities",
+      "title": "Equities",
+      "body_html": "<p>Wall Street split along sector lines. Tech and semiconductors rebounded from Thursday's AI-financing rout: the Philadelphia Semiconductor Index rose 4.24% to 9,167.84, led by Broadcom +8.72%, Micron +6.62% and ASML +5.30%, per News USA Today. The Nasdaq 100 gained 1.28%, but the Dow fell 0.31% as ExxonMobil (−5.17%) and Chevron (−5.11%) tracked oil lower. The Russell 2000 lost 0.26%. The rebound did not repair the week: the S&amp;P 500 fell 3.16%, the Nasdaq 100 2.17% and the Russell 2000 4.57%, per the dashboard's 1W column.</p><p>Single stocks moved far more than the indexes. Stitch Fix jumped 55.41% on results, and RH fell 22.73% after third-quarter results and a corrected margin outlook (StockTitan). GameStop fell after filing for an at-the-market offering of up to 600 million shares. Sources put the drop at −10.54% at the close and −17.56% at 3:59 p.m. ET. Airlines rallied on cheaper fuel, with United +11% and American +10%.</p><p>Europe closed before the US rebound took hold. The DAX fell 1.13% and the STOXX 600 0.64%; no wire report gave a cause. Australia's ASX 200 fell 2.44% on Friday, the day the federal mid-year budget update showed larger deficits through 2030, though no report linked the equity drop to it. Asian rows on the dashboard are Thursday's closes.</p>",
+      "extra_rows": [
+        {"label": "Nasdaq Composite", "value": "23,587.96", "change": "+1.1%", "direction": "up", "note": "RTTNews close"},
+        {"label": "Philadelphia Semiconductor Index", "value": "9,167.84", "change": "+4.24%", "direction": "up", "note": "all 30 members up"},
+        {"label": "Broadcom", "change": "+8.72%", "direction": "up", "note": "chip rebound"},
+        {"label": "Micron", "change": "+6.62%", "direction": "up", "note": "reports 17 Dec"},
+        {"label": "ASML", "change": "+5.30%", "direction": "up", "note": "chip rebound"},
+        {"label": "Energy Select Sector SPDR (XLE)", "change": "−4.79%", "direction": "down", "note": "oil slump"},
+        {"label": "ExxonMobil", "change": "−5.17%", "direction": "down", "note": "oil slump"},
+        {"label": "United Airlines", "change": "+11%", "direction": "up", "note": "cheaper fuel"},
+        {"label": "GameStop", "change": "−10.54%", "direction": "down", "note": "600M-share ATM filing; −17.56% at 3:59 p.m. per StockTitan"},
+        {"label": "RH", "change": "−22.73%", "direction": "down", "note": "Q3 results, corrected margin outlook"},
+        {"label": "Stitch Fix", "change": "+55.41%", "direction": "up", "note": "quarterly results"}
+      ]
+    },
+    {
+      "id": "rates",
+      "title": "Rates",
+      "body_html": "<p>Treasuries rallied across the curve. The 5Y fell 4.1bp to 4.734% and the 10Y 4.6bp to 4.883%, both down more than 12bp on the week. The 3M bill was flat at 4.245%, which keeps a January hike priced at the front end. Fed speakers pulled the other way. Goolsbee said that \"at best inflation progress has stalled out,\" and Governor Cook said AI was the risk market contacts cited most in the latest Financial Stability Report (StockTitan). The 6% oil slide likely helped the long end, but no report confirmed it as the cause.</p><p>The latest January-hike probability found is from 30 November: 67.7% for a move to 4.25–4.50% (247WallSt). The previous wrap's estimate of about 80% is not confirmed by a current FedWatch reading. The outcome of Friday's federal funding deadline was also unconfirmed at publication. Gilt, Bund, JGB and UST 2Y closes were not available from sourced reports.</p>"
+    },
+    {
+      "id": "fx",
+      "title": "FX",
+      "body_html": "<p>The dollar held near a 21-month high and posted a seventh straight weekly gain, on the AI equity rout and hawkish Fed expectations (Business Recorder). The DXY eased 0.17% to 105.49 on Friday. The large 1D losses for EUR/USD (−0.93%), GBP/USD (−1.02%) and AUD/USD (−1.13%) mostly reflect Thursday's late slide: EUR/USD traded at $1.0768 in Friday's Asian session after a 1.2% Thursday fall, and is 1.0791 now. The Australian dollar also hit a yearly low of 0.6485 on Friday after the federal mid-year budget update showed larger deficits through 2030 (FXStreet). USD/JPY sat at 161.37, just below its recent 161.47 high, ahead of the BoJ on 18 December.</p>",
+      "extra_rows": [
+        {"label": "EUR/USD, Friday Asia", "value": "1.0768", "change": "−1.2% Thu", "direction": "down", "note": "Business Recorder"},
+        {"label": "AUD/USD yearly low", "value": "0.6485", "direction": "down", "note": "after budget update, FXStreet"}
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities",
+      "body_html": "<p>Crude had its worst day in months. Brent's February contract settled at $84.77, −$5.41 or −6.0%, and WTI's January contract at $77.20, −5.75%, both the lowest since August (Reuters via The Circuitry). The dashboard's Brent figure of $82.74 is Yahoo's rolled continuous contract, so it differs from the February settle. The US House had passed a fourth resolution curbing the president's Iran war powers on Thursday, and reports of strong Gulf exports and a 2027 glut added to the selling. Thin liquidity and CTA selling sped the move. Reports that Israeli Prime Minister Netanyahu has been ousted come from a single source and are unconfirmed. Brent lost 9.70% on the week.</p><p>Gold edged up 0.20% to $3,753.40 but is down 6.18% on the month; silver fell 0.99% and is down 15.41% on the month. Natural gas rose 0.68% and 11.64% on the week. No dated reports explained the metals or gas moves.</p>",
+      "extra_rows": [
+        {"label": "Brent Feb settle", "value": "$84.77", "change": "−6.0%", "direction": "down", "note": "lowest since August"},
+        {"label": "WTI Jan settle", "value": "$77.20", "change": "−5.75%", "direction": "down", "note": "lowest since 7 August"}
+      ]
+    },
+    {
+      "id": "crypto",
+      "title": "Crypto",
+      "body_html": "<p>Bitcoin sat at $46,725, −0.44% on the day and +3.01% on the week, inside the $44,000–52,000 range it has held since bouncing off the early-December low near $41,000. Total crypto market value fell 3.69% in 24 hours to $1.74 trillion, and no report explained the move. Spot bitcoin ETF flows have whipsawed: +$418.13M on 8 December (The Block), then −$41.1M on 10 December (single-source, TFTC). November's record outflow was about $6.2B. Glassnode flagged record realized losses and a first touch of its CVDD cycle-bottom signal in about four years. The post-quantum security scare that started the slide remains the overhang.</p>",
+      "extra_rows": [
+        {"label": "US spot BTC ETF flows, 10 Dec", "change": "−$41.1M", "direction": "down", "note": "single source (TFTC)"},
+        {"label": "US spot BTC ETF flows, 8 Dec", "change": "+$418.13M", "direction": "up", "note": "largest since 21 Oct (The Block)"}
+      ]
+    },
+    {
+      "id": "vol-credit",
+      "title": "Volatility & credit",
+      "body_html": "<p>The VIX fell 11.36% to 23.25, unwinding about half of Thursday's jump but still up 7.29% on the week. The MOVE index rose 1.75% to 87.59 even as yields fell. High yield (HYG +0.22%) and investment grade (LQD +0.04%) edged up. Spread levels were not available from sourced reports.</p>"
+    }
+  ],
+  "events": [
+    {"title": "Oil drops 6% on Middle East de-escalation hopes", "impact": "high", "body_html": "<p>Brent settled at $84.77 and WTI at $77.20, the lowest since August, after the House's fourth vote to curb Iran war powers, strong Gulf exports and 2027 glut fears. Energy stocks fell and airlines rallied, which moves inflation expectations and January-hike pricing.</p>"},
+    {"title": "Semiconductors lead a tech rebound", "impact": "high", "body_html": "<p>The Philadelphia Semiconductor Index rose 4.24%, with Broadcom +8.72% and Micron +6.62%, after Thursday's AI-financing sell-off. One day of buying does not settle the funding worry; Oracle on Monday does.</p>"},
+    {"title": "Goolsbee says inflation progress has stalled", "impact": "medium", "body_html": "<p>The Chicago Fed president said that \"at best inflation progress has stalled out,\" and Governor Cook said AI is the top risk cited in the Fed's Financial Stability Report. Both support the hawkish case into next week's PPI and retail sales.</p>"},
+    {"title": "Australian budget update hits the Aussie", "impact": "medium", "body_html": "<p>The federal mid-year budget update showed larger deficits through 2030, and AUD/USD hit a yearly low of 0.6485 (FXStreet). The ASX 200 fell 2.44% the same day.</p>"},
+    {"title": "GameStop files for a 600-million-share offering", "impact": "low", "body_html": "<p>The at-the-market filing sent the stock down at least 10.54% on dilution fears.</p>"}
+  ],
+  "calendar_include": [
+    "fxs:65d715f5-b083-44da-a84f-1609380e9a14",
+    "fxs:9b5e3fa3-76a8-4228-8b58-d1ec4ae353b7",
+    "fxs:28b447b9-60fb-451b-9c83-0373c800fe06",
+    "fxs:22619662-f304-46e6-b089-8482b804a832",
+    "fxs:84a101d5-6597-4df1-a851-6ece0c4eae8c",
+    "fxs:db7e299a-d1b0-403a-80d6-659e274435b0",
+    "fxs:fb577bfd-7b18-4543-bd30-35fda94811e6",
+    "fxs:9542d861-edec-4067-ba8e-d432b6581469"
+  ],
+  "calendar": [
+    {"date": "2026-12-11", "time_utc": "", "region": "US", "event": "Federal funding stopgap expires (outcome unconfirmed)", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2026-12-12", "time_utc": "", "region": "Crypto", "region_name": "Crypto", "event": "MemeCore token unlock, 56.11M M", "consensus": "", "prior": "", "importance": "low"},
+    {"date": "2026-12-14", "time_utc": "21:00", "region": "US", "event": "Oracle FQ2 earnings, after close", "consensus": "$1.56–1.93", "prior": "$1.95–2.26", "importance": "high"},
+    {"date": "2026-12-14", "time_utc": "", "region": "US", "event": "CFTC comment deadline on retail crypto trading proposal", "consensus": "", "prior": "", "importance": "low"},
+    {"date": "2026-12-16", "time_utc": "", "region": "US", "event": "FedEx FQ2 earnings, after close (date unconfirmed)", "consensus": "$5.27", "prior": "", "importance": "medium"},
+    {"date": "2026-12-16", "time_utc": "", "region": "US", "event": "Lennar FQ4 earnings (date unconfirmed)", "consensus": "$1.45–1.50", "prior": "", "importance": "medium"},
+    {"date": "2026-12-17", "time_utc": "12:00", "region": "US", "event": "Accenture FQ1 earnings, before open (consensus unconfirmed)", "consensus": "$3.95–3.99", "prior": "", "importance": "medium"},
+    {"date": "2026-12-17", "time_utc": "21:00", "region": "US", "event": "Micron FQ1 earnings, after close (guided $37.15–39.15)", "consensus": "$34.83–35.36", "prior": "$4.78", "importance": "high"},
+    {"date": "2026-12-17", "time_utc": "21:15", "region": "US", "event": "Nike FQ2 earnings, after close (consensus single-source)", "consensus": "$0.38–0.39", "prior": "", "importance": "medium"},
+    {"date": "2026-12-18", "time_utc": "", "region": "US", "event": "Quadruple witching; S&P 500 rebalance effective 21 Dec (Cheniere, Roivant added)", "consensus": "", "prior": "", "importance": "medium"}
+  ],
+  "outlook": {
+    "horizon": "Week of 14 Dec",
+    "summary_html": "<p>Four catalysts decide whether Friday's chip rebound holds. <b>Oracle's results on 14 December</b> test the AI-financing fears that drove Thursday's rout. <b>US PPI (15 December) and retail sales (16 December)</b> set January-hike pricing after Goolsbee's warning that inflation progress has stalled. <b>The ECB and BoE on 17 December</b>, with the BoJ on 18 December, decide whether the dollar's rate edge narrows. <b>Middle East de-escalation</b> now drives oil, and cheaper oil feeds back into inflation expectations. The interactions matter. Lower oil softens the hot-data scenario and helps Treasuries, which cushions tech even if Oracle disappoints. A weak Oracle plus hot PPI is still the worst mix for the Nasdaq 100, the VIX and Bitcoin. Quadruple witching on 18 December can amplify whatever direction the week takes.</p>",
+    "net": [
+      {"key": "NDX", "lean": "two-way", "event": "oracle-ai-credit", "level": "25,500", "why": "Round number about 3% below Friday's close; Oracle decides the direction"},
+      {"key": "SPX", "lean": "two-way", "event": "oracle-ai-credit", "level": "7,000", "why": "Round number 0.9% below the close, held through Thursday's rout"},
+      {"key": "VIX", "lean": "flat", "event": "oracle-ai-credit", "level": "20", "why": "Round number; dense event risk keeps a floor under implied vol until 18 December"},
+      {"key": "US10Y", "lean": "down", "event": "us-data", "level": "4.80%", "why": "Round number about 8bp below; cheaper oil tilts the data risk toward lower yields"},
+      {"key": "DXY", "lean": "two-way", "event": "ecb-boe", "level": "106.00", "why": "Round number above the 21-month high; an ECB hike is the main brake"},
+      {"key": "BRENT", "lean": "down", "event": "iran-oil", "level": "$80", "why": "Round number below Friday's continuous-contract close of $82.74"},
+      {"key": "GOLD", "lean": "two-way", "event": "us-data", "level": "$3,700", "why": "Round number just below the close; it held through the Fed and CPI"},
+      {"key": "BTC", "lean": "two-way", "event": "oracle-ai-credit", "level": "$44,000", "why": "Bottom of the $44,000–52,000 range; the early-December low near $41,000 sits below"}
+    ],
+    "events": [
+      {
+        "id": "oracle-ai-credit",
+        "title": "Oracle results and AI-financing stress",
+        "when": "2026-12-14",
+        "time_utc": "21:00",
+        "resolves": "",
+        "why": "Oracle's capex and funding update is the first hard test of the AI-financing fears behind Thursday's 3% drop; Friday's chip bounce priced some relief already.",
+        "scenarios": [
+          {"id": "mixed-chop", "name": "Mixed results; AI stocks chop", "probability": "45%", "body_html": "<p>Oracle meets estimates without new clarity on funding capex. Confirmed by the Nasdaq 100 holding 25,500–26,800 and the VIX between 20 and 26.</p>"},
+          {"id": "credit-stress", "name": "Funding worries deepen", "probability": "30%", "body_html": "<p>A weak guide, higher capex or new debt raises AI credit stress again. Confirmed by the Nasdaq 100 below 25,500 and the VIX above 27.</p>"},
+          {"id": "relief-rally", "name": "Funding clarity sparks a tech relief rally", "probability": "25%", "body_html": "<p>Strong cloud backlog and a credible funding plan extend Friday's chip rebound. Confirmed by the Nasdaq 100 above 26,800 and the VIX below 20.</p>"}
+        ],
+        "assets": [
+          {"key": "NDX", "moves": {"mixed-chop": {"dir": "flat", "target": "25,500–26,800"}, "credit-stress": {"dir": "down", "target": "<25,500"}, "relief-rally": {"dir": "up", "target": ">26,800"}}},
+          {"key": "VIX", "moves": {"mixed-chop": {"dir": "flat", "target": "20–26"}, "credit-stress": {"dir": "up", "target": ">27"}, "relief-rally": {"dir": "down", "target": "<20"}}},
+          {"key": "HYG", "moves": {"mixed-chop": {"dir": "flat"}, "credit-stress": {"dir": "down"}, "relief-rally": {"dir": "up"}}},
+          {"label": "Oracle", "moves": {"mixed-chop": {"dir": "flat"}, "credit-stress": {"dir": "down"}, "relief-rally": {"dir": "up"}}}
+        ]
+      },
+      {
+        "id": "us-data",
+        "title": "US PPI and retail sales vs January-hike pricing",
+        "when": "2026-12-16",
+        "time_utc": "13:30",
+        "resolves": "",
+        "why": "PPI on 15 December (core consensus +0.2% m/m) and retail sales on 16 December (0.0%) decide whether a January hike firms up after Goolsbee's stalled-inflation warning.",
+        "scenarios": [
+          {"id": "firm-in-line", "name": "Data in line; January odds stay near 80%", "probability": "50%", "body_html": "<p>PPI and retail sales land near consensus and hike pricing holds. Confirmed by the 10Y at 4.80–4.95% and the DXY at 104.8–106.0.</p>"},
+          {"id": "hot-data", "name": "Hot PPI or retail sales lock in a January hike", "probability": "25%", "body_html": "<p>Strong prints push January odds toward certainty and lift the front end; cheaper oil makes this less likely. Confirmed by the 5Y above 4.85% and the DXY above 106.</p>"},
+          {"id": "soft-data", "name": "Soft data trims January-hike odds", "probability": "25%", "body_html": "<p>A weak consumer and cooler pipeline prices, helped by the oil slide, pull hike odds lower. Confirmed by the 10Y below 4.80% and gold above $3,800.</p>"}
+        ],
+        "assets": [
+          {"key": "US5Y", "moves": {"firm-in-line": {"dir": "flat", "target": "4.65–4.85%"}, "hot-data": {"dir": "up", "target": ">4.85%"}, "soft-data": {"dir": "down", "target": "<4.65%"}}},
+          {"key": "US10Y", "moves": {"firm-in-line": {"dir": "flat", "target": "4.80–4.95%"}, "hot-data": {"dir": "up", "target": "4.95–5.05%"}, "soft-data": {"dir": "down", "target": "<4.80%"}}},
+          {"key": "DXY", "moves": {"firm-in-line": {"dir": "flat", "target": "104.8–106.0"}, "hot-data": {"dir": "up", "target": ">106.0"}, "soft-data": {"dir": "down", "target": "<104.8"}}},
+          {"key": "GOLD", "moves": {"firm-in-line": {"dir": "flat", "target": "$3,650–3,800"}, "hot-data": {"dir": "down", "target": "<$3,650"}, "soft-data": {"dir": "up", "target": ">$3,800"}}}
+        ]
+      },
+      {
+        "id": "ecb-boe",
+        "title": "ECB decision, with the BoE the same day",
+        "when": "2026-12-17",
+        "time_utc": "13:15",
+        "resolves": "",
+        "why": "Consensus sees the ECB deposit rate at 2.75% from 2.50%, and the BoE votes the same day at 4.00%; guidance decides whether EUR/USD stops sliding from a one-year low.",
+        "scenarios": [
+          {"id": "ecb-hike-cautious", "name": "ECB hikes 25bp, no commitment to more", "probability": "55%", "body_html": "<p>The deposit rate goes to 2.75% and Lagarde keeps options open. Confirmed by EUR/USD holding 1.07–1.09.</p>"},
+          {"id": "ecb-hawkish", "name": "ECB hikes and signals more", "probability": "25%", "body_html": "<p>A hike plus guidance toward further tightening narrows the gap with the Fed. Confirmed by EUR/USD above 1.09 and the STOXX 600 lagging.</p>"},
+          {"id": "ecb-holds", "name": "ECB holds at 2.50%", "probability": "20%", "body_html": "<p>Growth worries and lower oil keep the ECB on hold. Confirmed by EUR/USD below 1.07 and the DXY above 106.</p>"}
+        ],
+        "assets": [
+          {"key": "EURUSD", "moves": {"ecb-hike-cautious": {"dir": "flat", "target": "1.07–1.09"}, "ecb-hawkish": {"dir": "up", "target": ">1.09"}, "ecb-holds": {"dir": "down", "target": "<1.07"}}},
+          {"key": "STOXX600", "moves": {"ecb-hike-cautious": {"dir": "flat"}, "ecb-hawkish": {"dir": "down"}, "ecb-holds": {"dir": "up"}}},
+          {"label": "Bund 10Y", "moves": {"ecb-hike-cautious": {"dir": "flat"}, "ecb-hawkish": {"dir": "up"}, "ecb-holds": {"dir": "down"}}}
+        ]
+      },
+      {
+        "id": "iran-oil",
+        "title": "Middle East de-escalation and the oil risk premium",
+        "when": "ongoing",
+        "time_utc": "",
+        "resolves": "a confirmed truce or Iran deal, or renewed attacks on Gulf supply",
+        "why": "Friday's 6% drop removed much of the war premium; crude now trades on truce headlines and 2027 glut fears.",
+        "scenarios": [
+          {"id": "truce-hopes-hold", "name": "Truce hopes hold; Brent drifts", "probability": "50%", "body_html": "<p>No deal is signed but attacks do not hit supply, and glut fears cap rallies. Confirmed by Brent (continuous) holding $78–88.</p>"},
+          {"id": "premium-returns", "name": "Talks stall and the risk premium returns", "probability": "30%", "body_html": "<p>A collapse of truce hopes or a supply hit reverses Friday's move. Confirmed by Brent back above $88 and energy stocks outperforming.</p>"},
+          {"id": "deal-confirmed", "name": "Deal confirmed; crude breaks lower", "probability": "20%", "body_html": "<p>A verified de-escalation adds to the 2027 surplus story. Confirmed by Brent below $78 and US 10Y breakevens falling.</p>"}
+        ],
+        "assets": [
+          {"key": "BRENT", "moves": {"truce-hopes-hold": {"dir": "flat", "target": "$78–88"}, "premium-returns": {"dir": "up", "target": ">$88"}, "deal-confirmed": {"dir": "down", "target": "<$78"}}},
+          {"key": "WTI", "moves": {"truce-hopes-hold": {"dir": "flat", "target": "$72–82"}, "premium-returns": {"dir": "up", "target": ">$82"}, "deal-confirmed": {"dir": "down", "target": "<$72"}}},
+          {"label": "Energy Select Sector SPDR (XLE)", "moves": {"truce-hopes-hold": {"dir": "flat"}, "premium-returns": {"dir": "up"}, "deal-confirmed": {"dir": "down"}}},
+          {"key": "US10Y", "moves": {"truce-hopes-hold": {"dir": "flat"}, "premium-returns": {"dir": "up"}, "deal-confirmed": {"dir": "down"}}}
+        ]
+      }
+    ],
+    "calls": [
+      {"id": "20261211-1", "text": "The Nasdaq 100 holds 25,500 through Oracle and quad witching", "horizon": "week", "check": "NDX >= 25500 on 2026-12-18", "event": "oracle-ai-credit"},
+      {"id": "20261211-2", "text": "Brent ends next week below $90", "horizon": "week", "check": "BRENT < 90 on 2026-12-18", "event": "iran-oil"},
+      {"id": "20261211-3", "text": "The US 5Y ends next week below 4.85%", "horizon": "week", "check": "US5Y < 4.85 on 2026-12-18", "event": "us-data"},
+      {"id": "20261211-4", "text": "EUR/USD holds 1.0700 through the ECB", "horizon": "week", "check": "EURUSD >= 1.07 on 2026-12-18", "event": "ecb-boe"},
+      {"id": "20261211-5", "text": "Gold holds $3,650 through PPI and retail sales", "horizon": "week", "check": "GOLD >= 3650 on 2026-12-18", "event": "us-data"}
+    ]
+  },
+  "scorecard": {
+    "wrap_date": "2026-12-10",
+    "items": [
+      {"id": "20261210-1", "text": "The S&P 500 holds 6,900 through Oracle's results", "result": "pending", "note": "Resolves 18 Dec; 7,066.17 now", "horizon": "week", "check": "SPX >= 6900 on 2026-12-18"},
+      {"id": "20261210-2", "text": "The VIX ends next week above 20", "result": "pending", "note": "Resolves 18 Dec; 23.25 now", "horizon": "week", "check": "VIX >= 20 on 2026-12-18"},
+      {"id": "20261210-3", "text": "The US 10Y ends next week below 5.00%", "result": "pending", "note": "Resolves 18 Dec; 4.883% now", "horizon": "week", "check": "US10Y < 5.00 on 2026-12-18"},
+      {"id": "20261210-4", "text": "The US Dollar Index ends next week above 104.50", "result": "pending", "note": "Resolves 18 Dec; 105.49 now", "horizon": "week", "check": "DXY >= 104.5 on 2026-12-18"},
+      {"id": "20261210-5", "text": "Bitcoin holds $42,000 through next week", "result": "pending", "note": "Resolves 18 Dec; $46,725 now", "horizon": "week", "check": "BTC >= 42000 on 2026-12-18"},
+      {"id": "20261209-1", "text": "The US 10Y ends the week below 5.00%", "result": "hit", "note": "Closed 4.883%"},
+      {"id": "20261209-3", "text": "Gold holds $3,800 into Friday", "result": "miss", "note": "Closed $3,753.40"},
+      {"id": "20261209-4", "text": "Bitcoin holds $46,000 into Friday", "result": "hit", "note": "$46,725 at run time"},
+      {"id": "20261209-5", "text": "The VIX ends the week below 22", "result": "miss", "note": "Closed 23.25"},
+      {"id": "20261208-1", "text": "The Nasdaq 100 ends the week above 26,000", "result": "hit", "note": "Closed 26,312.85 after a +1.28% Friday"},
+      {"id": "20261208-2", "text": "The US 5Y ends the week below 4.95%", "result": "hit", "note": "Closed 4.734%"},
+      {"id": "20261208-3", "text": "The US Dollar Index ends the week below 105.50", "result": "hit", "note": "Closed 105.49, just inside"},
+      {"id": "20261208-4", "text": "Bitcoin holds $44,000 into Friday", "result": "hit", "note": "$46,725 at run time"},
+      {"id": "20261207-1", "text": "The S&P 500 ends the week above 7,100", "result": "miss", "note": "Closed 7,066.17"},
+      {"id": "20261207-2", "text": "The VIX ends the week below 25", "result": "hit", "note": "Closed 23.25"},
+      {"id": "20261207-3", "text": "Brent ends the week below $92", "result": "hit", "note": "Closed $82.74; Feb settle $84.77"},
+      {"id": "20261207-4", "text": "USD/JPY stays below 162 into Friday", "result": "hit", "note": "161.37"},
+      {"id": "20261206-2", "text": "Bitcoin holds above $40,000 into Friday", "result": "hit", "note": "$46,725 at run time; the low was near $41,000"},
+      {"id": "20261206-3", "text": "The US 10Y ends the week below 5.10%", "result": "hit", "note": "Closed 4.883%"},
+      {"id": "20261206-4", "text": "Gold holds $3,700 through the Fed and CPI", "result": "hit", "note": "Closed $3,753.40"}
+    ]
+  },
+  "sources": [
+    {"title": "Nasdaq regains some ground but Dow sees further downside", "url": "https://www.rttnews.com/3722772/nasdaq-regains-some-ground-but-dow-sees-further-downside.aspx", "publisher": "RTTNews", "date": "2026-12-11"},
+    {"title": "Nasdaq Composite jumped more than 1% on Friday as tech shares recovered", "url": "https://news-usa.today/nasdaq-composite-jumped-more-than-1-on-friday-as-tech-shares-recovered/", "publisher": "News USA Today", "date": "2026-12-11"},
+    {"title": "Stock market today live, December 11, 2026", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026", "publisher": "StockTitan", "date": "2026-12-11"},
+    {"title": "WTI settles at $77.20 and Brent at $84.77, the lowest since August", "url": "https://thecircuitry.to/article/wti-settles-at-7720-and-brent-at-8477-the-lowest-since-august-mxji6cbt", "publisher": "The Circuitry (citing Reuters)", "date": "2026-12-11"},
+    {"title": "Oil settles about 6% lower on Friday", "url": "https://globaleye24.com/news/oil-settles-about-6-pct-lower-on-friday-4845", "publisher": "Globaleye24", "date": "2026-12-11"},
+    {"title": "King dollar reigns as AI trade turns sour", "url": "https://brecorder.com/news/40453139/king-dollar-reigns-as-ai-trade-turns-sour", "publisher": "Business Recorder", "date": "2026-12-11"},
+    {"title": "AUD/USD price forecast: downfall extends below 0.6500", "url": "https://fxstreet.com/news/aud-usd-price-forecast-downfall-extends-below-06500-as-us-dollar-extends-rally-202612110628", "publisher": "FXStreet", "date": "2026-12-11"},
+    {"title": "Australian dollar plunges 1.5% as AI fears trigger risk-off rout", "url": "https://www.fxstreet.com/news/australian-dollar-plunges-15-as-ai-fears-trigger-risk-off-rout-202612102140", "publisher": "FXStreet", "date": "2026-12-10"},
+    {"title": "ECB set to hike rates one more time", "url": "https://www.fxstreet.com/analysis/ecb-set-to-hike-rates-one-more-time-202612091404", "publisher": "FXStreet", "date": "2026-12-09"},
+    {"title": "Traders now see the Fed hiking rates in December and again in January", "url": "https://247wallst.com/investing/2026/12/01/traders-now-see-the-fed-hiking-rates-in-december-and-again-in-january/", "publisher": "247WallSt", "date": "2026-12-01"},
+    {"title": "Spot bitcoin ETFs log $418 million inflow", "url": "https://theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566", "publisher": "The Block", "date": "2026-12-09"},
+    {"title": "Bitcoin ETF flows, December 2026", "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026", "publisher": "TFTC", "date": "2026-12-11"},
+    {"title": "Bitcoin retakes $50,000 as Glassnode flags a rare cycle-bottom signal", "url": "https://unchainedcrypto.com/bitcoin-retakes-50000-as-glassnode-flags-a-rare-cycle-bottom-signal/", "publisher": "Unchained"},
+    {"title": "Oracle sets the date for its second quarter fiscal year 2027 earnings announcement", "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx", "publisher": "Oracle", "date": "2026-12-07"},
+    {"title": "Micron: a look at memory ahead of Q1 2027 earnings", "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/micron-a-look-at-memory-ahead-of-q1-2027-earning", "publisher": "S&P Global", "date": "2026-12-08"},
+    {"title": "Accenture to announce first-quarter fiscal 2027 results", "url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results", "publisher": "Accenture", "date": "2026-12-01"},
+    {"title": "Cheniere Energy and Roivant Sciences set to join S&P 500", "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600", "publisher": "S&P Dow Jones Indices", "date": "2026-12-04"},
+    {"title": "Congress negotiating new continuing resolution to avoid a government shutdown", "url": "https://www.nlc.org/article/2026/12/07/congress-negotiating-new-continuing-resolution-to-avoid-a-government-shutdown/", "publisher": "NLC", "date": "2026-12-07"},
+    {"title": "Token unlocks, second week of December 2026", "url": "https://beincrypto.com/token-unlocks-second-week-of-december-2026/", "publisher": "BeInCrypto"}
+  ]
+}
