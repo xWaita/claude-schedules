@@ -1,0 +1,1089 @@
+{
+ "date": "2026-12-17",
+ "edition": "weekday",
+ "headline": "Nvidia leads a +4.39% Nasdaq 100 surge as AI stocks rebound; the BoE's surprise hold knocks sterling",
+ "dek": "The S&P 500 rose +3.19% as Nvidia gained about 10% during Commerce Secretary Lutnick's Senate testimony, while Treasuries sold off (US 10Y +7.6bp) on quarter-end rebalancing and firmer oil. The ECB hiked to 2.75% as expected, the BoE held 5–4 against a hike consensus, and Micron beat but slipped about 5% after hours on a narrow guide.",
+ "takeaways": [
+  "<b>Nasdaq 100 +4.39% to 27,406.29, S&amp;P 500 +3.19% to 7,196.60</b>: Nvidia rose about +8% to +12% (intraday reports differ) as Lutnick's Senate testimony on chip exports brought no new curbs, and AI names from Arm (+12%) to Astera Labs (+13%) followed (CNBC). No close-of-day wire gave a single cause; the VIX fell −14.26% to 20.38.",
+  "<b>Micron −5% after hours</b> despite FQ1 EPS of $39.93 against $38.38 expected; its FQ2 revenue guide of $68bn ±$1.5bn only narrowly beat the $67.64bn consensus (CNBC). Friday's open, with quarterly expiry, tests whether the AI rally holds.",
+  "<b>US 10Y +7.6bp to 4.971%, UST 2Y +8.5bp to 4.796%</b>: bonds sold off as JPMorgan estimated ~$140bn of quarter-end rebalancing out of bonds, and claims fell to 181k against 195k expected (Newsquawk). A weak Philly Fed (2.3 vs 12.0) and housing starts (−7.1%) did not stop it.",
+  "<b>GBP/USD −0.40% to 1.2790</b>: the BoE held Bank Rate at 4.00% on a 5–4 vote against a hike consensus, saying a February hike is \"possible\". The ECB hiked 25bp to a 2.75% deposit rate with no commitment to more, and EUR/USD fell −0.26% to 1.0732.",
+  "<b>Brent +3.38% to $87.46, gold +2.07% to $3,714.20</b>: tanker attacks spread from Basra to the Saudi coast and Djibouti, and US crude stocks fell −2.1M bbl. Gold and silver (+4.41%) bounced as the dollar eased from a 21-month high (CNBC)."
+ ],
+ "sections": [
+  {
+   "id": "equities",
+   "title": "Equities",
+   "body_html": "<p>US stocks had a broad, tech-led rally. The Nasdaq 100 rose +4.39%, the S&amp;P 500 +3.19%, the Russell 2000 +2.34% and the Dow +2.21%. Nvidia led, up about +8% to +12% in intraday reports, as Commerce Secretary Lutnick's Senate Banking testimony on chip export controls brought no new restrictions (CNBC, CoinDesk). A single-source report of a $500bn Apollo and Goldman Sachs financing structure for Nvidia chips eased AI-funding worries (XTB, unconfirmed). Wolfspeed jumped about +37% on a $600M silicon-carbide deal with Micron, and Arm (+12%), Astera Labs (+13%), Bloom Energy (+11%) and CoreWeave (+8%) followed. Crypto stocks rose with bitcoin: Galaxy +14%, Strategy +10%. All single-stock moves are intraday figures; no close-of-day wire confirmed them.</p><p>Company news split the tape. Accenture rose about +7% premarket on EPS of $4.06 against $3.94, and CarMax +7.5% on EPS of $0.76 against $0.42. Moderna rose +27% premarket on early bladder-cancer data with Merck's Keytruda. Lennar fell about −7% after its revenue miss, and MillerKnoll −18% after cutting its guide. After the close, Micron beat on EPS ($39.93 vs $38.38) and revenue ($63.61bn vs $62.16bn), but its guide only narrowly cleared consensus and the stock fell about −5% after hours. Nike fell −2% after hours on EPS of $0.37 against $0.38.</p><p>Europe followed US futures: the STOXX 600 rose +1.19%, the DAX +1.42%, the FTSE 100 +0.95% and the CAC 40 +0.77%, with the ECB hike priced. The dashboard's Nikkei, Hang Seng, Shanghai, KOSPI and Sensex rows are Wednesday's sessions; one intraday note had the Nikkei +1.44% and Taiwan about +4% on Thursday on a new TSMC US plant (XTB, single source).</p>",
+   "extra_rows": [
+    {
+     "label": "Micron",
+     "change": "−5%",
+     "direction": "down",
+     "note": "After hours; FQ1 EPS $39.93 vs $38.38, narrow guide beat"
+    },
+    {
+     "label": "Nvidia",
+     "change": "+8–12%",
+     "direction": "up",
+     "note": "Intraday range across reports; Lutnick testimony"
+    },
+    {
+     "label": "Wolfspeed",
+     "change": "+37%",
+     "direction": "up",
+     "note": "$600M silicon-carbide deal with Micron; intraday"
+    },
+    {
+     "label": "Arm",
+     "change": "+12%",
+     "direction": "up",
+     "note": "AI rebound; intraday"
+    },
+    {
+     "label": "Accenture",
+     "change": "+7%",
+     "direction": "up",
+     "note": "Premarket; EPS $4.06 vs $3.94"
+    },
+    {
+     "label": "Lennar",
+     "change": "−7%",
+     "direction": "down",
+     "note": "Premarket; Q4 revenue $7.65bn vs $8.82bn"
+    },
+    {
+     "label": "Nike",
+     "change": "−2%",
+     "direction": "down",
+     "note": "After hours; EPS $0.37 vs $0.38"
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "title": "Rates",
+   "body_html": "<p>Treasuries sold off in a bear flattener. The UST 2Y rose +8.5bp to 4.796% (Newsquawk settlement), the 5Y +8.0bp to 4.805%, the 10Y +7.6bp to 4.971% and the 30Y +6.6bp to 5.364%. Newsquawk cited the tech-led rally, a JPMorgan estimate of ~$140bn of quarter-end rebalancing out of bonds, and firmer oil. Initial claims fell to 181k against 195k expected, though cyberattacks on state labour departments may distort the count. Weak data did not hold yields down: the Philly Fed fell to 2.3 against 12.0 expected, housing starts −7.1% to 1.191M and pending home sales −0.6%. Cleveland Fed's Hammack said the Fed likely needs \"a few more\" small hikes in 2027.</p><p>The ECB raised all three key rates 25bp, taking the deposit rate to 2.75% from 23 December. Lagarde described a \"cloud of uncertainty\" and most members declined to commit to a path. The BoE held at 4.00% on a 5–4 vote, with Greene, Lombardelli, Mann and Pill voting to hike; it said a further increase \"as soon as February is possible\". European yields rose with Treasuries: the Bund 10Y and Gilt 10Y were each about +8.9bp intraday, while the Gilt 2Y dipped after the BoE. Closing European levels were not confirmed, and sources disagree on the Bund level.</p>",
+   "extra_rows": [
+    {
+     "label": "UST 2Y",
+     "value": "4.796%",
+     "change": "+8.5bp",
+     "direction": "up",
+     "note": "Settlement; Newsquawk"
+    },
+    {
+     "label": "Bund 10Y",
+     "value": "3.196%",
+     "change": "+8.9bp",
+     "direction": "up",
+     "note": "Intraday; another source shows ~3.10%"
+    },
+    {
+     "label": "Gilt 10Y",
+     "value": "5.056%",
+     "change": "+8.9bp",
+     "direction": "up",
+     "note": "Intraday; another source shows ~4.97%"
+    },
+    {
+     "label": "ECB deposit rate",
+     "value": "2.75%",
+     "change": "+25bp",
+     "direction": "up",
+     "note": "Effective 23 Dec; no forward commitment"
+    },
+    {
+     "label": "BoE Bank Rate",
+     "value": "4.00%",
+     "change": "0bp",
+     "direction": "flat",
+     "note": "5–4 vote; consensus was a hike to 4.25%"
+    }
+   ]
+  },
+  {
+   "id": "fx",
+   "title": "FX",
+   "body_html": "<p>The dollar eased: the DXY fell −0.49% to 106.09 despite higher US yields, after touching a weekly high of 106.65 (Newsquawk). Sterling was the weakest major, with GBP/USD −0.40% to 1.2790 after the BoE's surprise hold. EUR/USD rose to about 1.0723 on the ECB hike, then slipped when Lagarde gave no commitment to more (Babypips, intraday). It closed −0.26% at 1.0732. USD/JPY fell −0.40% to 161.50 ahead of Friday's BoJ decision, dipping toward 161 at one point. AUD/USD rose +0.27% to 0.6448 with risk appetite, though November jobs missed (+17.9k vs +25k) even as unemployment fell to 4.8% (single source). USD/CNY eased −0.19% to 6.6975 as the PBoC defended the yuan (XTB).</p>"
+  },
+  {
+   "id": "commodities",
+   "title": "Commodities",
+   "body_html": "<p>Oil rose for a second day. Brent gained +3.38% to $87.46 and WTI +3.46% to $80.64 as tanker attacks spread: drones hit two tankers loading near Basra, a tanker was struck about 96 nmi off Saudi Arabia's Ras Al Khafji, and one sank after a projectile hit it near Djibouti, with four crew missing (The National, UKMTO). The IRGC navy claimed four tankers were burning in Hormuz and declared a \"new phase of management\" (unverified). EIA data showed US crude stocks −2.1M bbl to 422.5M bbl, against an expected build. Brent is still −6.10% over a month on glut worries. Natural gas fell −6.85% to $3.63; no report gave a cause.</p><p>Gold rose +2.07% to $3,714.20, recovering from Wednesday's two-week low of $3,613.08 as the dollar eased from a 21-month high (CNBC). The Fed's signal of more hikes, with ~82% odds of a January move, caps the upside; Kitco flags resistance at $3,800. Silver outran gold at +4.41% to $43.61, platinum rose about +2.3% and palladium +3.7% (intraday). Copper gained +3.67% to $5.487/lb with the risk rally and the softer dollar; no copper-specific news was found.</p>",
+   "extra_rows": [
+    {
+     "label": "US crude stocks",
+     "value": "422.5M bbl",
+     "change": "−2.1M bbl 1W",
+     "direction": "down",
+     "note": "EIA, week to 11 Dec; a build was expected"
+    },
+    {
+     "label": "Platinum",
+     "value": "$1,321",
+     "change": "+2.3%",
+     "direction": "up",
+     "note": "Intraday; CNBC"
+    },
+    {
+     "label": "Palladium",
+     "value": "$915.95",
+     "change": "+3.7%",
+     "direction": "up",
+     "note": "Intraday; CNBC"
+    }
+   ]
+  },
+  {
+   "id": "crypto",
+   "title": "Crypto",
+   "body_html": "<p>Bitcoin rose +4.07% to $45,639 at run time, about +8% off Wednesday's low near $42,450 (CoinMarketCap). The move was a short squeeze: shorts made up $178.7M of ~$227M in 24-hour liquidations (CoinGlass), while US spot bitcoin ETFs lost −$281.6M on Wednesday, their fifth straight outflow day (SoSoValue). Ether outperformed at +8.89% to $1,473.90 and retook second place by market value from Tether, with a lift from Vitalik Buterin's post on quantum safety. Solana rose +5.37% to $57.25; no specific cause was found.</p><p>The bounce sits inside a downtrend: bitcoin is −29.67% over a month, and the Fear &amp; Greed index read 5 (extreme fear). Short-term holders sent 1.4M BTC to exchanges at a loss over 30 days, the most since mid-2022 (CryptoQuant). Total market value was $1.72tn at run time with bitcoin dominance at 53.23%. In policy, SEC staff said lending non-security crypto through certain permissionless DeFi pools needs no registration, and Robinhood applied for a national trust bank charter.</p>",
+   "extra_rows": [
+    {
+     "label": "US spot BTC ETF flows",
+     "value": "−$281.6M",
+     "direction": "down",
+     "note": "Wednesday; 5th straight outflow day (SoSoValue)"
+    },
+    {
+     "label": "Liquidations, 24h",
+     "value": "$227.3M",
+     "note": "Shorts $178.7M, longs $48.6M (CoinGlass)"
+    },
+    {
+     "label": "BTC futures open interest",
+     "value": "~800,000 BTC",
+     "note": "Near a one-year high (CoinMarketCap)"
+    },
+    {
+     "label": "Fear & Greed index",
+     "value": "5",
+     "note": "Extreme fear (CoinMarketCap)"
+    }
+   ]
+  },
+  {
+   "id": "vol-credit",
+   "title": "Volatility & credit",
+   "body_html": "<p>The VIX fell −14.26% to 20.38, just above the 20 threshold, as equities surged; it is −22.30% on the week. The MOVE index rose +1.48% to 87.84 as Treasuries sold off, so rate volatility rose while equity volatility fell. HYG rose +0.24% with stocks, while LQD fell −0.19% on higher yields. No IG or HY spread readings dated Thursday were found. Friday's quarterly expiry and S&amp;P rebalance can swing closing-auction volume and volatility.</p>"
+  }
+ ],
+ "events": [
+  {
+   "title": "Nvidia leads an AI rebound during Lutnick's testimony",
+   "impact": "high",
+   "body_html": "<p>Nvidia rose about 10% as Commerce Secretary Lutnick's Senate testimony on chip export controls brought no new curbs, and the Nasdaq 100 gained +4.39%. The rally extends Wednesday's chip rebound, which makes Micron's after-hours dip Friday's test.</p>"
+  },
+  {
+   "title": "BoE holds 5–4 against a hike consensus",
+   "impact": "high",
+   "body_html": "<p>The BoE kept Bank Rate at 4.00%; four members voted to hike. Bailey said his view of inflation news had shifted \"a little to the downside\". GBP/USD fell −0.40%, and February is now live for a hike.</p>"
+  },
+  {
+   "title": "ECB hikes to 2.75% without committing to more",
+   "impact": "high",
+   "body_html": "<p>The ECB raised rates 25bp, as expected, and Lagarde said the outlook is \"highly uncertain\". The euro gave back an initial pop, closing −0.26% at 1.0732.</p>"
+  },
+  {
+   "title": "Micron beats but slips after hours on a narrow guide",
+   "impact": "medium",
+   "body_html": "<p>FQ1 EPS was $39.93 against $38.38, and the FQ2 guide of $68bn ±$1.5bn revenue and $43.50 EPS edged past consensus. The stock fell about −5% after hours after rising in the session.</p>"
+  },
+  {
+   "title": "Tanker attacks spread across the Gulf",
+   "impact": "medium",
+   "body_html": "<p>Attacks hit tankers near Basra and off the Saudi coast, and one sank near Djibouti; the IRGC's Hormuz claims are unverified. Combined with a −2.1M bbl US crude draw, Brent rose +3.38%.</p>"
+  },
+  {
+   "title": "Treasuries sell off on rebalancing and strong claims",
+   "impact": "medium",
+   "body_html": "<p>The UST 2Y rose +8.5bp to 4.796% as claims fell to 181k and JPMorgan estimated ~$140bn of quarter-end rebalancing out of bonds. Higher yields did not lift the dollar.</p>"
+  }
+ ],
+ "calendar_include": [
+  "fxs:84a101d5-6597-4df1-a851-6ece0c4eae8c",
+  "fxs:036fcf7b-18a1-4d9f-a151-d8886a2fc487",
+  "fxs:935aa3f2-c02f-4977-80df-3dc185789928",
+  "fxs:fb577bfd-7b18-4543-bd30-35fda94811e6",
+  "fxs:9d9cbe3a-5dc8-4576-926d-29f3e5b823ae",
+  "fxs:f77bac40-d21f-44e0-959f-c371a412e380",
+  "fxs:a35881ea-8f95-4f27-99d1-fd78893eeb66",
+  "fxs:c6b0b6ab-4bc5-486c-8d1d-244c220d7aca",
+  "fxs:aae3d45c-d716-42f0-8c67-463b2b45625a",
+  "fxs:cba09b8d-9c27-4cea-9c92-18fab5057394"
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-17",
+   "time_utc": "21:00",
+   "region": "US",
+   "event": "Micron earnings, after close (reported: EPS $39.93 beat; shares −5% after hours)",
+   "consensus": "$38.28–38.50",
+   "prior": "$4.78",
+   "importance": "high"
+  },
+  {
+   "date": "2026-12-17",
+   "time_utc": "",
+   "region": "US",
+   "event": "Nike earnings, after close (reported: EPS $0.37)",
+   "consensus": "$0.39",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "date": "2026-12-18",
+   "time_utc": "",
+   "region": "US",
+   "event": "Quad witching: quarterly index futures and options expiry",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "date": "2026-12-18",
+   "time_utc": "",
+   "region": "US",
+   "event": "Carnival earnings, before open (time unconfirmed)",
+   "consensus": "$0.22",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "date": "2026-12-18",
+   "time_utc": "",
+   "region": "US",
+   "event": "Darden Restaurants earnings, before open (time unconfirmed)",
+   "consensus": "$2.26",
+   "prior": "",
+   "importance": "low"
+  },
+  {
+   "date": "2026-12-20",
+   "time_utc": "15:00",
+   "region": "Crypto",
+   "region_name": "Crypto (global)",
+   "event": "LayerZero (ZRO) token unlock, $16.3M",
+   "consensus": "",
+   "prior": "",
+   "importance": "low"
+  },
+  {
+   "date": "2026-12-21",
+   "time_utc": "",
+   "region": "US",
+   "event": "S&P 500 quarterly rebalance effective at the open",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "date": "2026-12-21",
+   "time_utc": "",
+   "region": "US",
+   "event": "13- and 26-week T-bill auctions",
+   "consensus": "",
+   "prior": "",
+   "importance": "low"
+  },
+  {
+   "date": "2026-12-24",
+   "time_utc": "18:00",
+   "region": "US",
+   "event": "Christmas Eve: US stocks close early at 1 p.m. ET (bonds 2 p.m.); closed 25 Dec",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  }
+ ],
+ "outlook": {
+  "horizon": "To 24 Dec",
+  "summary_html": "<p>Four catalysts remain before Christmas. Friday's open decides whether the AI rally survives Micron's after-hours dip, with quarterly expiry amplifying the move. The BoJ decides on Friday morning in Tokyo, with a hike to 1.50% priced, so Ueda's guidance decides whether USD/JPY breaks 160. The Gulf tanker attacks keep oil's risk premium alive. Core PCE on 23 December tests the ~82% odds of a January Fed hike. They interact: a hot PCE plus a supply hit to oil would push yields above 5% and threaten the equity rally, while a hawkish BoJ and a cooler PCE would let the dollar slide further. Thin holiday liquidity from 24 December magnifies any move.</p>",
+  "net": [
+   {
+    "key": "NDX",
+    "lean": "two-way",
+    "event": "oracle-ai-credit",
+    "level": "26,800",
+    "why": "Event level: about −2% from here, roughly half of Thursday's jump"
+   },
+   {
+    "key": "SPX",
+    "lean": "two-way",
+    "event": "oracle-ai-credit",
+    "level": "7,000",
+    "why": "Round number 2.7% below; a close under it erases the rally"
+   },
+   {
+    "key": "VIX",
+    "lean": "flat",
+    "event": "oracle-ai-credit",
+    "level": "20",
+    "why": "Calm threshold; expiry and holiday liquidity keep it near"
+   },
+   {
+    "key": "USDJPY",
+    "lean": "down",
+    "event": "boj",
+    "level": "160.00",
+    "why": "Round number; a hawkish BoJ breaks it"
+   },
+   {
+    "key": "BRENT",
+    "lean": "up",
+    "event": "iran-oil",
+    "level": "$90",
+    "why": "Round number; a confirmed supply loss opens it"
+   },
+   {
+    "key": "US10Y",
+    "lean": "up",
+    "event": "us-pce",
+    "level": "5.00%",
+    "why": "Round number 3bp above; a hot PCE breaks it"
+   },
+   {
+    "key": "GOLD",
+    "lean": "two-way",
+    "event": "us-pce",
+    "level": "$3,800",
+    "why": "Technical resistance (Kitco); hike odds cap it"
+   },
+   {
+    "key": "BTC",
+    "lean": "two-way",
+    "event": "oracle-ai-credit",
+    "level": "$42,000",
+    "why": "Wednesday's low area; ETF outflows persist"
+   }
+  ],
+  "events": [
+   {
+    "id": "oracle-ai-credit",
+    "title": "Micron's after-hours dip tests the AI rally",
+    "when": "2026-12-18",
+    "time_utc": "14:30",
+    "resolves": "Friday's cash session and quarterly expiry",
+    "why": "The Nasdaq 100 rose +4.39% into Micron's results, and the stock fell about 5% after hours on a narrow guide.",
+    "scenarios": [
+     {
+      "id": "mixed-chop",
+      "name": "Rally pauses; chips give back part",
+      "probability": "45%",
+      "body_html": "<p>Micron's dip weighs on memory names, but Nvidia and the wider market hold most of Thursday's gains. Confirmed by the Nasdaq 100 closing between 26,800 and 27,600.</p>"
+     },
+     {
+      "id": "relief-rally",
+      "name": "Dip is bought; rally extends through expiry",
+      "probability": "30%",
+      "body_html": "<p>Investors focus on Micron's beat and record guide, and expiry flows lift the index. Confirmed by the Nasdaq 100 above 27,600 and the VIX below 19.</p>"
+     },
+     {
+      "id": "credit-stress",
+      "name": "Micron's dip spreads; the rally reverses",
+      "probability": "25%",
+      "body_html": "<p>The narrow guide revives doubts about AI spending and funding. Confirmed by the Nasdaq 100 below 26,800 and the VIX back above 22.</p>"
+     }
+    ],
+    "assets": [
+     {
+      "key": "NDX",
+      "moves": {
+       "mixed-chop": {
+        "dir": "flat",
+        "target": "26,800–27,600"
+       },
+       "relief-rally": {
+        "dir": "up",
+        "target": ">27,600"
+       },
+       "credit-stress": {
+        "dir": "down",
+        "target": "<26,800"
+       }
+      }
+     },
+     {
+      "key": "SPX",
+      "moves": {
+       "mixed-chop": {
+        "dir": "flat",
+        "target": "7,100–7,250"
+       },
+       "relief-rally": {
+        "dir": "up",
+        "target": ">7,250"
+       },
+       "credit-stress": {
+        "dir": "down",
+        "target": "<7,050"
+       }
+      }
+     },
+     {
+      "key": "VIX",
+      "moves": {
+       "mixed-chop": {
+        "dir": "flat",
+        "target": "19–22"
+       },
+       "relief-rally": {
+        "dir": "down",
+        "target": "<19"
+       },
+       "credit-stress": {
+        "dir": "up",
+        "target": ">22"
+       }
+      }
+     },
+     {
+      "label": "Micron",
+      "moves": {
+       "mixed-chop": {
+        "dir": "down"
+       },
+       "relief-rally": {
+        "dir": "up"
+       },
+       "credit-stress": {
+        "dir": "down"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "boj",
+    "title": "BoJ decision with USD/JPY at 161.50",
+    "when": "2026-12-18",
+    "time_utc": "",
+    "resolves": "BoJ decision and Governor Ueda's 06:30 UTC press conference",
+    "why": "A hike to 1.50% is priced; officials are expected to signal caution, so guidance decides the yen.",
+    "scenarios": [
+     {
+      "id": "boj-hike-gradual",
+      "name": "BoJ hikes to 1.50%, gradual guidance",
+      "probability": "65%",
+      "body_html": "<p>A priced hike with cautious guidance and a rejected 50bp move. Confirmed by USD/JPY staying between 160 and 163.</p>"
+     },
+     {
+      "id": "boj-hawkish",
+      "name": "BoJ hikes and flags more",
+      "probability": "20%",
+      "body_html": "<p>Ueda signals further hikes in 2027. Confirmed by USD/JPY below 160.</p>"
+     },
+     {
+      "id": "boj-holds",
+      "name": "BoJ holds at 1.25%",
+      "probability": "15%",
+      "body_html": "<p>A surprise pause against the consensus. Confirmed by USD/JPY above 163 and talk of intervention.</p>"
+     }
+    ],
+    "assets": [
+     {
+      "key": "USDJPY",
+      "moves": {
+       "boj-hike-gradual": {
+        "dir": "flat",
+        "target": "160–163"
+       },
+       "boj-hawkish": {
+        "dir": "down",
+        "target": "<160"
+       },
+       "boj-holds": {
+        "dir": "up",
+        "target": ">163"
+       }
+      }
+     },
+     {
+      "key": "NIKKEI",
+      "moves": {
+       "boj-hike-gradual": {
+        "dir": "flat"
+       },
+       "boj-hawkish": {
+        "dir": "down"
+       },
+       "boj-holds": {
+        "dir": "up"
+       }
+      }
+     },
+     {
+      "label": "JGB 10Y",
+      "moves": {
+       "boj-hike-gradual": {
+        "dir": "flat"
+       },
+       "boj-hawkish": {
+        "dir": "up"
+       },
+       "boj-holds": {
+        "dir": "down"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "iran-oil",
+    "title": "Gulf tanker attacks vs a building oil glut",
+    "when": "ongoing",
+    "time_utc": "",
+    "resolves": "A verified loss of Gulf export loadings, or a confirmed pause in attacks",
+    "why": "Attacks spread to Basra, the Saudi coast and Djibouti this week, and Brent is up two days running.",
+    "scenarios": [
+     {
+      "id": "premium-returns",
+      "name": "A supply hit brings the risk premium back",
+      "probability": "50%",
+      "body_html": "<p>Attacks continue and insurers or loadings data show lost flows. Confirmed by Brent closing above $90.</p>"
+     },
+     {
+      "id": "truce-hopes-hold",
+      "name": "Flows hold despite attacks; Brent drifts lower",
+      "probability": "35%",
+      "body_html": "<p>Loadings continue and glut worries return. Confirmed by Brent back below $84.</p>"
+     },
+     {
+      "id": "deal-confirmed",
+      "name": "De-escalation confirmed; crude breaks lower",
+      "probability": "15%",
+      "body_html": "<p>A verified halt to attacks removes the premium. Confirmed by Brent below $80.</p>"
+     }
+    ],
+    "assets": [
+     {
+      "key": "BRENT",
+      "moves": {
+       "premium-returns": {
+        "dir": "up",
+        "target": ">$90"
+       },
+       "truce-hopes-hold": {
+        "dir": "down",
+        "target": "$82–86"
+       },
+       "deal-confirmed": {
+        "dir": "down",
+        "target": "<$80"
+       }
+      }
+     },
+     {
+      "key": "WTI",
+      "moves": {
+       "premium-returns": {
+        "dir": "up",
+        "target": ">$83"
+       },
+       "truce-hopes-hold": {
+        "dir": "down"
+       },
+       "deal-confirmed": {
+        "dir": "down",
+        "target": "<$74"
+       }
+      }
+     },
+     {
+      "key": "GOLD",
+      "moves": {
+       "premium-returns": {
+        "dir": "up"
+       },
+       "truce-hopes-hold": {
+        "dir": "flat"
+       },
+       "deal-confirmed": {
+        "dir": "down"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "us-pce",
+    "title": "US core PCE and Q3 GDP",
+    "when": "2026-12-23",
+    "time_utc": "13:30",
+    "resolves": "November core PCE (prior 3.3% y/y, 0.3% m/m) and the Q3 GDP release",
+    "why": "With ~82% odds of a January hike and the 10Y near 5%, inflation decides the front end.",
+    "scenarios": [
+     {
+      "id": "pce-inline",
+      "name": "Core PCE in line; January hike stays priced",
+      "probability": "50%",
+      "body_html": "<p>Core PCE near 0.3% m/m keeps the Fed on track to hike. Confirmed by the US 10Y holding 4.90–5.00%.</p>"
+     },
+     {
+      "id": "pce-hot",
+      "name": "Hot core PCE; hike odds rise",
+      "probability": "30%",
+      "body_html": "<p>A 0.4% m/m print or higher cements a January hike and puts March in play. Confirmed by the US 10Y above 5.00% and the DXY above 107.</p>"
+     },
+     {
+      "id": "pce-soft",
+      "name": "Soft core PCE; hike odds fall",
+      "probability": "20%",
+      "body_html": "<p>A 0.2% m/m print or lower revives a pause. Confirmed by the US 5Y back below 4.70%.</p>"
+     }
+    ],
+    "assets": [
+     {
+      "key": "US5Y",
+      "moves": {
+       "pce-inline": {
+        "dir": "flat"
+       },
+       "pce-hot": {
+        "dir": "up",
+        "target": ">4.90%"
+       },
+       "pce-soft": {
+        "dir": "down",
+        "target": "<4.70%"
+       }
+      }
+     },
+     {
+      "key": "US10Y",
+      "moves": {
+       "pce-inline": {
+        "dir": "flat",
+        "target": "4.90–5.00%"
+       },
+       "pce-hot": {
+        "dir": "up",
+        "target": ">5.00%"
+       },
+       "pce-soft": {
+        "dir": "down",
+        "target": "<4.85%"
+       }
+      }
+     },
+     {
+      "key": "DXY",
+      "moves": {
+       "pce-inline": {
+        "dir": "flat"
+       },
+       "pce-hot": {
+        "dir": "up",
+        "target": ">107"
+       },
+       "pce-soft": {
+        "dir": "down",
+        "target": "<105"
+       }
+      }
+     },
+     {
+      "key": "GOLD",
+      "moves": {
+       "pce-inline": {
+        "dir": "flat"
+       },
+       "pce-hot": {
+        "dir": "down"
+       },
+       "pce-soft": {
+        "dir": "up",
+        "target": ">$3,800"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "calls": [
+   {
+    "id": "20261217-1",
+    "text": "The Nasdaq 100 holds 26,800 through Micron's dip and quad witching",
+    "horizon": "next session",
+    "check": "NDX >= 26800 on 2026-12-18",
+    "event": "oracle-ai-credit"
+   },
+   {
+    "id": "20261217-2",
+    "text": "USD/JPY ends Friday below 162.50 after the BoJ",
+    "horizon": "next session",
+    "check": "USDJPY < 162.5 on 2026-12-18",
+    "event": "boj"
+   },
+   {
+    "id": "20261217-3",
+    "text": "The VIX ends Friday below 22",
+    "horizon": "next session",
+    "check": "VIX < 22 on 2026-12-18",
+    "event": "oracle-ai-credit"
+   },
+   {
+    "id": "20261217-4",
+    "text": "Brent holds $84 through Christmas Eve",
+    "horizon": "week",
+    "check": "BRENT >= 84 on 2026-12-24",
+    "event": "iran-oil"
+   },
+   {
+    "id": "20261217-5",
+    "text": "The US 10Y ends Christmas Eve above 4.90% after core PCE",
+    "horizon": "week",
+    "check": "US10Y >= 4.90 on 2026-12-24",
+    "event": "us-pce"
+   }
+  ]
+ },
+ "scorecard": {
+  "wrap_date": "2026-12-16",
+  "items": [
+   {
+    "id": "20261216-1",
+    "text": "The S&P 500 ends the week above 6,900",
+    "result": "pending",
+    "note": "7,196.60 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "SPX >= 6900 on 2026-12-18"
+   },
+   {
+    "id": "20261216-2",
+    "text": "Brent ends the week above $82",
+    "result": "pending",
+    "note": "$87.46 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "BRENT >= 82 on 2026-12-18"
+   },
+   {
+    "id": "20261216-3",
+    "text": "EUR/USD ends the week below 1.0750",
+    "result": "pending",
+    "note": "1.0732 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "EURUSD < 1.075 on 2026-12-18"
+   },
+   {
+    "id": "20261216-4",
+    "text": "USD/JPY ends the week below 163.00",
+    "result": "pending",
+    "note": "161.50 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "USDJPY < 163 on 2026-12-18"
+   },
+   {
+    "id": "20261216-5",
+    "text": "The VIX ends the week above 20",
+    "result": "pending",
+    "note": "20.38 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "VIX >= 20 on 2026-12-18"
+   },
+   {
+    "id": "20261215-1",
+    "text": "The S&P 500 ends the week above 6,800",
+    "result": "pending",
+    "note": "7,196.60 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "SPX >= 6800 on 2026-12-18"
+   },
+   {
+    "id": "20261215-2",
+    "text": "The US 5Y ends the week below 4.75%",
+    "result": "pending",
+    "note": "4.805% at Thursday's close, currently on the wrong side; resolves Fri",
+    "horizon": "week",
+    "check": "US5Y < 4.75 on 2026-12-18"
+   },
+   {
+    "id": "20261215-3",
+    "text": "GBP/USD ends the week above 1.2750",
+    "result": "pending",
+    "note": "1.2790 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "GBPUSD >= 1.275 on 2026-12-18"
+   },
+   {
+    "id": "20261215-4",
+    "text": "Brent ends the week below $84",
+    "result": "pending",
+    "note": "$87.46 at Thursday's close, currently on the wrong side; resolves Fri",
+    "horizon": "week",
+    "check": "BRENT < 84 on 2026-12-18"
+   },
+   {
+    "id": "20261215-5",
+    "text": "The VIX ends the week above 22",
+    "result": "pending",
+    "note": "20.38 at Thursday's close, currently on the wrong side; resolves Fri",
+    "horizon": "week",
+    "check": "VIX >= 22 on 2026-12-18"
+   },
+   {
+    "id": "20261214-1",
+    "text": "The S&P 500 ends the week above 6,850",
+    "result": "pending",
+    "note": "7,196.60 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "SPX >= 6850 on 2026-12-18"
+   },
+   {
+    "id": "20261214-2",
+    "text": "The US 5Y ends the week below 4.80%",
+    "result": "pending",
+    "note": "4.805% at Thursday's close, currently on the wrong side; resolves Fri",
+    "horizon": "week",
+    "check": "US5Y < 4.80 on 2026-12-18"
+   },
+   {
+    "id": "20261214-3",
+    "text": "GBP/USD ends the week above 1.2750",
+    "result": "pending",
+    "note": "1.2790 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "GBPUSD >= 1.275 on 2026-12-18"
+   },
+   {
+    "id": "20261214-4",
+    "text": "Brent ends the week above $80",
+    "result": "pending",
+    "note": "$87.46 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "BRENT >= 80 on 2026-12-18"
+   },
+   {
+    "id": "20261214-5",
+    "text": "Gold ends the week above $3,600",
+    "result": "pending",
+    "note": "$3,714.20 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "GOLD >= 3600 on 2026-12-18"
+   },
+   {
+    "id": "20261213-1",
+    "text": "Bitcoin holds $44,000 through next week",
+    "result": "pending",
+    "note": "$45,639 at run time, on track; resolves Fri",
+    "horizon": "week",
+    "check": "BTC >= 44000 on 2026-12-18"
+   },
+   {
+    "id": "20261213-2",
+    "text": "The Nasdaq 100 ends next week above 25,800",
+    "result": "pending",
+    "note": "27,406.29 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "NDX >= 25800 on 2026-12-18"
+   },
+   {
+    "id": "20261213-3",
+    "text": "The US 10Y ends next week below 4.95%",
+    "result": "pending",
+    "note": "4.971% at Thursday's close, currently on the wrong side; resolves Fri",
+    "horizon": "week",
+    "check": "US10Y < 4.95 on 2026-12-18"
+   },
+   {
+    "id": "20261213-4",
+    "text": "EUR/USD ends next week above 1.0750",
+    "result": "pending",
+    "note": "1.0732 at Thursday's close, currently on the wrong side; resolves Fri",
+    "horizon": "week",
+    "check": "EURUSD >= 1.075 on 2026-12-18"
+   },
+   {
+    "id": "20261213-5",
+    "text": "Brent ends next week below $86",
+    "result": "pending",
+    "note": "$87.46 at Thursday's close, currently on the wrong side; resolves Fri",
+    "horizon": "week",
+    "check": "BRENT < 86 on 2026-12-18"
+   },
+   {
+    "id": "20261211-1",
+    "text": "The Nasdaq 100 holds 25,500 through Oracle and quad witching",
+    "result": "pending",
+    "note": "27,406.29 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "NDX >= 25500 on 2026-12-18"
+   },
+   {
+    "id": "20261211-2",
+    "text": "Brent ends next week below $90",
+    "result": "pending",
+    "note": "$87.46 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "BRENT < 90 on 2026-12-18"
+   },
+   {
+    "id": "20261211-3",
+    "text": "The US 5Y ends next week below 4.85%",
+    "result": "pending",
+    "note": "4.805% at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "US5Y < 4.85 on 2026-12-18"
+   },
+   {
+    "id": "20261211-4",
+    "text": "EUR/USD holds 1.0700 through the ECB",
+    "result": "pending",
+    "note": "1.0732 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "EURUSD >= 1.07 on 2026-12-18"
+   },
+   {
+    "id": "20261211-5",
+    "text": "Gold holds $3,650 through PPI and retail sales",
+    "result": "pending",
+    "note": "$3,714.20 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "GOLD >= 3650 on 2026-12-18"
+   },
+   {
+    "id": "20261210-1",
+    "text": "The S&P 500 holds 6,900 through Oracle's results",
+    "result": "pending",
+    "note": "7,196.60 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "SPX >= 6900 on 2026-12-18"
+   },
+   {
+    "id": "20261210-2",
+    "text": "The VIX ends next week above 20",
+    "result": "pending",
+    "note": "20.38 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "VIX >= 20 on 2026-12-18"
+   },
+   {
+    "id": "20261210-3",
+    "text": "The US 10Y ends next week below 5.00%",
+    "result": "pending",
+    "note": "4.971% at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "US10Y < 5.00 on 2026-12-18"
+   },
+   {
+    "id": "20261210-4",
+    "text": "The US Dollar Index ends next week above 104.50",
+    "result": "pending",
+    "note": "106.09 at Thursday's close, on track; resolves Fri",
+    "horizon": "week",
+    "check": "DXY >= 104.5 on 2026-12-18"
+   },
+   {
+    "id": "20261210-5",
+    "text": "Bitcoin holds $42,000 through next week",
+    "result": "pending",
+    "note": "$45,639 at run time, on track; resolves Fri",
+    "horizon": "week",
+    "check": "BTC >= 42000 on 2026-12-18"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "Stocks making the biggest moves",
+   "url": "https://cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
+   "publisher": "CNBC",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Live updates: bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
+   "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+   "publisher": "CoinDesk",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Morning wrap: central banks decisions day, Wall Street rebound and rising oil",
+   "url": "https://www.xtb.com/en/market-analysis/morning-wrap-central-banks-decisions-day-wall-street-rebound-and-rising-oil",
+   "publisher": "XTB",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "US market wrap: stocks rally in tech-led rebound, weighing on bonds",
+   "url": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-rally-in-tech-led-rebound-weighing-on-bonds",
+   "publisher": "Newsquawk",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Monetary Policy Summary and minutes, December 2026",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "publisher": "Bank of England",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "ECB hikes rates as BoE remains firm",
+   "url": "https://gfmag.com/economics-policy-regulation/ecb-hikes-rates-as-boe-remains-firm/",
+   "publisher": "Global Finance",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "European stocks rally as the ECB hikes and the Bank of England holds",
+   "url": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/",
+   "publisher": "investingLive",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "ECB rate decision, December 2026",
+   "url": "https://www.babypips.com/news/headline-ecb-rate-decision-december-2026-rate-hike-lagarde",
+   "publisher": "Babypips",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Australian unemployment falls to 4.8% but 42,000 full-time jobs disappear",
+   "url": "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/",
+   "publisher": "investingLive",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Oil prices climb for a second day as tanker attacks spread across the Gulf",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf/",
+   "publisher": "The National",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Gold price today",
+   "url": "https://www.cnbc.com/2026/12/17/gold-price-today-federal-reserve-metals.html",
+   "publisher": "CNBC",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Crypto news today, Dec 17 2026",
+   "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-17-2026",
+   "publisher": "CoinMarketCap",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Newsquawk weekly US earnings estimates, 14–18 December 2026",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-us-earnings-estimates-14-18th-december-2026-earnings-highlights-for-the-week-include-orcl-mu-nke",
+   "publisher": "Newsquawk",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Earnings calendar, week of 14 December",
+   "url": "https://pro.thestreet.com/earnings/week/2026-12-14",
+   "publisher": "TheStreet",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Tentative auction schedule Q4 2026",
+   "url": "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf",
+   "publisher": "US Treasury"
+  },
+  {
+   "title": "Holidays and trading hours",
+   "url": "https://www.nyse.com/trade/hours-calendars",
+   "publisher": "NYSE"
+  },
+  {
+   "title": "Major token unlocks scheduled for 18 altcoins this week",
+   "url": "https://www.kucoin.com/news/flash/major-token-unlocks-scheduled-for-18-altcoins-this-week",
+   "publisher": "KuCoin News",
+   "date": "2026-12-13"
+  }
+ ]
+}
