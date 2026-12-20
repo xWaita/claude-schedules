@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-20",
+  "edition": "weekend",
+  "headline": "Bitcoin gives back part of Friday's short squeeze as a holiday week brings core PCE and Christmas closures",
+  "dek": "Crypto was the only market trading this weekend, and Bitcoin slipped −2.42% to $45,992.83 after Friday night's squeeze to about $47,300. Nothing new came out of Iran or Tokyo. Wednesday's core PCE is the one big test before Wall Street closes early on Christmas Eve and shuts on Christmas Day.",
+  "takeaways": [
+    "<b>Bitcoin $45,992.83, −2.42% in 24h</b>: it is fading Friday evening's short squeeze, when about $400M of shorts were liquidated and BTC jumped from $46,400 to $47,279 within an hour. No report explains Sunday's dip. Spot bitcoin ETFs took in +$12.6M on Friday, their first inflow after six straight days of outflows, and the Fear &amp; Greed Index rose to 12 from single digits.",
+    "<b>S&amp;P 500 7,301.33, +1.46% on Friday</b>: it rallied through triple witching for a third straight gain, and the VIX fell −14.67% to 17.39. Even so, Reuters counts the index about 8% below its 6 October record and on course for a fourth straight monthly loss, a year-end run last seen in 1941.",
+    "<b>Core PCE Wednesday 13:30 UTC</b>: the Reuters poll sees +3.3% y/y and +0.2% m/m, after the Fed's 9 December hike to 4.00–4.25%. Q3 GDP (4.3% consensus), durable goods and jobless claims come out at the same time. With the US 10Y at 4.979% on Friday, a hot print puts 5% in play.",
+    "<b>Brent $87.80 at Friday's close, +3.57% on the week</b>: Iran's strikes on at least eight tankers on 17 December restored the risk premium, but Brent faded on Friday from Thursday's $89.66 settle, and no source gives a reason. The weekend brought no reported progress in US–Iran talks.",
+    "<b>USD/JPY 161.64 in early Monday trade</b>: Friday's BoJ hike to 1.50% has not lifted the yen, and it trades just below the ~162 level where Japan and the US intervened jointly on 31 July. The BoJ minutes (Tue 23:50 UTC), Tokyo CPI and a tentative speech by Ueda on Christmas Eve are the yen's catalysts this week."
+  ],
+  "sections": [
+    {
+      "id": "crypto",
+      "title": "Crypto",
+      "body_html": "<p>Crypto was the only market open this weekend. Bitcoin is at $45,992.83, −2.42% in 24h and −3.35% on the week. Ether is at $1,522.12 (−2.51%, +3.58% on the week) and Solana at $58.71 (−2.39%). Bitcoin is still −21.78% over a month and −47.44% year to date. CoinGecko puts total market value at $1.71T, −6.13% in 24h, with Bitcoin dominance at 54.16%. The aggregate fall is larger than the moves in the major coins.</p><p>Bitcoin is giving back most of Friday evening's squeeze. It broke above $46,400 at about 20:00 ET and touched $47,279 within the hour, as roughly $400M of shorts were liquidated (The Crypto Desk). Ether led the move because more of its open positions were short: $163.3M of ETH was liquidated, 86.9% of it shorts. By Saturday morning Ether was +9.9% and Solana +9.1% over 24h. Sunday's drift lower has no reported cause, so treat it as profit-taking on thin weekend volume rather than news.</p><p>The squeeze followed a week of heavy selling. Bitcoin fell below $44,000 on 15 December, below Glassnode's realized price. Reports blamed the Fed's hawkish hike, a firm dollar, ETF outflows of more than $1B over the five days to 16 December, year-end tax-loss selling, and talk of quantum computers threatening Bitcoin's encryption. Friday's +$12.6M ETF inflow (IBIT +$18.6M) is a single day, not a trend. Spot ether ETFs took in +$43.0M. Funding and open-interest data for the window were not found.</p><p>Stress is building in leveraged holders. Forward Industries, a company that holds Solana as a treasury asset, reported a preliminary $548M loss and refinanced $177.5M of debt to reduce the risk of forced SOL sales. Aave contributors propose that the DAO cover up to 39,639 ETH of bad debt from April's Kelp bridge exploit. GALA fell about 22% on unconfirmed reports that 1.4B tokens were minted in a bridge exploit. On regulation, SEC staff gave a second no-action letter in a week for tokenised share transfers, to Bullish and Equiniti, and the Senate's CLARITY Act is still stalled.</p>",
+      "extra_rows": [
+        {"label": "US spot BTC ETF net flow (Fri 18 Dec)", "change": "+$12.6M", "direction": "up", "note": "first inflow after six outflow days; IBIT +$18.6M (SoSoValue)"},
+        {"label": "US spot ETH ETF net flow (Fri 18 Dec)", "change": "+$43.0M", "direction": "up", "note": "SoSoValue via The Crypto Desk"},
+        {"label": "Crypto futures liquidations (24h to 19 Dec)", "value": "$385M–546M", "direction": "flat", "note": "range across aggregators; mostly shorts"},
+        {"label": "Crypto Fear & Greed Index (19 Dec)", "value": "12", "direction": "up", "note": "extreme fear; ended 14 days in single digits"},
+        {"label": "Strategy BTC holdings", "value": "≈853,500 BTC", "change": "+500 BTC 1W", "direction": "up", "note": "purchase in the week of 7–13 Dec"}
+      ]
+    },
+    {
+      "id": "weekend-news",
+      "title": "Weekend news",
+      "body_html": "<p>Stocks, bonds and commodities are closed until Monday, so every non-crypto figure here is Friday's close. FX rows show early Monday Asia quotes. Searches found no dated reports from 19–20 December on Iran, central banks, tariffs or China policy, so Monday opens on Friday's picture.</p><p>Wall Street ended the week strongly. The S&amp;P 500 rose +1.46% and the Nasdaq 100 +1.53% on Friday, through triple witching, with financials, energy and consumer discretionary leading. Micron fell about 6% even after record quarterly revenue of $63.61bn, because it guided to $24bn of capex for the first half of fiscal 2027. That revived doubts about the payback on AI spending. Reuters notes that the S&amp;P is still down about 6% in the fourth quarter. The Santa Claus rally window, the last five sessions of the year plus the first two of the new one, opens on Thursday and has averaged +1.2% since 1950 (Stock Trader's Almanac).</p><p>Oil goes into the week with the risk premium back. Iran struck at least eight tankers on 17 December, six of them carrying crude, which Reuters calls the most in a single day since the war began in February. Two were hit at Basra. Brent rose +3.57% and WTI +4.52% on the week, from four-month lows. One analyst quoted by Reuters says the attacks have not materially cut flows through Hormuz. Russian refinery runs are at about half of capacity after Ukrainian drone strikes. US–Iran talks remain stalled, and OPEC+ does not meet again until 6 June 2027.</p><p>Central banks have turned hawkish. The Fed hiked on 9 December and LSEG pricing implies about two more hikes in 2027. The ECB raised its deposit rate 25bp to 2.75% on 17 December, but the euro kept the gain for only a day. EUR/USD is at 1.0673 in early Monday trade (−0.53%) and the DXY at 106.44, near a 21-month high, with no weekend catalyst reported. The BoJ's 7–2 hike to 1.50% left the yen weak because Ueda gave no timing for the next move. Officials say intervention cannot be ruled out. Gold fell −1.52% on Friday to $3,677.90, its second weekly loss, on Fed-hike bets.</p>",
+      "extra_rows": [
+        {"label": "Fed funds target", "value": "4.00–4.25%", "change": "+25bp 9 Dec", "direction": "up", "note": "LSEG pricing implies ~2 more hikes in 2027"},
+        {"label": "ECB deposit rate", "value": "2.75%", "change": "+25bp 17 Dec", "direction": "up", "note": "euro kept its gain for one day"},
+        {"label": "BoJ policy rate", "value": "1.50%", "change": "+25bp 18 Dec", "direction": "up", "note": "7–2 vote; no guidance on the next hike"},
+        {"label": "Micron (Fri)", "change": "≈−6%", "direction": "down", "note": "$24bn H1 FY27 capex guide; reported drop 5.6–8.3% by source"},
+        {"label": "Tankers struck by Iran (17 Dec)", "value": "≥8", "direction": "up", "note": "6 carrying crude; most in a day since February (Reuters)"}
+      ]
+    }
+  ],
+  "events": [
+    {"title": "Bitcoin short squeeze lifts crypto, then fades", "impact": "medium", "body_html": "<p>About $400M of shorts were liquidated on Friday evening as Bitcoin jumped from $46,400 to $47,279 and spot ETFs returned to inflows. Bitcoin gave back −2.42% by Sunday evening. One day of inflows does not reverse a month of selling, so $44,000, the 15 December low, is still the level to watch.</p>"},
+    {"title": "Iran's tanker strikes restore oil's risk premium", "impact": "high", "body_html": "<p>At least eight tankers were hit on 17 December, the most in a day since February, which lifted Brent +3.57% on the week from four-month lows. No weekend headline confirmed or ruled out further strikes, so crude opens on Friday's levels with two-way risk.</p>"},
+    {"title": "BoJ hikes to 1.50% and the yen still weakens", "impact": "medium", "body_html": "<p>The 7–2 vote took the policy rate to its highest since 1995, but Ueda gave no timing for the next hike. USD/JPY sits at 161.64, just below the ~162 level of July's joint intervention. That leaves Tokyo, not the BoJ, as the yen's near-term backstop.</p>"},
+    {"title": "Micron's capex guide revives AI-spending doubts", "impact": "medium", "body_html": "<p>Record revenue of $63.61bn was overshadowed by $24bn of first-half capex guidance, and the shares fell about 6%. The broad market rallied regardless, but semis, KOSPI and Nikkei stay exposed to the AI-financing theme.</p>"}
+  ],
+  "calendar_include": [
+    "fxs:9932ed3a-d567-466b-98ba-82d505897049",
+    "fxs:4727258c-a848-4d35-b445-88f1a3f1c365",
+    "fxs:a35881ea-8f95-4f27-99d1-fd78893eeb66",
+    "fxs:aae3d45c-d716-42f0-8c67-463b2b45625a",
+    "fxs:d535e2ae-4931-4332-8ff1-6b51025fc98d",
+    "fxs:c4bcf9ed-5d44-499d-9d65-df4cc6d7857d",
+    "fxs:cba09b8d-9c27-4cea-9c92-18fab5057394",
+    "fxs:312b5837-57d5-43bb-9310-57674cdb025c"
+  ],
+  "calendar": [
+    {"date": "2026-12-22", "time_utc": "", "region": "US", "event": "Paychex earnings, before open (quarterly consensus not found)", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2026-12-22", "time_utc": "", "region": "US", "event": "KB Home earnings, after close (consensus not found)", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2026-12-24", "time_utc": "", "region": "US", "event": "Treasury announces 2Y/5Y/7Y note auction sizes (auctions 28–29 Dec)", "consensus": "", "prior": "", "importance": "low"},
+    {"date": "2026-12-24", "time_utc": "18:00", "region": "US", "event": "NYSE/Nasdaq early close (13:00 ET); LSE closes 12:30 UK; Xetra shut", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2026-12-25", "time_utc": "", "region": "US", "event": "Christmas Day: US, UK and German markets closed", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2026-12-25", "time_utc": "08:00", "region": "GL", "region_name": "Global (crypto)", "event": "Deribit quarterly BTC/ETH options expiry (date per lane notes; unconfirmed)", "consensus": "", "prior": "", "importance": "medium"}
+  ],
+  "outlook": {
+    "horizon": "Week of 21 Dec",
+    "summary_html": "<p>It is a short week, and one release dominates it: <b>core PCE</b> on Wednesday. A hot print would push the 10Y through 5%, lift the dollar and weigh on gold and Bitcoin. That would also test the <b>holiday rally</b> just as liquidity thins into the 24 December early close. <b>Iran's tanker campaign</b> is the wild card for oil. A confirmed supply loss would add to the inflation scare and make a hot PCE more damaging. The <b>yen</b> sits on the intervention line. A strong dollar after PCE is the likeliest trigger for Tokyo to act, which would briefly hit USD/JPY and the Nikkei.</p>",
+    "net": [
+      {"key": "SPX", "lean": "up", "event": "holiday-rally", "level": "7,150", "why": "Event level: about −2% from Friday; holding it keeps the Santa window intact"},
+      {"key": "US10Y", "lean": "up", "event": "us-pce", "level": "5.00%", "why": "Round number 2bp above Friday's 4.979%; a hot PCE breaks it"},
+      {"key": "EURUSD", "lean": "down", "event": "us-pce", "level": "1.0650", "why": "Just below early Monday's 1.0673; an 18-month low area"},
+      {"key": "USDJPY", "lean": "two-way", "event": "jpy-intervention", "level": "162.50", "why": "Intervention zone above July's ~162 action level"},
+      {"key": "BRENT", "lean": "up", "event": "iran-oil", "level": "$90", "why": "Round number just above Thursday's $89.66 settle"},
+      {"key": "GOLD", "lean": "two-way", "event": "us-pce", "level": "$3,650", "why": "Support tested last week; a hot PCE breaks it"},
+      {"key": "BTC", "lean": "two-way", "event": "holiday-rally", "level": "$44,000", "why": "15 Dec low below realized price; Deribit expiry on the 25th"}
+    ],
+    "events": [
+      {
+        "id": "us-pce", "title": "US core PCE and Q3 GDP", "when": "2026-12-23", "time_utc": "13:30",
+        "resolves": "the November core PCE print against the +0.2% m/m and +3.3% y/y consensus",
+        "why": "The last major data before year-end, two weeks after a Fed hike, with the 10Y 2bp below 5%.",
+        "scenarios": [
+          {"id": "pce-inline", "name": "Core PCE in line; January hike stays priced", "probability": "50%", "body_html": "<p>Core prints +0.2% m/m and +3.3% y/y. The 10Y holds 4.90–5.00% and stocks drift into the holiday.</p>"},
+          {"id": "pce-hot", "name": "Hot core PCE; hike odds rise", "probability": "30%", "body_html": "<p>Core prints +0.3% m/m or more. The 10Y closes above 5% and the dollar and front end lead, confirmed by EUR/USD below 1.0650.</p>"},
+          {"id": "pce-soft", "name": "Soft core PCE; hike odds fall", "probability": "20%", "body_html": "<p>Core prints +0.1% m/m. Yields drop toward 4.85% and gold reclaims $3,750.</p>"}
+        ],
+        "assets": [
+          {"key": "US10Y", "moves": {"pce-inline": {"dir": "flat", "target": "4.90–5.00%"}, "pce-hot": {"dir": "up", "target": ">5.05%"}, "pce-soft": {"dir": "down", "target": "4.85%"}}},
+          {"key": "GOLD", "moves": {"pce-inline": {"dir": "flat", "target": "$3,650–3,750"}, "pce-hot": {"dir": "down", "target": "<$3,620"}, "pce-soft": {"dir": "up", "target": ">$3,750"}}},
+          {"key": "EURUSD", "moves": {"pce-inline": {"dir": "flat", "target": "1.065–1.075"}, "pce-hot": {"dir": "down", "target": "<1.0620"}, "pce-soft": {"dir": "up", "target": ">1.0750"}}},
+          {"key": "NDX", "moves": {"pce-inline": {"dir": "up"}, "pce-hot": {"dir": "down", "target": "<27,000"}, "pce-soft": {"dir": "up", "target": ">28,200"}}}
+        ]
+      },
+      {
+        "id": "iran-oil", "title": "Gulf tanker attacks vs a building oil glut", "when": "ongoing", "time_utc": "",
+        "resolves": "a verified loss of Gulf supply, or a confirmed agreement in US–Iran talks",
+        "why": "Eight tankers were hit in one day, but analysts see no material loss of Hormuz flows yet, and Brent faded on Friday.",
+        "scenarios": [
+          {"id": "truce-hopes-hold", "name": "Flows hold despite attacks; Brent drifts lower", "probability": "45%", "body_html": "<p>Strikes continue but tanker traffic is not cut. Brent eases back toward $84–86 in thin trade.</p>"},
+          {"id": "premium-returns", "name": "A supply hit brings the risk premium back", "probability": "40%", "body_html": "<p>A strike disables a loading terminal or shipping halts. Brent closes above $90.</p>"},
+          {"id": "deal-confirmed", "name": "De-escalation confirmed; crude breaks lower", "probability": "15%", "body_html": "<p>Both sides confirm a deal to reopen the strait. Brent breaks back to its four-month lows near $83.</p>"}
+        ],
+        "assets": [
+          {"key": "BRENT", "moves": {"truce-hopes-hold": {"dir": "down", "target": "$84–86"}, "premium-returns": {"dir": "up", "target": ">$90"}, "deal-confirmed": {"dir": "down", "target": "<$83"}}},
+          {"key": "WTI", "moves": {"truce-hopes-hold": {"dir": "down", "target": "$77–79"}, "premium-returns": {"dir": "up", "target": ">$83"}, "deal-confirmed": {"dir": "down", "target": "<$76"}}},
+          {"key": "GOLD", "moves": {"truce-hopes-hold": {"dir": "flat"}, "premium-returns": {"dir": "up"}, "deal-confirmed": {"dir": "down"}}}
+        ]
+      },
+      {
+        "id": "holiday-rally", "title": "Can the rebound survive thin holiday trade?", "when": "ongoing", "time_utc": "",
+        "resolves": "the S&P 500's close on 24 December against 7,150",
+        "why": "Three straight gains and a VIX at 17.39 meet thinning liquidity, the Santa window and a December still in the red.",
+        "scenarios": [
+          {"id": "santa-drift", "name": "Low-volume drift higher", "probability": "50%", "body_html": "<p>The S&amp;P edges toward 7,400 on light volume. The VIX stays below 18.</p>"},
+          {"id": "chop", "name": "Gains stall; range trade", "probability": "30%", "body_html": "<p>The index stays inside 7,150–7,350. Semis lag on AI-capex doubts.</p>"},
+          {"id": "rally-fails", "name": "The rally fails on rates or AI doubts", "probability": "20%", "body_html": "<p>A hot PCE or a chip sell-off takes the S&amp;P below 7,150. The VIX goes back above 20.</p>"}
+        ],
+        "assets": [
+          {"key": "SPX", "moves": {"santa-drift": {"dir": "up", "target": "7,350–7,400"}, "chop": {"dir": "flat", "target": "7,150–7,350"}, "rally-fails": {"dir": "down", "target": "<7,150"}}},
+          {"key": "VIX", "moves": {"santa-drift": {"dir": "down", "target": "<17"}, "chop": {"dir": "flat", "target": "17–20"}, "rally-fails": {"dir": "up", "target": ">20"}}},
+          {"key": "BTC", "moves": {"santa-drift": {"dir": "up", "target": ">$48,000"}, "chop": {"dir": "flat", "target": "$44,000–48,000"}, "rally-fails": {"dir": "down", "target": "<$44,000"}}}
+        ]
+      },
+      {
+        "id": "jpy-intervention", "title": "Yen weakness after the BoJ hike", "when": "ongoing", "time_utc": "",
+        "resolves": "confirmed intervention by Japan's Ministry of Finance, or USD/JPY back below 158",
+        "why": "USD/JPY at 161.64 sits just under July's ~162 intervention level after a hike that failed to support the yen.",
+        "scenarios": [
+          {"id": "grind-higher", "name": "Slow grind higher, no action", "probability": "55%", "body_html": "<p>USD/JPY edges toward 162.50 on wide rate gaps, with only verbal warnings from Tokyo.</p>"},
+          {"id": "intervention", "name": "Tokyo intervenes", "probability": "25%", "body_html": "<p>The MoF sells dollars, likely in thin holiday trade. USD/JPY drops 3–5 yen in a session.</p>"},
+          {"id": "yen-recovers", "name": "Yen recovers on a softer dollar", "probability": "20%", "body_html": "<p>A soft PCE or hawkish Tokyo CPI lifts the yen. USD/JPY falls back below 160.</p>"}
+        ],
+        "assets": [
+          {"key": "USDJPY", "moves": {"grind-higher": {"dir": "up", "target": "162–163"}, "intervention": {"dir": "down", "target": "156–158"}, "yen-recovers": {"dir": "down", "target": "<160"}}},
+          {"key": "NIKKEI", "moves": {"grind-higher": {"dir": "up"}, "intervention": {"dir": "down"}, "yen-recovers": {"dir": "down"}}},
+          {"label": "JGB 10Y", "moves": {"grind-higher": {"dir": "up"}, "intervention": {"dir": "flat"}, "yen-recovers": {"dir": "flat"}}}
+        ]
+      }
+    ],
+    "calls": [
+      {"id": "20261220-1", "text": "Bitcoin holds $42,000 through Christmas Eve", "horizon": "week", "check": "BTC >= 42000 on 2026-12-24", "event": "holiday-rally"},
+      {"id": "20261220-2", "text": "EUR/USD ends Christmas Eve below 1.0750", "horizon": "week", "check": "EURUSD < 1.075 on 2026-12-24", "event": "us-pce"},
+      {"id": "20261220-3", "text": "The Nasdaq 100 ends Christmas Eve above 27,400", "horizon": "week", "check": "NDX >= 27400 on 2026-12-24", "event": "holiday-rally"},
+      {"id": "20261220-4", "text": "WTI holds $77 through Christmas Eve", "horizon": "week", "check": "WTI >= 77 on 2026-12-24", "event": "iran-oil"}
+    ]
+  },
+  "scorecard": {
+    "wrap_date": "2026-12-18",
+    "items": [
+      {"id": "20261218-1", "text": "The S&P 500 holds 7,150 through Christmas Eve", "result": "pending", "note": "Friday close 7,301.33; resolves 24 Dec", "horizon": "week", "check": "SPX >= 7150 on 2026-12-24"},
+      {"id": "20261218-2", "text": "The VIX ends Christmas Eve below 20", "result": "pending", "note": "Friday close 17.39; resolves 24 Dec", "horizon": "week", "check": "VIX < 20 on 2026-12-24"},
+      {"id": "20261218-3", "text": "USD/JPY ends Christmas Eve below 163.00", "result": "pending", "note": "161.64 in early Monday trade; resolves 24 Dec", "horizon": "week", "check": "USDJPY < 163 on 2026-12-24"},
+      {"id": "20261218-4", "text": "Gold ends Christmas Eve below $3,750", "result": "pending", "note": "Friday close $3,677.90; resolves 24 Dec", "horizon": "week", "check": "GOLD < 3750 on 2026-12-24"},
+      {"id": "20261218-5", "text": "Brent holds $85 through Christmas Eve", "result": "pending", "note": "Friday close $87.80; resolves 24 Dec", "horizon": "week", "check": "BRENT >= 85 on 2026-12-24"},
+      {"id": "20261217-4", "text": "Brent holds $84 through Christmas Eve", "result": "pending", "note": "Friday close $87.80; resolves 24 Dec", "horizon": "week", "check": "BRENT >= 84 on 2026-12-24"},
+      {"id": "20261217-5", "text": "The US 10Y ends Christmas Eve above 4.90% after core PCE", "result": "pending", "note": "Friday close 4.979%; resolves 24 Dec", "horizon": "week", "check": "US10Y >= 4.90 on 2026-12-24"}
+    ]
+  },
+  "sources": [
+    {"title": "The Crypto Desk, Saturday 19 December", "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-19-december", "publisher": "The Crypto Desk", "date": "2026-12-19"},
+    {"title": "Bitcoin slides below $44,000 amid ETF outflows", "url": "https://theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411", "publisher": "The Block", "date": "2026-12-15"},
+    {"title": "Bitcoin sinks as investors pull $780M from ETFs", "url": "https://cointelegraph.com/news/bitcoin-sinks-43k-investors-pull-780m-etfs", "publisher": "Cointelegraph", "date": "2026-12-16"},
+    {"title": "Bitcoin slides towards $45,000 in crypto selloff", "url": "https://www.ibtimes.com.au/bitcoin-slides-towards-45000-crypto-selloff-1880534", "publisher": "IBTimes", "date": "2026-12-16"},
+    {"title": "$546M in crypto futures liquidations in 24 hours", "url": "https://www.kucoin.com/news/flash/data-546m-in-crypto-futures-liquidations-in-24-hours", "publisher": "KuCoin News", "date": "2026-12-19"},
+    {"title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium", "url": "https://timeslive.co.za/news/business/2026-12-18-oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium", "publisher": "Reuters via TimesLIVE", "date": "2026-12-18"},
+    {"title": "Wall St Week Ahead: inflation data headlines holiday-shortened week", "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week", "publisher": "Reuters via Kitco", "date": "2026-12-18"},
+    {"title": "Japan's yen continues slide, nearing low that triggered intervention", "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention", "publisher": "Al Jazeera", "date": "2026-12-16"},
+    {"title": "BoJ hiked to 1.50%, Ueda mum on future tightening", "url": "https://babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18", "publisher": "BabyPips", "date": "2026-12-18"},
+    {"title": "Micron stock falls despite record Q1 FY27 results", "url": "https://www.kotakneo.com/news/stocks/micron-stock-price-falls-over-7-despite-record-q1-fy27-results-as-nvidia-amd-and-intel-stock-prices-decline", "publisher": "Kotak Neo", "date": "2026-12-18"},
+    {"title": "Euro keeps its gain from the ECB rate rise for a single day", "url": "https://www.fxstreet.com/news/euro-keeps-its-gain-from-the-ecb-rate-rise-for-a-single-day-202612182219", "publisher": "FXStreet", "date": "2026-12-18"},
+    {"title": "How long can the US hold out in Hormuz?", "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade", "publisher": "Al Jazeera", "date": "2026-12-18"},
+    {"title": "Market holiday calendar December 2026 – January 2027", "url": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027", "publisher": "Newsquawk", "date": "2026-12"},
+    {"title": "OPEC 42nd ministerial meeting", "url": "https://opec.org/pr-detail/2063628-29-november-2026.html", "publisher": "OPEC", "date": "2026-11-29"},
+    {"title": "What to expect from Paychex's next quarterly earnings", "url": "https://finance.yahoo.com/markets/stocks/articles/expect-paychexs-next-quarterly-earnings-120758066.html", "publisher": "Yahoo Finance", "date": "2026-12-15"}
+  ]
+}
