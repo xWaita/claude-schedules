@@ -1,0 +1,425 @@
+{
+ "date": "2026-12-21",
+ "rows": [
+  {
+   "id": "fxs:9932ed3a-d567-466b-98ba-82d505897049",
+   "date": "2026-12-21",
+   "time_utc": "01:15",
+   "region": "CN",
+   "event": "PBoC Interest Rate Decision",
+   "consensus": "3.0%",
+   "prior": "3.0%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:1d239fd7-beba-4705-8906-bd67383903bd",
+   "date": "2026-12-21",
+   "time_utc": "11:00",
+   "region": "DE",
+   "event": "German Buba Monthly Report",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:c98e6b06-fb71-4125-b00d-7f980e670aed",
+   "date": "2026-12-21",
+   "time_utc": "15:00",
+   "region": "EZ",
+   "event": "Consumer Confidence",
+   "consensus": "\u221217.0",
+   "prior": "\u221216.9",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:d77c6378-1c35-4fd9-aa36-3aeab21246c0",
+   "date": "2026-12-21",
+   "time_utc": "20:00",
+   "region": "NZ",
+   "event": "Westpac Consumer Survey",
+   "consensus": "",
+   "prior": "89.5",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:9c60847c-41ae-4f9f-8160-04ee3d7a4ea8",
+   "date": "2026-12-22",
+   "time_utc": "00:30",
+   "region": "AU",
+   "event": "RBA Meeting Minutes",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:6f813c00-f5fe-4c23-812a-73b829921cfb",
+   "date": "2026-12-22",
+   "time_utc": "07:00",
+   "region": "UK",
+   "event": "Gross Domestic Product (QoQ)",
+   "consensus": "0.7%",
+   "prior": "0.7%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:f2f4f65e-e754-4561-a39e-632f02d21f2d",
+   "date": "2026-12-22",
+   "time_utc": "07:00",
+   "region": "UK",
+   "event": "Gross Domestic Product (YoY)",
+   "consensus": "1.9%",
+   "prior": "1.9%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:c4f609ba-96bd-42c3-ba91-2888f6f6b777",
+   "date": "2026-12-22",
+   "time_utc": "13:15",
+   "region": "US",
+   "event": "ADP Employment Change 4-week average",
+   "consensus": "",
+   "prior": "1.25",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:e848f502-e72a-4c19-829b-5c8388026f00",
+   "date": "2026-12-22",
+   "time_utc": "18:00",
+   "region": "US",
+   "event": "5-year TIPS Auction",
+   "consensus": "",
+   "prior": "2.367%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:798d44fd-9461-401a-8bfb-30cb99bb533b",
+   "date": "2026-12-22",
+   "time_utc": "21:00",
+   "region": "NZ",
+   "event": "ANZ \u2013 Roy Morgan Consumer Confidence",
+   "consensus": "",
+   "prior": "100.2",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:4727258c-a848-4d35-b445-88f1a3f1c365",
+   "date": "2026-12-22",
+   "time_utc": "23:50",
+   "region": "JP",
+   "event": "BoJ Monetary Policy Meeting Minutes",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:76e92c79-7a11-480b-845b-32f3e2a4a391",
+   "date": "2026-12-23",
+   "time_utc": "07:00",
+   "region": "TH",
+   "event": "BoT Interest Rate Decision",
+   "consensus": "1.0%",
+   "prior": "1.0%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:12f8f9dc-4210-45a9-ae48-4eb0ea7e1805",
+   "date": "2026-12-23",
+   "time_utc": "08:00",
+   "region": "ES",
+   "event": "Gross Domestic Product (QoQ)",
+   "consensus": "0.6%",
+   "prior": "0.6%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:42fc0965-a8a0-42f1-84fc-0017bfd9627d",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "CA",
+   "event": "Gross Domestic Product (MoM)",
+   "consensus": "0.2%",
+   "prior": "\u22120.3%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:bd94bae2-28e0-4140-8fc9-19bee4ac9692",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Core Personal Consumption Expenditures - Price Index (MoM)",
+   "consensus": "0.2%",
+   "prior": "0.3%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:8333849d-bc3a-4ad4-ba4f-53ce6a3ba79c",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Core Personal Consumption Expenditures - Price Index (YoY)",
+   "consensus": "3.3%",
+   "prior": "3.3%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:c3bc9b8a-4219-458f-86c8-97d354b79904",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Core Personal Consumption Expenditures (QoQ)",
+   "consensus": "2.5%",
+   "prior": "2.5%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:d535e2ae-4931-4332-8ff1-6b51025fc98d",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Durable Goods Orders",
+   "consensus": "\u22120.5%",
+   "prior": "0.2%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:bce888bc-c6d4-45c8-8333-52d4674613e7",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Durable Goods Orders ex Defense",
+   "consensus": "",
+   "prior": "0.4%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:9786df41-2ce7-4775-86bf-bba1577eeed4",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Durable Goods Orders ex Transportation",
+   "consensus": "0.4%",
+   "prior": "0.5%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:a35881ea-8f95-4f27-99d1-fd78893eeb66",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Gross Domestic Product Annualized",
+   "consensus": "4.3%",
+   "prior": "4.3%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:0016bbcc-9425-4899-a1be-efe70ea4ea15",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Gross Domestic Product Price Index",
+   "consensus": "",
+   "prior": "1.8%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:c4bcf9ed-5d44-499d-9d65-df4cc6d7857d",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Initial Jobless Claims",
+   "consensus": "190.0",
+   "prior": "181.0",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:91152470-fd35-419c-b663-4415c9548ef4",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Nondefense Capital Goods Orders ex Aircraft",
+   "consensus": "",
+   "prior": "1.2%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:aae3d45c-d716-42f0-8c67-463b2b45625a",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Personal Consumption Expenditures - Price Index (MoM)",
+   "consensus": "0.0%",
+   "prior": "0.3%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:c6b0b6ab-4bc5-486c-8d1d-244c220d7aca",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Personal Consumption Expenditures - Price Index (YoY)",
+   "consensus": "",
+   "prior": "3.8%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:89ad942e-db7b-4982-a8d8-7ca656665e22",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Personal Consumption Expenditures Prices (QoQ)",
+   "consensus": "2.1%",
+   "prior": "2.1%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:04962c5f-cd9c-495b-8c2c-aca2f1afa8e4",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Personal Income (MoM)",
+   "consensus": "0.3%",
+   "prior": "0.7%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:0ab24b97-55ed-45ff-92c4-d47e3a925b60",
+   "date": "2026-12-23",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Personal Spending",
+   "consensus": "0.3%",
+   "prior": "0.3%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:eedbe494-c11f-478f-ba23-71b839182400",
+   "date": "2026-12-23",
+   "time_utc": "15:00",
+   "region": "US",
+   "event": "New Home Sales Change (MoM)",
+   "consensus": "",
+   "prior": "14.2%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:cba09b8d-9c27-4cea-9c92-18fab5057394",
+   "date": "2026-12-23",
+   "time_utc": "18:00",
+   "region": "US",
+   "event": "20-Year Bond Auction",
+   "consensus": "",
+   "prior": "5.459%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:f2ebe0c2-0565-496a-b695-b28c6df00898",
+   "date": "2026-12-23",
+   "time_utc": "18:30",
+   "region": "CA",
+   "event": "BoC Summary of Deliberations",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:f841777e-c6d7-4363-82fe-fe47222c5773",
+   "date": "2026-12-24",
+   "time_utc": "23:30",
+   "region": "JP",
+   "event": "Tokyo Consumer Price Index (YoY)",
+   "consensus": "",
+   "prior": "2.8%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:bcc0c66a-9096-4ce6-af63-09339aa3b722",
+   "date": "2026-12-24",
+   "time_utc": "23:30",
+   "region": "JP",
+   "event": "Tokyo CPI ex Food, Energy (YoY)",
+   "consensus": "",
+   "prior": "2.3%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:312b5837-57d5-43bb-9310-57674cdb025c",
+   "date": "2026-12-24",
+   "time_utc": "23:30",
+   "region": "JP",
+   "event": "Tokyo CPI ex Fresh Food (YoY)",
+   "consensus": "3.2%",
+   "prior": "2.9%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:3053aaa5-7ec9-4ec4-98cd-b977fc9f8fb6",
+   "date": "2026-12-24",
+   "time_utc": "23:30",
+   "region": "JP",
+   "event": "Unemployment Rate",
+   "consensus": "2.4%",
+   "prior": "2.4%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:f78e4046-819e-4add-9fd6-c2561aaaff16",
+   "date": "2026-12-24",
+   "time_utc": "",
+   "region": "JP",
+   "event": "BoJ Governor Ueda speech (tentative)",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:f2dd832c-4a95-4777-9502-4f5a8cc032da",
+   "date": "2026-12-27",
+   "time_utc": "23:50",
+   "region": "JP",
+   "event": "Large Retailer Sales",
+   "consensus": "",
+   "prior": "2.0%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:a4916511-a0ee-45a9-af95-b4b9e84133ef",
+   "date": "2026-12-27",
+   "time_utc": "23:50",
+   "region": "JP",
+   "event": "Retail Trade (YoY)",
+   "consensus": "",
+   "prior": "3.6%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:7468ae82-a627-47ad-a916-750dd8432bd4",
+   "date": "2026-12-27",
+   "time_utc": "23:50",
+   "region": "JP",
+   "event": "Retail Trade s.a (MoM)",
+   "consensus": "",
+   "prior": "1.8%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:8edd5b5d-4593-4212-9938-8a2ebdba6d78",
+   "date": "2026-12-28",
+   "time_utc": "18:00",
+   "region": "US",
+   "event": "2-Year Note Auction",
+   "consensus": "",
+   "prior": "4.7%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:c6c4e68f-a915-4646-a3d1-a63bdfa5fe5d",
+   "date": "2026-12-28",
+   "time_utc": "18:00",
+   "region": "US",
+   "event": "5-Year Note Auction",
+   "consensus": "",
+   "prior": "4.719%",
+   "importance": "medium"
+  }
+ ]
+}
