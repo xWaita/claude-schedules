@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-23",
+  "edition": "weekday",
+  "headline": "Chips rebound and oil sinks as Trump stalls the export bill and extends the China truce",
+  "dek": "Trump signalled resistance to the chip export-control bill and Washington extended the US-China trade truce to July 2027, so the Nasdaq 100 recovered +1.22% and the S&P 500 rose +0.83% to 7,378.44. Brent fell −3.33% after Trump said he had no immediate plan for new Iran strikes, and core PCE landed in line at +3.4% y/y, leaving a January Fed hike about 85% priced.",
+  "takeaways": [
+    "<b>Nasdaq 100 +1.22%</b> to 27,865.04 and <b>S&amp;P 500 +0.83%</b> to 7,378.44: semis bounced after Trump signalled resistance to the chip export bill, and gains picked up late when Bessent and Greer extended the Busan trade truce six months to 10 July 2027. Nvidia rose +4.4%, recovering its Tuesday loss.",
+    "<b>Brent −3.33%</b> to $88.30 and <b>WTI −3.75%</b> to $81.18: Trump said there was \"no immediate plan\" for new military action against Iran, and the EIA reported a surprise +828k bbl crude build. Tanker attacks near Basra continued, so this was a premium unwind, not a truce.",
+    "<b>US 10Y +1.7bp</b> to 5.028%: November core PCE printed +0.2% m/m and +3.4% y/y, both in line, while headline PCE ran +3.8% y/y against 3.7% expected. January hike pricing held near 85%, and new home sales sank −11.1% to 562k, the lowest since September 2022.",
+    "<b>DAX +1.41%</b> and <b>STOXX 600 +1.00%</b> to 657.07, a fifth straight gain, led by banks, defence and miners. Imperial Brands jumped +6.7% on a fourth bid of £40 a share from Altria and Japan Tobacco.",
+    "<b>Bitcoin −3.30%</b> to $47,096.45: the post-quantum-notes squeeze faded from a $49,588 peak, and spot BTC ETFs saw a second straight outflow (−$77.4M on 22 Dec) ahead of Friday's $10.6B Deribit expiry."
+  ],
+  "sections": [
+    {
+      "id": "equities",
+      "title": "Equities",
+      "body_html": "<p><b>Chips led Wall Street back.</b> Trump signalled he would resist the chip export-control bill Congress sent him on Monday, warning of a trade war, and semis reversed Tuesday's slide: Nvidia +4.4%, Broadcom +2.8% and AMD +2.5%. Gains accelerated late after Treasury Secretary Bessent and USTR Greer said the US and China had extended the Busan truce six months, to 10 July 2027. The Nasdaq 100 rose +1.22% to 27,865.04, the Nasdaq Composite +1.14% to 25,028.96, the S&amp;P 500 +0.83% to 7,378.44 and the Dow +0.65% to 50,106.46, in the last full session before Christmas. The Russell 2000 lagged at +0.45%, and housing stocks fell after new home sales slumped.</p><p>Anthropic rose +10.9% to $152.91 after Wedbush set a $200 target and Jefferies named it a top pick, recovering from an −11.2% drop on its first day in the Nasdaq 100. Airlines rallied on cheaper oil (Southwest +3.8%, United +2.2%). Rare-earth names kept climbing on retaliation fears (USA Rare Earth about +7%, MP Materials about +6%). Trump Media fell about −7%.</p><p><b>Europe extended its run</b> to a fifth day: the STOXX 600 rose +1.00%, the DAX +1.41% and the FTSE 100 +0.97%, with banks, defence (Rheinmetall about +3.5%) and miners leading and BP among the decliners. Imperial Brands gained +6.7% on a fourth cash bid at £40 a share from Altria and Japan Tobacco. Siemens Energy rose about +3% on plans to sell its industry unit whole.</p><p><b>Asia closed before the truce news</b> and split. Taiwan's TAIEX fell −3.61% (TSMC −3.73%) and the Nikkei −1.34%, with chip-equipment names sold (Advantest −5.99%, single source). Hong Kong rose +1.63% on internet mega-caps (Tencent +4.64%, NetEase +5.14%), while mainland AI-hardware stocks fell on the bill and Shanghai lost −0.68%. KOSPI bounced +0.97% on Samsung. The dashboard's Nikkei, KOSPI, Hang Seng, Shanghai and Sensex rows still show Monday's closes; Wednesday's figures are below.</p>",
+      "extra_rows": [
+        {"label": "Nasdaq Composite", "value": "25,028.96", "change": "+1.14%", "direction": "up", "note": "Semis rebound"},
+        {"label": "Nvidia", "change": "+4.4%", "direction": "up", "note": "Recovers Tuesday's −4.6%"},
+        {"label": "Anthropic", "value": "$152.91", "change": "+10.9%", "direction": "up", "note": "Wedbush $200 target; Jefferies top pick"},
+        {"label": "Imperial Brands", "change": "+6.7%", "direction": "up", "note": "Fourth bid, £40 cash"},
+        {"label": "Nikkei 225 (23 Dec)", "value": "60,196.41", "change": "−1.34%", "direction": "down", "note": "−0.7% on 22 Dec"},
+        {"label": "TAIEX (23 Dec)", "value": "37,271.13", "change": "−3.61%", "direction": "down", "note": "TSMC −3.73%"},
+        {"label": "Hang Seng (23 Dec)", "value": "22,593.49", "change": "+1.63%", "direction": "up", "note": "Internet mega-caps"},
+        {"label": "Shanghai Composite (23 Dec)", "change": "−0.68%", "direction": "down", "note": "ChiNext −2.52%"},
+        {"label": "KOSPI (23 Dec)", "value": "5,223.45", "change": "+0.97%", "direction": "up", "note": "After −2.2% on 22 Dec"},
+        {"label": "Sensex (23 Dec)", "value": "82,965.33", "change": "+0.16%", "direction": "up", "note": "Snaps two-day fall"}
+      ]
+    },
+    {
+      "id": "rates",
+      "title": "Rates",
+      "body_html": "<p><b>Treasuries shrugged off PCE.</b> November core PCE rose +0.2% m/m and +3.4% y/y, matching consensus and the highest annual rate since 2023; headline ran +3.8% y/y against 3.7% expected. Spending beat (+0.4% vs +0.3%), but durable goods fell −1.6% against −0.6% expected, new home sales dropped −11.1% to 562k, and Q3 GDP was confirmed at +4.3%. Claims held at 181k. The 10Y ended at 5.028% (+1.7bp) and the 2Y near 4.854%, little changed, so 2s10s sits at about +17bp. Markets still price a January hike at about 85% (FedWatch quoted 82.7%), with about 57.5bp by June. Tuesday's 20Y reopening stopped at 5.440%, a 0.1bp tail.</p><p>Bunds rose about 2bp to 3.252% intraday, a two-week high, with ECB March hike odds near 60%. The JGB 10Y rose for a fifth day to about 2.73% (single source). The Bank of Thailand held at 1.00%, and Canada's October GDP rose +0.2% as expected. Spain's Q3 GDP was revised up to +0.7% q/q.</p>",
+      "extra_rows": [
+        {"label": "UST 2Y", "value": "4.854%", "change": "≈0bp", "direction": "flat", "note": "Late quote, single source"},
+        {"label": "Bund 10Y", "value": "3.252%", "change": "+2bp", "direction": "up", "note": "Intraday, pre-PCE"},
+        {"label": "Italy BTP 10Y", "value": "4.304%", "change": "+2bp", "direction": "up", "note": "Intraday"},
+        {"label": "JGB 10Y", "value": "2.73%", "change": "+1bp", "direction": "up", "note": "Fifth straight rise; single source"},
+        {"label": "Fed Jan hike odds", "value": "≈85%", "change": "unch.", "direction": "flat", "note": "≈21.6bp priced"}
+      ]
+    },
+    {
+      "id": "fx",
+      "title": "FX",
+      "body_html": "<p><b>The dollar edged up</b> after the hot headline PCE: DXY rose +0.22% to 106.34, just under its 21-month high of 106.65 (single source). EUR/USD fell −0.26% to 1.0679 and sterling −0.18% to 1.2756. USD/JPY rose +0.11% to 161.77 but failed again to close above 162.00, the level of July's joint intervention. The Australian dollar firmed +0.17% to 0.6505 with copper.</p>"
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities",
+      "body_html": "<p><b>Oil gave back Tuesday's jump.</b> Trump said after meeting Israel's Gadi Eisenkot that there was \"no immediate plan\" for new action against Iran, without ruling it out, and later told Axios he was \"thinking\" about resuming operations but saw \"nothing urgent\". The EIA then reported a +828k bbl crude build to 423.3m bbl against a −764k draw expected, with Cushing +1.2m bbl. Brent fell −3.33% to $88.30 on the rolled continuous contract; the expiring February contract settled at $90.65 (−3.46%). WTI fell −3.75% to $81.18. The sea war did not pause: drones hit tankers near Basra, UKMTO reported attacks near Khor Fakkan, and the US blockade of Iran stands.</p><p><b>Metals rose.</b> Gold dipped in the morning on 5% yields and the firm dollar, then recovered to $3,641.40 (+0.94%) with no reported cause. Silver gained +2.29% to $42.29 and copper +2.23% to $5.5085, also without a confirmed catalyst; Anglo American's Los Bronces halt is due to end around 28–29 December.</p>",
+      "extra_rows": [
+        {"label": "Brent Feb settle", "value": "$90.65", "change": "−3.46%", "direction": "down", "note": "Expiring contract; dashboard shows rolled contract"},
+        {"label": "EIA crude stocks", "value": "423.3m bbl", "change": "+828k bbl 1W", "direction": "up", "note": "−764k expected"}
+      ]
+    },
+    {
+      "id": "crypto",
+      "title": "Crypto",
+      "body_html": "<p><b>The squeeze faded.</b> Bitcoin had spiked to $49,588 after Anthropic posted Claude-written cryptography notes on Tuesday, then slid to $47,096.45 (−3.30%), dipping about 1% more on the hot headline PCE. Ether fell −2.53% to $1,524.95 and Solana −4.36% to $59.04; total market cap dropped −4.26% to $1.76tn. Zcash, which led the quantum trade, fell below $700, giving back over half its gain. Spot demand never backed the move: BTC ETFs saw −$77.4M of outflows on 22 Dec and ETH ETFs −$32.5M. BTC open interest fell over 1% to 773,000 BTC.</p><p>Friday's Deribit expiry is worth $10.6B, with BTC max pain at $60,000 and puts clustered at $45,000. Two outlets report the Treasury finalised its GENIUS Act stablecoin rule, letting issuers up to $10B choose state supervision; no Treasury release was found. Turkish exchange Paribu reportedly lost about $13.6M from hot wallets (single source).</p>",
+      "extra_rows": [
+        {"label": "Spot BTC ETF flows (22 Dec)", "value": "−$77.4M", "direction": "down", "note": "Second straight outflow"},
+        {"label": "Spot ETH ETF flows (22 Dec)", "value": "−$32.5M", "direction": "down", "note": "Ends three-day inflow run"},
+        {"label": "Liquidations, 24h", "value": "$484M", "direction": "flat", "note": "67% shorts; window includes Tuesday's squeeze"}
+      ]
+    },
+    {
+      "id": "vol-credit",
+      "title": "Volatility & credit",
+      "body_html": "<p><b>Volatility collapsed into the holiday.</b> The VIX fell −9.62% to 15.68, down −34.03% on the week, and the MOVE index eased −2.12% to 85.05. Credit firmed slightly: HYG +0.10% and LQD +0.11%. HY spreads were 3.58% on 22 Dec, down from 3.89% on 16 Dec; IG was 0.97%.</p>",
+      "extra_rows": [
+        {"label": "US HY OAS (22 Dec)", "value": "3.58%", "change": "−31bp 1W", "direction": "down", "note": "ICE BofA via FRED"},
+        {"label": "US IG OAS (22 Dec)", "value": "0.97%", "change": "−6bp 1W", "direction": "down", "note": "ICE BofA via FRED"}
+      ]
+    }
+  ],
+  "events": [
+    {"title": "US and China extend the Busan trade truce to July 2027", "impact": "high", "body_html": "<p>Bessent and Greer said the truce, due to lapse in January, now runs to 10 July 2027, and US stocks extended gains on the news. It lowers the odds of an escalation over the chip export bill, though China's Commerce Ministry had warned of countermeasures a day earlier.</p>"},
+    {"title": "Trump signals resistance to the chip export-control bill", "impact": "high", "body_html": "<p>Trump warned the bill, passed unanimously by Congress, risks a trade war; he has not signed or vetoed it. Semis rebounded in the US, but Taiwan and Japan's chip names sold off before the signal.</p>"},
+    {"title": "Trump: \"no immediate plan\" for new Iran strikes", "impact": "high", "body_html": "<p>The remark after meeting Israel's Eisenkot unwound part of oil's war premium, and Brent fell −3.33%. Attacks on tankers near Basra and Khor Fakkan continued and the US blockade stands, so the supply risk remains.</p>"},
+    {"title": "Core PCE in line at +3.4% y/y; headline hot", "impact": "medium", "body_html": "<p>November core PCE matched consensus at +0.2% m/m, headline was +3.8% y/y against 3.7%. January hike pricing held near 85% and the 10Y rose +1.7bp to 5.028%.</p>"},
+    {"title": "Imperial Brands gets a fourth bid at £40 a share", "impact": "low", "body_html": "<p>Altria and Japan Tobacco raised their cash offer and the shares rose +6.7%.</p>"}
+  ],
+  "calendar_include": [
+    "fxs:312b5837-57d5-43bb-9310-57674cdb025c",
+    "fxs:8edd5b5d-4593-4212-9938-8a2ebdba6d78",
+    "fxs:c6c4e68f-a915-4646-a3d1-a63bdfa5fe5d",
+    "fxs:c284b768-1462-4025-bb2d-9c2408acc0e4",
+    "fxs:77bb9962-9137-4a9e-b0eb-20c745a0c548",
+    "fxs:80b60a6c-38b9-4479-a336-a8935ce75f3b"
+  ],
+  "calendar": [
+    {"date": "2026-12-24", "time_utc": "18:00", "region": "US", "event": "US stocks close early (13:00 ET); bonds 14:00 ET; closed 25 Dec", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2026-12-25", "time_utc": "08:00", "region": "CRYPTO", "region_name": "Crypto", "event": "Deribit quarterly and year-end options expiry, ≈$10.6B (BTC max pain $60,000)", "consensus": "", "prior": "", "importance": "high"},
+    {"date": "2026-12-27", "time_utc": "01:30", "region": "CN", "event": "Industrial profits, Jan–Nov YTD y/y (date preliminary)", "consensus": "", "prior": "+16.0%", "importance": "medium"},
+    {"date": "2026-12-27", "time_utc": "23:50", "region": "JP", "event": "BoJ Summary of Opinions, December meeting", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2026-12-28", "time_utc": "", "region": "UK", "event": "London Stock Exchange closed (Boxing Day substitute)", "consensus": "", "prior": "", "importance": "low"},
+    {"date": "2026-12-30", "time_utc": "19:00", "region": "US", "event": "FOMC minutes, 8–9 December meeting", "consensus": "", "prior": "", "importance": "high"}
+  ],
+  "outlook": {
+    "horizon": "Christmas week to 31 Dec",
+    "summary_html": "<p>Liquidity thins sharply: US stocks close early on Christmas Eve and most markets shut on the 25th. Four things can move prices. <b>The Gulf</b> remains the biggest swing factor: Trump cooled the war premium, but attacks continue, so Brent is two-way around $85–92. <b>The chip bill</b> lost its sting with the truce extended to July 2027; a signature would revive the China-retaliation risk. <b>The holiday drift</b> has the VIX at 15.68 and the S&amp;P 500 near record territory, so the path of least resistance is higher unless yields break out. <b>FOMC minutes</b> on 30 December test the ≈85% January hike pricing; with the 10Y above 5%, a hawkish read would hit gold, the yen and long-duration tech together. Lower oil and a quiet chip front both support equities; the risk to that combination is rates.</p>",
+    "net": [
+      {"key": "SPX", "lean": "up", "event": "holiday-rally", "level": "7,300", "why": "Round number about −1.1% below Wednesday's close; holding it keeps the Santa drift intact"},
+      {"key": "NDX", "lean": "two-way", "event": "chip-curbs", "level": "27,900", "why": "Open call level, +0.1% above Wednesday's close; the chip bill decides it"},
+      {"key": "US10Y", "lean": "up", "event": "fed-hike-pricing", "level": "5.05%", "why": "Event level; hawkish minutes would push it there"},
+      {"key": "BRENT", "lean": "two-way", "event": "iran-oil", "level": "$88", "why": "Open call level, 30 cents below Wednesday's close"},
+      {"key": "GOLD", "lean": "two-way", "event": "fed-hike-pricing", "level": "$3,650", "why": "Open call level, $8.60 above Wednesday's close"},
+      {"key": "BTC", "lean": "two-way", "event": "holiday-rally", "level": "$45,000", "why": "Largest Deribit put strike for Friday's expiry"},
+      {"key": "USDJPY", "lean": "two-way", "event": "fed-hike-pricing", "level": "162.00", "why": "July's joint intervention level; failed to close above it Wednesday"}
+    ],
+    "events": [
+      {
+        "id": "iran-oil",
+        "title": "Gulf tanker attacks vs a building oil glut",
+        "when": "ongoing",
+        "time_utc": "",
+        "resolves": "a confirmed loss of Gulf exports, or a US decision to resume or forgo strikes on Iran",
+        "why": "Brent swung +3.31% and −3.33% on consecutive days on headlines, with holiday liquidity thin.",
+        "scenarios": [
+          {"id": "truce-hopes-hold", "name": "Flows hold despite attacks; Brent drifts lower", "probability": "47%", "body_html": "<p>Attacks continue but exports keep moving and Washington holds off. Brent slips toward $85, confirmed by another US crude build on 30 December.</p>"},
+          {"id": "premium-returns", "name": "A supply hit or new strikes bring the risk premium back", "probability": "43%", "body_html": "<p>A confirmed Basra or Hormuz loading stoppage, or a resumed US campaign. Brent back above $92, confirmed by gold and the dollar firming.</p>"},
+          {"id": "deal-confirmed", "name": "De-escalation confirmed; crude breaks lower", "probability": "10%", "body_html": "<p>The UN shipping plan is approved by both sides and attacks stop. Brent below $83.</p>"}
+        ],
+        "assets": [
+          {"key": "BRENT", "moves": {"truce-hopes-hold": {"dir": "down", "target": "$85–88"}, "premium-returns": {"dir": "up", "target": ">$92"}, "deal-confirmed": {"dir": "down", "target": "<$83"}}},
+          {"key": "WTI", "moves": {"truce-hopes-hold": {"dir": "down", "target": "$78–81"}, "premium-returns": {"dir": "up", "target": ">$85"}, "deal-confirmed": {"dir": "down", "target": "<$77"}}},
+          {"key": "GOLD", "moves": {"truce-hopes-hold": {"dir": "flat"}, "premium-returns": {"dir": "up", "target": ">$3,700"}, "deal-confirmed": {"dir": "down"}}}
+        ]
+      },
+      {
+        "id": "chip-curbs",
+        "title": "Chip export bill and China's response",
+        "when": "ongoing",
+        "time_utc": "",
+        "resolves": "Trump signs or vetoes the bill, or China announces specific countermeasures",
+        "why": "Trump's resistance and the truce extension rescued semis, but the bill still sits on his desk.",
+        "scenarios": [
+          {"id": "selloff-fades", "name": "Trump holds off and the truce caps the risk; chips keep recovering", "probability": "50%", "body_html": "<p>No signature before year-end and no Chinese measures. The Nasdaq 100 holds above 27,500 and TSMC stabilises.</p>"},
+          {"id": "measured-response", "name": "Bill signed; China answers with measured steps", "probability": "32%", "body_html": "<p>Trump signs, possibly with waivers, and Beijing responds with entity listings or probes. Semis dip again; the Nasdaq 100 tests 27,400.</p>"},
+          {"id": "rare-earth-retaliation", "name": "China curbs rare-earth exports", "probability": "18%", "body_html": "<p>Beijing tightens rare-earth licences despite the truce. The Nasdaq 100 falls below 27,000 and MP Materials rallies again.</p>"}
+        ],
+        "assets": [
+          {"key": "NDX", "moves": {"selloff-fades": {"dir": "up", "target": ">27,900"}, "measured-response": {"dir": "down", "target": "27,400"}, "rare-earth-retaliation": {"dir": "down", "target": "<27,000"}}},
+          {"label": "TAIEX", "moves": {"selloff-fades": {"dir": "up"}, "measured-response": {"dir": "down"}, "rare-earth-retaliation": {"dir": "down"}}},
+          {"key": "HSI", "moves": {"selloff-fades": {"dir": "up"}, "measured-response": {"dir": "flat"}, "rare-earth-retaliation": {"dir": "down"}}}
+        ]
+      },
+      {
+        "id": "holiday-rally",
+        "title": "Can the rebound survive thin holiday trade?",
+        "when": "ongoing",
+        "time_utc": "",
+        "resolves": "the S&P 500's close on 31 December against 7,300",
+        "why": "The VIX at 15.68 and lower oil favour a drift higher, but rates at 5% cap valuations.",
+        "scenarios": [
+          {"id": "santa-drift", "name": "Low-volume drift higher", "probability": "45%", "body_html": "<p>The S&amp;P 500 grinds toward 7,450 on light volume, confirmed by the VIX staying under 16.</p>"},
+          {"id": "chop", "name": "Gains stall; range trade", "probability": "37%", "body_html": "<p>The S&amp;P 500 holds 7,300–7,420 as headlines cancel out.</p>"},
+          {"id": "rally-fails", "name": "The rally fails on rates, oil or chips", "probability": "18%", "body_html": "<p>The 10Y breaks 5.05% or oil spikes, and the S&amp;P 500 closes below 7,250 with the VIX back above 20.</p>"}
+        ],
+        "assets": [
+          {"key": "SPX", "moves": {"santa-drift": {"dir": "up", "target": "7,450"}, "chop": {"dir": "flat", "target": "7,300–7,420"}, "rally-fails": {"dir": "down", "target": "<7,250"}}},
+          {"key": "VIX", "moves": {"santa-drift": {"dir": "down", "target": "<16"}, "chop": {"dir": "flat"}, "rally-fails": {"dir": "up", "target": ">20"}}},
+          {"key": "BTC", "moves": {"santa-drift": {"dir": "up", "target": ">$48,000"}, "chop": {"dir": "flat"}, "rally-fails": {"dir": "down", "target": "<$45,000"}}}
+        ]
+      },
+      {
+        "id": "fed-hike-pricing",
+        "title": "FOMC minutes vs ≈85% January hike pricing",
+        "when": "2026-12-30",
+        "time_utc": "19:00",
+        "resolves": "the tone of the 8–9 December minutes on further hikes",
+        "why": "With core PCE at +3.4% and the 10Y above 5%, the minutes are the last Fed signal of 2026.",
+        "scenarios": [
+          {"id": "minutes-confirm", "name": "Minutes back a January hike; pricing holds", "probability": "50%", "body_html": "<p>Most members see more tightening as likely. The 10Y holds 4.98–5.06% and odds stay near 85%.</p>"},
+          {"id": "minutes-hawkish", "name": "Minutes signal a series of hikes", "probability": "30%", "body_html": "<p>Discussion of several more moves. The 10Y closes above 5.06%, gold falls below $3,600 and USD/JPY tests 162.</p>"},
+          {"id": "minutes-dovish", "name": "Minutes show doubts about January", "probability": "20%", "body_html": "<p>Several members want to pause. Odds fall below 70%, the 10Y drops under 4.95% and gold reclaims $3,700.</p>"}
+        ],
+        "assets": [
+          {"key": "US10Y", "moves": {"minutes-confirm": {"dir": "flat", "target": "4.98–5.06%"}, "minutes-hawkish": {"dir": "up", "target": ">5.06%"}, "minutes-dovish": {"dir": "down", "target": "<4.95%"}}},
+          {"key": "GOLD", "moves": {"minutes-confirm": {"dir": "flat"}, "minutes-hawkish": {"dir": "down", "target": "<$3,600"}, "minutes-dovish": {"dir": "up", "target": ">$3,700"}}},
+          {"key": "USDJPY", "moves": {"minutes-confirm": {"dir": "flat"}, "minutes-hawkish": {"dir": "up", "target": "162+"}, "minutes-dovish": {"dir": "down", "target": "<160"}}}
+        ]
+      }
+    ],
+    "calls": [
+      {"id": "20261223-1", "text": "Brent holds $85 through year-end", "horizon": "week", "check": "BRENT >= 85 on 2026-12-31", "event": "iran-oil"},
+      {"id": "20261223-2", "text": "The Nasdaq 100 ends the year above 27,500", "horizon": "week", "check": "NDX >= 27500 on 2026-12-31", "event": "chip-curbs"},
+      {"id": "20261223-3", "text": "The S&P 500 ends the year at or above 7,300", "horizon": "week", "check": "SPX >= 7300 on 2026-12-31", "event": "holiday-rally"},
+      {"id": "20261223-4", "text": "The US 10Y ends the year at or above 5.00%", "horizon": "week", "check": "US10Y >= 5.00 on 2026-12-31", "event": "fed-hike-pricing"},
+      {"id": "20261223-5", "text": "USD/JPY ends the year below 162.50", "horizon": "week", "check": "USDJPY < 162.5 on 2026-12-31", "event": "fed-hike-pricing"}
+    ]
+  },
+  "scorecard": {
+    "wrap_date": "2026-12-22",
+    "items": [
+      {"id": "20261222-1", "text": "The US 10Y closes Wednesday at or above 4.98% after core PCE", "result": "hit", "note": "Closed 5.028%, +1.7bp"},
+      {"id": "20261222-2", "text": "Brent holds $88 through Christmas Eve", "result": "pending", "note": "88.30 Wednesday; resolves 24 Dec", "horizon": "week", "check": "BRENT >= 88 on 2026-12-24"},
+      {"id": "20261222-3", "text": "The Nasdaq 100 ends Christmas Eve below 27,900", "result": "pending", "note": "27,865.04 Wednesday; resolves 24 Dec", "horizon": "week", "check": "NDX < 27900 on 2026-12-24"},
+      {"id": "20261222-4", "text": "Gold ends Christmas Eve below $3,650", "result": "pending", "note": "3,641.40 Wednesday; resolves 24 Dec", "horizon": "week", "check": "GOLD < 3650 on 2026-12-24"},
+      {"id": "20261222-5", "text": "Bitcoin holds $45,000 through Christmas Eve", "result": "pending", "note": "47,096 at run time; resolves 24 Dec", "horizon": "week", "check": "BTC >= 45000 on 2026-12-24"},
+      {"id": "20261221-1", "text": "The US 10Y ends Christmas Eve at or above 4.95%", "result": "pending", "note": "5.028% Wednesday", "horizon": "week", "check": "US10Y >= 4.95 on 2026-12-24"},
+      {"id": "20261221-2", "text": "The S&P 500 holds 7,250 through Christmas Eve", "result": "pending", "note": "7,378.44 Wednesday", "horizon": "week", "check": "SPX >= 7250 on 2026-12-24"},
+      {"id": "20261221-3", "text": "Gold ends Christmas Eve below $3,700", "result": "pending", "note": "3,641.40 Wednesday", "horizon": "week", "check": "GOLD < 3700 on 2026-12-24"},
+      {"id": "20261221-4", "text": "Bitcoin ends Christmas Eve below $47,600", "result": "pending", "note": "47,096 at run time; thinnest margin", "horizon": "week", "check": "BTC < 47600 on 2026-12-24"},
+      {"id": "20261220-1", "text": "Bitcoin holds $42,000 through Christmas Eve", "result": "pending", "note": "47,096 at run time", "horizon": "week", "check": "BTC >= 42000 on 2026-12-24"},
+      {"id": "20261220-2", "text": "EUR/USD ends Christmas Eve below 1.0750", "result": "pending", "note": "1.0679 Wednesday", "horizon": "week", "check": "EURUSD < 1.075 on 2026-12-24"},
+      {"id": "20261220-3", "text": "The Nasdaq 100 ends Christmas Eve above 27,400", "result": "pending", "note": "27,865.04 Wednesday", "horizon": "week", "check": "NDX >= 27400 on 2026-12-24"},
+      {"id": "20261220-4", "text": "WTI holds $77 through Christmas Eve", "result": "pending", "note": "81.18 Wednesday", "horizon": "week", "check": "WTI >= 77 on 2026-12-24"},
+      {"id": "20261218-1", "text": "The S&P 500 holds 7,150 through Christmas Eve", "result": "pending", "note": "7,378.44 Wednesday", "horizon": "week", "check": "SPX >= 7150 on 2026-12-24"},
+      {"id": "20261218-2", "text": "The VIX ends Christmas Eve below 20", "result": "pending", "note": "15.68 Wednesday", "horizon": "week", "check": "VIX < 20 on 2026-12-24"},
+      {"id": "20261218-3", "text": "USD/JPY ends Christmas Eve below 163.00", "result": "pending", "note": "161.77 Wednesday", "horizon": "week", "check": "USDJPY < 163 on 2026-12-24"},
+      {"id": "20261218-4", "text": "Gold ends Christmas Eve below $3,750", "result": "pending", "note": "3,641.40 Wednesday", "horizon": "week", "check": "GOLD < 3750 on 2026-12-24"},
+      {"id": "20261218-5", "text": "Brent holds $85 through Christmas Eve", "result": "pending", "note": "88.30 Wednesday", "horizon": "week", "check": "BRENT >= 85 on 2026-12-24"},
+      {"id": "20261217-4", "text": "Brent holds $84 through Christmas Eve", "result": "pending", "note": "88.30 Wednesday", "horizon": "week", "check": "BRENT >= 84 on 2026-12-24"},
+      {"id": "20261217-5", "text": "The US 10Y ends Christmas Eve above 4.90% after core PCE", "result": "pending", "note": "5.028% Wednesday", "horizon": "week", "check": "US10Y >= 4.90 on 2026-12-24"}
+    ]
+  },
+  "sources": [
+    {"title": "US stocks rise in their last full day of trading for the week", "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week", "publisher": "BNN Bloomberg/AP", "date": "2026-12-23"},
+    {"title": "US and China agree to six-month trade truce extension, Bessent says", "url": "https://www.investing.com/news/economy-news/us-and-china-agree-to-sixmonth-trade-truce-extension-bessent-says-5102947", "publisher": "Investing.com", "date": "2026-12-23"},
+    {"title": "Stock market today, Wednesday December 23", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html", "publisher": "Yahoo Finance", "date": "2026-12-23"},
+    {"title": "European stocks rise for 5th straight session", "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-rise-5th-straight-184837318.html", "publisher": "Yahoo Finance", "date": "2026-12-23"},
+    {"title": "Anthropic rises on bullish sentiment from Wall Street analysts", "url": "https://fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts", "publisher": "Motley Fool", "date": "2026-12-23"},
+    {"title": "Asian markets close: Nikkei −1.3%, Hang Seng +1.6%", "url": "https://squawknews.com/news/1144750-asian-markets-close-nikkei-1-3-hang-seng-1-6-shanghai-0-7-kospi-1-0", "publisher": "SquawkNews", "date": "2026-12-23"},
+    {"title": "Export bill hits AI hardware as mega-caps rally", "url": "https://orientink.substack.com/p/export-bill-hits-ai-hardware-as-mega", "publisher": "Orient Ink", "date": "2026-12-23"},
+    {"title": "TAIEX closes 3.61% lower on chip fears", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/taiex-closes-3-61-prozent-lower-at-37-271-13-on-chip-fears/70697188", "publisher": "ad-hoc-news", "date": "2026-12-23"},
+    {"title": "Sensex, Nifty settle with mild gains after two-day fall", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-settle-with-mild-gains-after-two-day-fall-what-lies-ahead-for-d-street-575354-2026-12-23", "publisher": "Business Today", "date": "2026-12-23"},
+    {"title": "Personal income and outlays, November 2026", "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026", "publisher": "BEA", "date": "2026-12-23"},
+    {"title": "US November core PCE 3.4% y/y vs 3.4% expected", "url": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/", "publisher": "investingLive", "date": "2026-12-23"},
+    {"title": "Advance report on durable goods", "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html", "publisher": "US Census Bureau", "date": "2026-12-23"},
+    {"title": "New residential sales", "url": "https://www.census.gov/construction/nrs/current/index.html", "publisher": "US Census Bureau", "date": "2026-12-23"},
+    {"title": "Markets shrug off US PCE and Canada GDP as Fed hike and BoC hold bets stand firm", "url": "https://www.actionforex.com/action-insight/market-overview/665096-markets-shrug-off-us-pce-and-canada-gdp-as-fed-hike-and-boc-hold-bets-stand-firm/", "publisher": "ActionForex", "date": "2026-12-23"},
+    {"title": "Euro zone yields rise as European equities weather AI doubts, oil price falls", "url": "https://www.thestandard.com.hk/finance/article/352192/Euro-zone-yields-rise-as-European-equities-weather-AI-doubts-oil-price-falls", "publisher": "The Standard/Reuters", "date": "2026-12-23"},
+    {"title": "20-year bond auction in line", "url": "https://helious.io/news/auc-912810UZ9-2026-12-22/20-year-bond-auction-in-line", "publisher": "Helious", "date": "2026-12-22"},
+    {"title": "Japan 10-year government bond yield", "url": "https://tradingeconomics.com/japan/government-bond-yield", "publisher": "Trading Economics", "date": "2026-12-23"},
+    {"title": "ICE BofA US High Yield OAS", "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2", "publisher": "FRED", "date": "2026-12-22"},
+    {"title": "ICE BofA US Corporate OAS", "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM", "publisher": "FRED", "date": "2026-12-22"},
+    {"title": "Bank of Thailand holds rate at 1%", "url": "https://thethaiger.com/hot-news/economy/bank-of-thailand-holds-rate-1-percent-raises-2027-growth-forecast", "publisher": "Thaiger", "date": "2026-12-23"},
+    {"title": "Spain quarterly national accounts Q3 2026", "url": "https://www.ine.es/dyngs/Prensa/en/CNTR3T26.htm", "publisher": "INE", "date": "2026-12-23"},
+    {"title": "Trump says no immediate plan for Iran action after Eisenkot meeting", "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html", "publisher": "CNBC", "date": "2026-12-23"},
+    {"title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran", "url": "https://gvwire.com/2026/12/23/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran/", "publisher": "GV Wire/Reuters", "date": "2026-12-23"},
+    {"title": "EIA says US crude stocks, gasoline and distillate inventories rise", "url": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/", "publisher": "BOE Report", "date": "2026-12-23"},
+    {"title": "Iran live updates", "url": "https://yahoo.com/news/world/articles/iran-live-updates-bulk-carrier-082128440.html", "publisher": "Yahoo/ABC News", "date": "2026-12-23"},
+    {"title": "Gold falls below $3,580, silver sheds nearly 2%", "url": "http://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am", "publisher": "Kitco", "date": "2026-12-23"},
+    {"title": "The Crypto Desk, Wednesday 23 December", "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-wednesday-23-december", "publisher": "The Crypto Desk", "date": "2026-12-23"},
+    {"title": "Live updates: bitcoin trading near $47,000 ahead of key inflation data", "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data", "publisher": "CoinDesk", "date": "2026-12-23"},
+    {"title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears", "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears", "publisher": "CoinDesk", "date": "2026-12-23"},
+    {"title": "Spot bitcoin ETFs see second straight outflow", "url": "https://en.bloomingbit.io/feed/news/127182", "publisher": "Bloomingbit", "date": "2026-12-22"},
+    {"title": "What happened in crypto on December 23, 2026", "url": "https://thecryptobasic.com/2026/12/23/tcb-daily-edition-what-happened-in-crypto-on-december-23-2026", "publisher": "TheCryptoBasic", "date": "2026-12-23"},
+    {"title": "$10.6 billion in bitcoin and ether options expire as max pain looms", "url": "https://en.coin-turk.com/10-6-billion-in-bitcoin-and-ether-options-expire-as-max-pain-looms-for-bullish-bets/", "publisher": "Coin-Turk", "date": "2026-12-23"},
+    {"title": "US warns hostilities with Iran may escalate rapidly", "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-", "publisher": "Euronews", "date": "2026-12-23"},
+    {"title": "China vows retaliation over new US curbs on chip exports", "url": "https://www.washingtontimes.com/news/2026/dec/22/china-vows-retaliation-new-us-curbs-exports-advanced-computer-chips/", "publisher": "Washington Times", "date": "2026-12-22"},
+    {"title": "Market hours for Christmas and New Year 2026", "url": "https://www.marketsunpacked.com/2026/12/market-hours-christmas-new-year-2026.html", "publisher": "Markets Unpacked", "date": "2026-12-21"},
+    {"title": "China's industrial profits up 16% in first 10 months of 2026", "url": "https://news.cgtn.com/news/2026-11-27/China-s-industrial-profits-up-16-in-first-10-months-of-2026-1Spl8XG8dq0/p.html", "publisher": "CGTN", "date": "2026-11-27"}
+  ]
+}
