@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-25",
+ "rows": [
+  {
+   "id": "fxs:f2dd832c-4a95-4777-9502-4f5a8cc032da",
+   "date": "2026-12-27",
+   "time_utc": "23:50",
+   "region": "JP",
+   "event": "Large Retailer Sales",
+   "consensus": "",
+   "prior": "2.0%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:a4916511-a0ee-45a9-af95-b4b9e84133ef",
+   "date": "2026-12-27",
+   "time_utc": "23:50",
+   "region": "JP",
+   "event": "Retail Trade (YoY)",
+   "consensus": "2.7%",
+   "prior": "3.6%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:7468ae82-a627-47ad-a916-750dd8432bd4",
+   "date": "2026-12-27",
+   "time_utc": "23:50",
+   "region": "JP",
+   "event": "Retail Trade s.a (MoM)",
+   "consensus": "",
+   "prior": "1.8%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:8edd5b5d-4593-4212-9938-8a2ebdba6d78",
+   "date": "2026-12-28",
+   "time_utc": "18:00",
+   "region": "US",
+   "event": "2-Year Note Auction",
+   "consensus": "",
+   "prior": "4.7%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:c6c4e68f-a915-4646-a3d1-a63bdfa5fe5d",
+   "date": "2026-12-28",
+   "time_utc": "18:00",
+   "region": "US",
+   "event": "5-Year Note Auction",
+   "consensus": "",
+   "prior": "4.719%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:2cd9a1db-94c0-49cf-aa1c-75f2af145270",
+   "date": "2026-12-29",
+   "time_utc": "14:00",
+   "region": "US",
+   "event": "Housing Price Index (MoM)",
+   "consensus": "\u22120.1%",
+   "prior": "0.0%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:c284b768-1462-4025-bb2d-9c2408acc0e4",
+   "date": "2026-12-29",
+   "time_utc": "15:00",
+   "region": "US",
+   "event": "Consumer Confidence",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:77bb9962-9137-4a9e-b0eb-20c745a0c548",
+   "date": "2026-12-29",
+   "time_utc": "18:00",
+   "region": "US",
+   "event": "7-Year Note Auction",
+   "consensus": "",
+   "prior": "4.708%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:a15c453e-4388-48ef-a31c-d6f672ef4b51",
+   "date": "2026-12-30",
+   "time_utc": "08:00",
+   "region": "ES",
+   "event": "Harmonized Index of Consumer Prices (YoY)",
+   "consensus": "3.9%",
+   "prior": "4.1%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:18d1046c-d5ee-499c-8b73-37d300b4a3ba",
+   "date": "2026-12-30",
+   "time_utc": "09:00",
+   "region": "CH",
+   "event": "ZEW Survey \u2013 Expectations",
+   "consensus": "",
+   "prior": "2.3",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:80b60a6c-38b9-4479-a336-a8935ce75f3b",
+   "date": "2026-12-30",
+   "time_utc": "14:45",
+   "region": "US",
+   "event": "Chicago PMI",
+   "consensus": "56.6",
+   "prior": "57.4",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:3aae80e0-5503-44fc-b71a-4125c4bd4c4e",
+   "date": "2026-12-31",
+   "time_utc": "01:30",
+   "region": "CN",
+   "event": "NBS Manufacturing PMI",
+   "consensus": "49.4",
+   "prior": "49.4",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:aedc2caf-9ad9-495b-a890-b66792bcca55",
+   "date": "2026-12-31",
+   "time_utc": "01:30",
+   "region": "CN",
+   "event": "NBS Non-Manufacturing PMI",
+   "consensus": "49.7",
+   "prior": "49.7",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:0a3b2a6a-1eb0-45e7-b9eb-60b697859588",
+   "date": "2026-12-31",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Initial Jobless Claims",
+   "consensus": "185.0",
+   "prior": "181.0",
+   "importance": "medium"
+  }
+ ]
+}
