@@ -1,0 +1,2138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Market Wrap 2026-12-27</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* Layout: one 1120px column; masthead band with a session strip (Asia → Europe → Americas → Crypto 24/7),
+   a sticky jump nav, then lead, dashboard, a two-column grid of asset-class notes, calendar, outlook, scorecard.
+   At ≤720px `table.cards` tables restack as one card per row (cells labelled by data-label) and the
+   dashboard shows one change column, picked by the period toggle.
+   Inlined into every wrap and the archive by the scripts; edit here, never in a generated file. */
+:root {
+  --bg: #f3f5f8;
+  --surface: #ffffff;
+  --ink: #121a24;
+  --ink-2: #44505e;
+  --muted: #74808e;
+  --rule: #dbe1e8;
+  --band: #121a24;
+  --band-ink: #eef2f6;
+  --band-muted: #9aa7b6;
+  --accent: #3448c5;
+  --accent-soft: #e6e9fb;
+  --up: #00886f;
+  --down: #d0452a;
+  --flat: #74808e;
+  --font-display: "Archivo Narrow", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --step--1: 0.8125rem;
+  --step-0: 0.9375rem;
+  --step-1: 1.125rem;
+  --step-2: 1.5rem;
+  --step-3: 2.25rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e131a;
+    --surface: #141a21;
+    --ink: #e8edf2;
+    --ink-2: #b4bfcb;
+    --muted: #8492a2;
+    --rule: #263140;
+    --band: #070a0e;
+    --band-ink: #eef2f6;
+    --band-muted: #8492a2;
+    --accent: #8c9bff;
+    --accent-soft: #1d2348;
+    --up: #13a08f;
+    --down: #e35f3f;
+    --flat: #8492a2;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e131a;
+  --surface: #141a21;
+  --ink: #e8edf2;
+  --ink-2: #b4bfcb;
+  --muted: #8492a2;
+  --rule: #263140;
+  --band: #070a0e;
+  --band-ink: #eef2f6;
+  --band-muted: #8492a2;
+  --accent: #8c9bff;
+  --accent-soft: #1d2348;
+  --up: #13a08f;
+  --down: #e35f3f;
+  --flat: #8492a2;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 var(--step-0)/1.55 var(--font-body);
+}
+a { color: var(--accent); text-underline-offset: 2px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+/* Masthead band */
+.masthead { background: var(--band); color: var(--band-ink); }
+.masthead .wrap { padding-block: 20px 18px; display: grid; gap: 16px; }
+.mast-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; }
+.brand {
+  font: 700 var(--step-1)/1 var(--font-display);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.brand a { color: inherit; text-decoration: none; }
+.mast-date { font: 500 var(--step-1)/1.2 var(--font-display); letter-spacing: 0.02em; }
+.mast-meta { margin-left: auto; color: var(--band-muted); font: 400 var(--step--1)/1.3 var(--font-data); }
+.edition {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid var(--band-muted);
+  border-radius: 999px;
+  font: 600 0.6875rem/1.4 var(--font-data);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.sessions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: #ffffff1f; }
+.session { background: var(--band); padding: 10px 12px 8px 0; min-width: 0; }
+.session + .session { padding-left: 12px; }
+.session-name {
+  color: var(--band-muted);
+  font: 600 0.6875rem/1.3 var(--font-data);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.session-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin-top: 4px; }
+.session-label { font: 500 var(--step--1)/1.3 var(--font-body); }
+.session-last { font: 500 var(--step-0)/1.3 var(--font-data); font-variant-numeric: tabular-nums; }
+.masthead .up { color: #3fd0b4; }
+.masthead .down { color: #ff8a70; }
+@media (max-width: 720px) { .sessions { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Lead */
+.lead { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 32px; padding-block: 32px 8px; }
+.lead h1 {
+  margin: 0 0 12px;
+  font: 700 var(--step-3)/1.08 var(--font-display);
+  letter-spacing: -0.005em;
+  text-wrap: balance;
+}
+.dek { margin: 0; color: var(--ink-2); font-size: var(--step-1); line-height: 1.5; max-width: 62ch; }
+.takeaways { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.takeaways li { padding-left: 14px; border-left: 2px solid var(--accent); }
+@media (max-width: 820px) { .lead { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
+
+/* Sections */
+section { padding-block: 28px 4px; }
+.eyebrow {
+  margin: 0 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--rule);
+  font: 700 var(--step--1)/1.2 var(--font-display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.eyebrow small { font: 400 0.75rem/1.2 var(--font-data); letter-spacing: 0; text-transform: none; color: var(--muted); }
+h3 { margin: 0 0 6px; font: 700 var(--step-1)/1.25 var(--font-display); letter-spacing: 0.01em; }
+.prose p { margin: 0 0 10px; max-width: 70ch; }
+.prose ul { margin: 0 0 10px; padding-left: 18px; max-width: 70ch; }
+.muted { color: var(--muted); }
+
+/* Tables */
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: 6px 10px; text-align: left; vertical-align: baseline; border-bottom: 1px solid var(--rule); }
+th {
+  font: 600 0.6875rem/1.3 var(--font-data);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+}
+td.num, th.num { text-align: right; font-family: var(--font-data); white-space: nowrap; }
+td.num { font-size: var(--step--1); }
+td.mono { font: 400 var(--step--1)/1.4 var(--font-data); white-space: nowrap; }
+/* Pin the instrument column while a wide table scrolls sideways on phones. */
+table.dash td.inst, table.dash th:first-child { position: sticky; left: 0; background: var(--bg); z-index: 1; }
+tr.group td {
+  padding-top: 14px;
+  font: 700 0.75rem/1.2 var(--font-display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border-bottom-color: var(--ink-2);
+}
+td.inst { white-space: nowrap; }
+td.inst .stale { margin-left: 6px; font: 400 0.6875rem/1 var(--font-data); color: var(--muted); }
+td.spark { width: 104px; padding-block: 2px; }
+td.spark svg { display: block; }
+.up { color: var(--up); }
+.down { color: var(--down); }
+.flat { color: var(--flat); }
+.web-tag { font: 600 0.625rem/1 var(--font-data); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+
+/* Asset-class grid */
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 40px; }
+.grid-2 > section { min-width: 0; }
+.grid-2 table { margin-top: 6px; }
+@media (max-width: 900px) { .grid-2 { grid-template-columns: minmax(0, 1fr); } }
+
+/* Calendar controls */
+.cal-controls { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-bottom: 10px; }
+.seg { display: inline-flex; align-items: stretch; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; background: var(--surface); }
+.seg-label {
+  display: flex; align-items: center; padding: 0 10px;
+  font: 600 0.6875rem/1 var(--font-data); letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--muted); border-right: 1px solid var(--rule);
+}
+.seg button {
+  border: 0; background: transparent; color: var(--ink-2); cursor: pointer;
+  padding: 6px 12px; font: 500 var(--step--1)/1.2 var(--font-body);
+}
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button:hover { color: var(--ink); background: var(--accent-soft); }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--surface); }
+.seg button:focus-visible, abbr.region:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+abbr.region { position: relative; text-decoration: underline dotted var(--muted); text-underline-offset: 3px; cursor: help; }
+/* Tooltip opens sideways so the table's scroll container never clips it. */
+abbr.region:hover::after, abbr.region:focus::after {
+  content: attr(data-name);
+  position: absolute; left: calc(100% + 8px); top: 50%; transform: translateY(-50%); z-index: 3;
+  padding: 3px 8px; border-radius: 4px; white-space: nowrap;
+  background: var(--ink); color: var(--bg); font: 500 0.75rem/1.4 var(--font-body);
+}
+
+/* Pills */
+.pill {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font: 600 0.6875rem/1.5 var(--font-data);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border: 1px solid currentColor;
+}
+.pill.high { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.pill.medium { color: var(--accent); }
+.pill.low { color: var(--muted); }
+.pill.hit { color: var(--up); }
+.pill.miss { color: var(--down); }
+.pill.pending, .pill.void { color: var(--muted); }
+
+/* Events */
+.events { display: grid; gap: 14px; }
+.event { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 12px; }
+.event .prose p:last-child { margin-bottom: 0; }
+
+/* Outlook */
+#outlook > h3 { margin-top: 22px; }
+table.net td.why { color: var(--ink-2); min-width: 220px; white-space: normal; }
+table.net td.lean { white-space: nowrap; font: 600 var(--step--1)/1.4 var(--font-data); }
+td.lean.two-way { color: var(--accent); }
+.ol-event { margin-top: 18px; padding: 4px 0 4px 16px; border-left: 3px solid var(--accent); min-width: 0; }
+.ol-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+.ol-head h3 { margin: 0; }
+.ol-when { font: 400 0.75rem/1.4 var(--font-data); color: var(--muted); }
+.ol-why { margin: 4px 0 10px; max-width: 70ch; color: var(--ink-2); }
+.ol-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 10px; }
+@media (max-width: 760px) { .ol-cards { grid-template-columns: minmax(0, 1fr); } }
+.ol-card { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 10px 12px; min-width: 0; }
+.ol-card.likely { border-color: var(--accent); }
+.ol-card-head { display: flex; align-items: baseline; gap: 8px; }
+.ol-card-head h4 { margin: 0; flex: 1; font: 700 var(--step-0)/1.25 var(--font-display); }
+.prob { font: 600 var(--step-0)/1 var(--font-data); color: var(--accent); }
+.delta { font: 400 0.6875rem/1 var(--font-data); color: var(--muted); white-space: nowrap; }
+.prob-bar { height: 3px; margin: 6px 0 8px; background: var(--rule); border-radius: 2px; overflow: hidden; }
+.prob-bar span { display: block; height: 100%; background: var(--accent); }
+.ol-card .prose { font-size: var(--step--1); }
+.ol-card .prose p:last-child { margin-bottom: 0; }
+.scenario-tag { margin: -2px 0 6px; font: 600 0.625rem/1.2 var(--font-data); letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+table.ev th { white-space: normal; vertical-align: bottom; }
+table.ev td.inst { min-width: 110px; }
+table.ev th:nth-child(n + 3) { width: 24%; }
+table.ev td.inst, table.ev th:first-child, table.net td.inst, table.net th:first-child {
+  position: sticky; left: 0; background: var(--bg); z-index: 1;
+}
+table.ev .likely { background: var(--accent-soft); }
+.call-event { margin-left: 4px; font: 600 0.625rem/1 var(--font-data); letter-spacing: 0.06em; text-transform: uppercase; }
+.calls { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.calls li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 12px; }
+.call-id { font: 600 var(--step--1)/1.6 var(--font-data); color: var(--accent); }
+.call-check { grid-column: 2; font: 400 0.75rem/1.4 var(--font-data); color: var(--muted); }
+
+/* Sources & footer */
+details { margin-top: 4px; }
+summary { cursor: pointer; color: var(--ink-2); font-weight: 600; }
+.sources { margin: 10px 0 0; padding-left: 22px; font-size: var(--step--1); display: grid; gap: 4px; }
+.sources li { overflow-wrap: anywhere; }
+footer { margin-top: 36px; border-top: 1px solid var(--rule); }
+footer .wrap { padding-block: 16px 32px; color: var(--muted); font-size: 0.75rem; display: flex; flex-wrap: wrap; gap: 6px 20px; }
+
+/* Index */
+.trend-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+.trend { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 10px 12px; min-width: 0; }
+.trend-label { font: 600 0.6875rem/1.3 var(--font-data); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.trend-last { font: 500 var(--step-1)/1.3 var(--font-data); font-variant-numeric: tabular-nums; }
+td.headline { min-width: 260px; }
+.tiny { font-size: 0.6875rem; }
+.horizons {
+  display: grid;
+  grid-template-columns: auto 1fr auto 1fr;
+  gap: 2px 6px;
+  margin-block: 4px 6px;
+  font: 400 0.6875rem/1.4 var(--font-data);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Jump nav */
+html { scroll-behavior: smooth; }
+.jump { position: sticky; top: 0; z-index: 10; background: var(--surface); border-bottom: 1px solid var(--rule); }
+.jump .wrap { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+.jump .wrap::-webkit-scrollbar { display: none; }
+.jump a {
+  flex: none; padding: 11px 10px;
+  font: 600 var(--step--1)/1.2 var(--font-body); color: var(--ink-2); text-decoration: none; white-space: nowrap;
+}
+.jump a:first-child { padding-left: 0; }
+.jump a:hover { color: var(--accent); }
+section[id], .grid-2[id] { scroll-margin-top: 48px; }
+.period-seg { display: none; margin-bottom: 10px; }
+
+/* Archive hero */
+.hero {
+  display: block; padding: 20px 22px; color: inherit; text-decoration: none;
+  background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 6px;
+}
+a.hero:hover { border-color: var(--accent); }
+.hero h1 { margin: 8px 0 10px; font: 700 var(--step-3)/1.08 var(--font-display); text-wrap: balance; }
+.hero-kicker {
+  margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px;
+  font: 500 var(--step--1)/1.4 var(--font-data); color: var(--muted);
+}
+.hero .edition { border-color: var(--rule); color: var(--ink-2); }
+.hero-cta { display: inline-block; margin-top: 12px; font-weight: 600; color: var(--accent); }
+table.archive td.headline a { color: var(--ink); text-decoration: none; }
+table.archive td.headline a:hover { color: var(--accent); text-decoration: underline; }
+
+/* Phones */
+@media (max-width: 720px) {
+  :root { --step-0: 1rem; --step-3: 1.75rem; }
+  .masthead .wrap { padding-block: 14px 12px; gap: 10px; }
+  .mast-meta { margin-left: 0; flex-basis: 100%; }
+  .lead { padding-top: 20px; }
+  section { padding-top: 22px; }
+  .hero { padding: 16px; }
+  .eyebrow { flex-direction: column; gap: 4px; }
+  .event { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .trend-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .seg button { min-height: 40px; padding: 8px 14px; }
+  .cal-controls .seg { width: 100%; }
+  .cal-controls .seg button { flex: 1; }
+
+  th, td { padding: 6px 6px; }
+  .period-seg { display: inline-flex; }
+  table.dash th[class*="p-"], table.dash td[class*="p-"] { display: none; }
+  table.dash[data-period="1d"] .p-1d, table.dash[data-period="1w"] .p-1w,
+  table.dash[data-period="1m"] .p-1m, table.dash[data-period="ytd"] .p-ytd { display: table-cell; }
+  table.dash td.inst { white-space: normal; }
+  td.spark { width: 68px; }
+  td.spark svg { width: 64px; height: 20px; }
+
+  table.cards, table.cards tbody { display: block; }
+  table.cards thead { display: none; }
+  table.cards tr {
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px;
+    padding: 12px 0; border-bottom: 1px solid var(--rule);
+  }
+  table.cards tr[hidden] { display: none; }
+  table.cards td {
+    display: block; padding: 0; border: 0; min-width: 0;
+    text-align: left; white-space: normal; position: static; background: none;
+  }
+  table.cards td[data-label]::before {
+    content: attr(data-label); margin-right: 6px;
+    font: 600 0.6875rem/1.3 var(--font-data); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted);
+  }
+  table.cards td.inst { flex: 1 1 auto; font-weight: 600; }
+  table.extra td.inst { flex-basis: 100%; }
+  table.extra td.note, table.net td.driver, table.net td.why, table.score td.text, table.score td.note { flex-basis: 100%; }
+  table.net td.why { min-width: 0; }
+
+  table.cal td.cal-date { order: 1; }
+  table.cal td.cal-time { order: 2; }
+  table.cal td.region { order: 3; }
+  table.cal td.impact { order: 4; margin-left: auto; }
+  table.cal td.event { order: 5; flex-basis: 100%; font-weight: 600; }
+  table.cal td.num { order: 6; }
+  table.cal td.cal-empty, table.cal tr.cal-empty td { flex-basis: 100%; }
+
+  table.ev td:nth-child(n + 3) { flex-basis: 100%; padding: 4px 8px; border-radius: 4px; }
+  table.ev td.likely { background: var(--accent-soft); }
+  table.ev td:nth-child(n + 3)::before { display: block; font: 500 var(--step--1)/1.3 var(--font-body); letter-spacing: 0; text-transform: none; }
+
+  table.score td.result { margin-left: auto; }
+
+  table.archive td.date { order: 1; }
+  table.archive td.date br { display: none; }
+  table.archive td.date .tiny { margin-left: 8px; }
+  table.archive td.headline { order: 2; flex-basis: 100%; min-width: 0; font: 700 var(--step-1)/1.25 var(--font-display); }
+  table.archive td.num { order: 3; flex: 1 1 0; }
+  table.archive td.num:not(.phone) { display: none; }
+  table.archive td.num::before { display: block; }
+}
+
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+
+</style>
+<script type="application/json" id="wrap-data">{
+ "schema": 3,
+ "date": "2026-12-27",
+ "edition": "weekend",
+ "headline": "Trump lets the chip bill become law unsigned and declares China's farm deal “DEAD” as Bitcoin holds just under $50,000",
+ "dek": "Trump reversed his pledge to sign the chip export bill but will let it pass into law around 1 January, and he called China's planned extra farm purchases “DEAD”. Beijing is reported to be weighing a rare-earth ban (single source). Markets reopen Monday into a year-end week that turns on that response, Wednesday's FOMC minutes and unverified Iranian tanker claims.",
+ "generated_at_utc": "2026-12-27T22:35+00:00",
+ "closes": {
+  "SPX": {
+   "label": "S&P 500",
+   "asset_class": "equity",
+   "unit": "price",
+   "last": 7430.9302,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.71,
+   "chg_1w": 3.26,
+   "chg_1m": 3.19,
+   "chg_ytd": 8.55,
+   "spark": [
+    7237.1699,
+    7201.0898,
+    7182.7798,
+    7297.4902,
+    7344.73,
+    7404.2002,
+    7401.2598,
+    7405.98,
+    7297.0698,
+    7222.54,
+    7257.0801,
+    7258.0698,
+    7046.5698,
+    7066.1699,
+    6984.5801,
+    6893.46,
+    6974.0801,
+    7196.6001,
+    7301.3301,
+    7349.1602,
+    7318.0698,
+    7378.4399,
+    7430.9302
+   ]
+  },
+  "NDX": {
+   "label": "Nasdaq 100",
+   "asset_class": "equity",
+   "unit": "price",
+   "last": 28003.5098,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.5,
+   "chg_1w": 2.18,
+   "chg_1m": 6.83,
+   "chg_ytd": 10.91,
+   "spark": [
+    26746.0996,
+    26214.1699,
+    26046.9004,
+    26726.3906,
+    27065.4297,
+    27523.7695,
+    27367.5605,
+    27610.9902,
+    26895.3906,
+    26454.1797,
+    26691.3809,
+    26852.4395,
+    25980.1191,
+    26312.8496,
+    25951.6309,
+    25728.4805,
+    26252.6797,
+    27406.2891,
+    27826.7598,
+    27897.9199,
+    27528.2598,
+    27865.0391,
+    28003.5098
+   ]
+  },
+  "DJI": {
+   "label": "Dow Jones",
+   "asset_class": "equity",
+   "unit": "price",
+   "last": 50539.1484,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.86,
+   "chg_1w": 3.2,
+   "chg_1m": 1.04,
+   "chg_ytd": 5.15,
+   "spark": [
+    49595.3086,
+    50018.6992,
+    50182.9492,
+    50774.9414,
+    50823.7305,
+    50935.3281,
+    51257.3203,
+    51156.8711,
+    50760.7891,
+    50420.6094,
+    50738.8008,
+    50735.1719,
+    49148.5898,
+    48993.8789,
+    48499.5508,
+    47713.5117,
+    47916.4219,
+    48973.7891,
+    49574.6289,
+    49799.8281,
+    49781.2305,
+    50106.4609,
+    50539.1484
+   ]
+  },
+  "RUT": {
+   "label": "Russell 2000",
+   "asset_class": "equity",
+   "unit": "price",
+   "last": 2701.3999,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.47,
+   "chg_1w": 1.26,
+   "chg_1m": 0.61,
+   "chg_ytd": 8.84,
+   "spark": [
+    2669.6599,
+    2684.9399,
+    2704.0601,
+    2750.3,
+    2751.26,
+    2766.0601,
+    2781.24,
+    2778.7,
+    2772.9099,
+    2725.26,
+    2716.49,
+    2734.8601,
+    2653.03,
+    2646.1599,
+    2620.5801,
+    2585.55,
+    2606.77,
+    2667.8601,
+    2687.1699,
+    2695.6599,
+    2676.8701,
+    2688.78,
+    2701.3999
+   ]
+  },
+  "STOXX600": {
+   "label": "STOXX Europe 600",
+   "asset_class": "equity",
+   "unit": "price",
+   "last": 658.61,
+   "session_date": "2026-12-24",
+   "chg_1d": 1.24,
+   "chg_1w": 3.47,
+   "chg_1m": 4.09,
+   "chg_ytd": 11.11,
+   "spark": [
+    632.74,
+    626.03,
+    636.98,
+    643.85,
+    643.92,
+    648.76,
+    656.02,
+    656.67,
+    656.6,
+    654.99,
+    653.23,
+    656.02,
+    647.81,
+    643.67,
+    642.16,
+    634.71,
+    629.03,
+    636.55,
+    643.73,
+    647.1,
+    650.54,
+    657.07,
+    658.61
+   ]
+  },
+  "DAX": {
+   "label": "DAX",
+   "asset_class": "equity",
+   "unit": "price",
+   "last": 26305.6191,
+   "session_date": "2026-12-23",
+   "chg_1d": 1.41,
+   "chg_1w": 5.97,
+   "chg_1m": 3.82,
+   "chg_ytd": 7.41,
+   "spark": [
+    25337.2695,
+    25017.8105,
+    24702.1309,
+    25215.5195,
+    25441.2402,
+    25373.6797,
+    25558.8008,
+    25801.2402,
+    25812.6797,
+    25917.0508,
+    25799.3594,
+    25758.9902,
+    25975.2598,
+    25605.0508,
+    25315.5996,
+    25358.3203,
+    25141.7695,
+    24823.3691,
+    25175.5098,
+    25464.8809,
+    25786.9707,
+    25939.9297,
+    26305.6191
+   ]
+  },
+  "FTSE": {
+   "label": "FTSE 100",
+   "asset_class": "equity",
+   "unit": "price",
+   "last": 10938.0,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.28,
+   "chg_1w": 3.22,
+   "chg_1m": 4.5,
+   "chg_ytd": 10.14,
+   "spark": [
+    10467.0996,
+    10426.9004,
+    10609.2998,
+    10698.7998,
+    10695.2002,
+    10785.4004,
+    10924.0996,
+    10926.5,
+    10976.2998,
+    10976.9004,
+    10951.7002,
+    10978.2002,
+    10877.2998,
+    10790.9004,
+    10757.7002,
+    10604.9004,
+    10496.5996,
+    10596.2998,
+    10684.7998,
+    10753.5,
+    10802.2998,
+    10907.4004,
+    10938.0
+   ]
+  },
+  "CAC": {
+   "label": "CAC 40",
+   "asset_class": "equity",
+   "unit": "price",
+   "last": 8382.2002,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.32,
+   "chg_1w": 3.81,
+   "chg_1m": 4.25,
+   "chg_ytd": 2.86,
+   "spark": [
+    8040.4902,
+    7980.5698,
+    8108.7402,
+    8156.0898,
+    8150.1099,
+    8217.6904,
+    8359.0898,
+    8365.5898,
+    8347.4004,
+    8346.75,
+    8310.46,
+    8375.7803,
+    8260.8096,
+    8230.29,
+    8216.0801,
+    8124.02,
+    8012.9502,
+    8074.4502,
+    8154.3101,
+    8221.5596,
+    8267.0898,
+    8355.6797,
+    8382.2002
+   ]
+  },
+  "NIKKEI": {
+   "label": "Nikkei 225",
+   "asset_class": "equity",
+   "unit": "price",
+   "last": 60245.0391,
+   "session_date": "2026-12-25",
+   "chg_1d": -0.61,
+   "chg_1w": -0.39,
+   "chg_1m": 5.67,
+   "chg_ytd": 19.68,
+   "spark": [
+    57011.6211,
+    57499.1602,
+    58711.1094,
+    60070.75,
+    60355.8516,
+    60632.7305,
+    61609.8984,
+    59944.7305,
+    59623.3594,
+    60012.3281,
+    59354.9883,
+    59814.0391,
+    57564.6094,
+    58683.5586,
+    58198.2109,
+    58033.1094,
+    59765.9609,
+    60482.3516,
+    61438.7617,
+    61013.6016,
+    60196.6289,
+    60615.3906,
+    60245.0391
+   ]
+  },
+  "HSI": {
+   "label": "Hang Seng",
+   "asset_class": "equity",
+   "unit": "price",
+   "last": 22697.4102,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.46,
+   "chg_1w": 3.77,
+   "chg_1m": 2.15,
+   "chg_ytd": -11.44,
+   "spark": [
+    22219.6504,
+    21966.0098,
+    22226.8809,
+    22694.7695,
+    22902.4297,
+    22800.8906,
+    22663.3496,
+    22536.6191,
+    22272.5195,
+    22351.8594,
+    22552.7793,
+    22443.2891,
+    22424.4297,
+    22227.4102,
+    22332.3691,
+    22126.3594,
+    21956.8105,
+    21872.6699,
+    22006.6406,
+    22214.8008,
+    22230.6797,
+    22593.4902,
+    22697.4102
+   ]
+  },
+  "SSE": {
+   "label": "Shanghai Composite",
+   "asset_class": "equity",
+   "unit": "price",
+   "last": 3557.7371,
+   "session_date": "2026-12-25",
+   "chg_1d": -0.72,
+   "chg_1w": -1.71,
+   "chg_1m": 2.34,
+   "chg_ytd": -10.36,
+   "spark": [
+    3476.47,
+    3476.8821,
+    3606.4871,
+    3674.4919,
+    3653.2219,
+    3667.7549,
+    3664.021,
+    3618.689,
+    3600.6211,
+    3639.595,
+    3635.071,
+    3652.708,
+    3629.0979,
+    3632.585,
+    3627.564,
+    3622.1389,
+    3616.042,
+    3619.74,
+    3624.261,
+    3603.0569,
+    3578.627,
+    3583.7241,
+    3557.7371
+   ]
+  },
+  "KOSPI": {
+   "label": "KOSPI",
+   "asset_class": "equity",
+   "unit": "price",
+   "last": 5246.4302,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.44,
+   "chg_1w": 1.8,
+   "chg_1m": 4.8,
+   "chg_ytd": 24.49,
+   "spark": [
+    5006.0298,
+    4697.5098,
+    4711.21,
+    4915.6802,
+    5221.1699,
+    5284.5801,
+    5348.8599,
+    5518.27,
+    5241.5498,
+    5223.9399,
+    5328.4102,
+    5260.8799,
+    5351.0898,
+    5064.3198,
+    5131.2402,
+    5010.04,
+    5039.6899,
+    5153.6602,
+    5150.48,
+    5290.3398,
+    5173.4102,
+    5223.4399,
+    5246.4302
+   ]
+  },
+  "ASX200": {
+   "label": "S&P/ASX 200",
+   "asset_class": "equity",
+   "unit": "price",
+   "last": 9026.9004,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.65,
+   "chg_1w": 3.47,
+   "chg_1m": 3.44,
+   "chg_ytd": 3.59,
+   "spark": [
+    8692.4004,
+    8763.7998,
+    8833.5996,
+    8929.0,
+    8998.2002,
+    9066.0996,
+    9121.5996,
+    9161.9004,
+    9142.0996,
+    9135.7998,
+    9084.4004,
+    9096.5,
+    8874.7998,
+    8865.7002,
+    8838.2998,
+    8721.7998,
+    8724.4004,
+    8788.2998,
+    8875.2998,
+    8890.5996,
+    8968.5,
+    9026.9004,
+    9026.9004
+   ]
+  },
+  "SENSEX": {
+   "label": "BSE Sensex",
+   "asset_class": "equity",
+   "unit": "price",
+   "last": 82179.2031,
+   "session_date": "2026-12-24",
+   "chg_1d": -0.95,
+   "chg_1w": -1.68,
+   "chg_1m": -0.31,
+   "chg_ytd": -3.57,
+   "spark": [
+    82435.9922,
+    83938.2812,
+    84328.5938,
+    83339.2578,
+    85021.0234,
+    84483.0781,
+    83630.6875,
+    83367.3672,
+    83796.9375,
+    84478.1328,
+    84406.9375,
+    84512.4531,
+    83839.7734,
+    84605.1875,
+    84602.5469,
+    84459.9062,
+    83537.3203,
+    83586.5469,
+    83654.3984,
+    83277.8203,
+    82831.5625,
+    82965.3281,
+    82179.2031
+   ]
+  },
+  "EEM": {
+   "label": "MSCI EM (EEM)",
+   "asset_class": "equity",
+   "unit": "price",
+   "last": 57.11,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.3,
+   "chg_1w": -0.73,
+   "chg_1m": 0.74,
+   "chg_ytd": 4.39,
+   "spark": [
+    57.83,
+    56.69,
+    56.4,
+    58.1,
+    59.76,
+    60.42,
+    59.96,
+    60.55,
+    59.13,
+    58.03,
+    58.42,
+    59.0,
+    57.0,
+    57.3,
+    56.46,
+    54.79,
+    55.85,
+    57.53,
+    57.05,
+    57.54,
+    56.69,
+    56.94,
+    57.11
+   ]
+  },
+  "US3M": {
+   "label": "US 13-week bill",
+   "asset_class": "rates",
+   "unit": "yield",
+   "last": 4.33,
+   "session_date": "2026-12-24",
+   "chg_1d": -0.5,
+   "chg_1w": 5.0,
+   "chg_1m": 16.2,
+   "chg_ytd": 78.3,
+   "spark": [
+    4.147,
+    4.168,
+    4.155,
+    4.153,
+    4.147,
+    4.207,
+    4.215,
+    4.213,
+    4.218,
+    4.232,
+    4.247,
+    4.243,
+    4.24,
+    4.245,
+    4.263,
+    4.272,
+    4.275,
+    4.28,
+    4.29,
+    4.303,
+    4.33,
+    4.335,
+    4.33
+   ]
+  },
+  "US5Y": {
+   "label": "US 5Y",
+   "asset_class": "rates",
+   "unit": "yield",
+   "last": 4.862,
+   "session_date": "2026-12-24",
+   "chg_1d": -0.7,
+   "chg_1w": 5.7,
+   "chg_1m": 15.0,
+   "chg_ytd": 114.0,
+   "spark": [
+    4.728,
+    4.712,
+    4.66,
+    4.746,
+    4.756,
+    4.887,
+    4.919,
+    4.923,
+    4.859,
+    4.837,
+    4.848,
+    4.778,
+    4.775,
+    4.734,
+    4.705,
+    4.673,
+    4.725,
+    4.805,
+    4.818,
+    4.854,
+    4.853,
+    4.869,
+    4.862
+   ]
+  },
+  "US10Y": {
+   "label": "US 10Y",
+   "asset_class": "rates",
+   "unit": "yield",
+   "last": 5.028,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.0,
+   "chg_1w": 5.7,
+   "chg_1m": 12.4,
+   "chg_ytd": 86.5,
+   "spark": [
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    5.004,
+    4.937,
+    4.929,
+    4.883,
+    4.859,
+    4.839,
+    4.895,
+    4.971,
+    4.979,
+    5.01,
+    5.011,
+    5.028,
+    5.028
+   ]
+  },
+  "US30Y": {
+   "label": "US 30Y",
+   "asset_class": "rates",
+   "unit": "yield",
+   "last": 5.432,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.6,
+   "chg_1w": 6.8,
+   "chg_1m": 14.0,
+   "chg_ytd": 59.2,
+   "spark": [
+    5.294,
+    5.292,
+    5.235,
+    5.325,
+    5.301,
+    5.415,
+    5.425,
+    5.418,
+    5.378,
+    5.366,
+    5.367,
+    5.312,
+    5.303,
+    5.267,
+    5.242,
+    5.243,
+    5.298,
+    5.364,
+    5.372,
+    5.399,
+    5.41,
+    5.426,
+    5.432
+   ]
+  },
+  "DXY": {
+   "label": "US Dollar Index",
+   "asset_class": "fx",
+   "unit": "price",
+   "last": 106.06,
+   "session_date": "2026-12-24",
+   "chg_1d": -0.29,
+   "chg_1w": 0.01,
+   "chg_1m": 2.17,
+   "chg_ytd": 7.92,
+   "spark": [
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51,
+    105.92,
+    105.72,
+    106.62,
+    106.05,
+    106.29,
+    106.16,
+    106.11,
+    106.37,
+    106.06
+   ]
+  },
+  "EURUSD": {
+   "label": "EUR/USD",
+   "asset_class": "fx",
+   "unit": "price",
+   "last": 1.0696,
+   "session_date": "2026-12-27",
+   "chg_1d": 0.2,
+   "chg_1w": -0.32,
+   "chg_1m": -2.51,
+   "chg_ytd": -8.95,
+   "spark": [
+    1.0962,
+    1.097,
+    1.0972,
+    1.0933,
+    1.0883,
+    1.0858,
+    1.0844,
+    1.0813,
+    1.0822,
+    1.0871,
+    1.0866,
+    1.0892,
+    1.0762,
+    1.0785,
+    1.0743,
+    1.076,
+    1.0672,
+    1.0731,
+    1.0681,
+    1.0707,
+    1.0703,
+    1.0675,
+    1.0696
+   ]
+  },
+  "USDJPY": {
+   "label": "USD/JPY",
+   "asset_class": "fx",
+   "unit": "price",
+   "last": 161.848,
+   "session_date": "2026-12-27",
+   "chg_1d": -0.07,
+   "chg_1w": 0.22,
+   "chg_1m": 1.61,
+   "chg_ytd": 3.47,
+   "spark": [
+    159.262,
+    159.215,
+    159.281,
+    159.561,
+    159.611,
+    160.71,
+    160.578,
+    160.935,
+    160.74,
+    160.332,
+    160.734,
+    161.094,
+    161.56,
+    161.41,
+    161.762,
+    161.793,
+    162.144,
+    161.496,
+    161.691,
+    161.692,
+    161.609,
+    161.809,
+    161.848
+   ]
+  },
+  "GBPUSD": {
+   "label": "GBP/USD",
+   "asset_class": "fx",
+   "unit": "price",
+   "last": 1.2799,
+   "session_date": "2026-12-27",
+   "chg_1d": 0.38,
+   "chg_1w": 0.05,
+   "chg_1m": -2.35,
+   "chg_ytd": -4.96,
+   "spark": [
+    1.3112,
+    1.3113,
+    1.3107,
+    1.3096,
+    1.3041,
+    1.3015,
+    1.3017,
+    1.2966,
+    1.2985,
+    1.2998,
+    1.3016,
+    1.305,
+    1.2908,
+    1.2917,
+    1.2849,
+    1.2841,
+    1.276,
+    1.2792,
+    1.2783,
+    1.2778,
+    1.2798,
+    1.275,
+    1.2799
+   ]
+  },
+  "USDCNY": {
+   "label": "USD/CNY",
+   "asset_class": "fx",
+   "unit": "price",
+   "last": 6.6713,
+   "session_date": "2026-12-27",
+   "chg_1d": 0.03,
+   "chg_1w": -0.51,
+   "chg_1m": 0.11,
+   "chg_ytd": -4.64,
+   "spark": [
+    6.664,
+    6.664,
+    6.664,
+    6.664,
+    6.664,
+    6.6633,
+    6.6606,
+    6.66,
+    6.6701,
+    6.6661,
+    6.6743,
+    6.6739,
+    6.6781,
+    6.6781,
+    6.6781,
+    6.7004,
+    6.711,
+    6.7052,
+    6.7052,
+    6.7052,
+    6.7052,
+    6.7052,
+    6.6713
+   ]
+  },
+  "AUDUSD": {
+   "label": "AUD/USD",
+   "asset_class": "fx",
+   "unit": "price",
+   "last": 0.6518,
+   "session_date": "2026-12-27",
+   "chg_1d": 0.23,
+   "chg_1w": 1.12,
+   "chg_1m": -1.78,
+   "chg_ytd": -2.69,
+   "spark": [
+    0.6634,
+    0.6628,
+    0.6636,
+    0.6648,
+    0.6614,
+    0.6623,
+    0.6636,
+    0.662,
+    0.6586,
+    0.658,
+    0.6577,
+    0.6601,
+    0.6493,
+    0.6523,
+    0.6454,
+    0.643,
+    0.6392,
+    0.6446,
+    0.6465,
+    0.6494,
+    0.6505,
+    0.6503,
+    0.6518
+   ]
+  },
+  "WTI": {
+   "label": "WTI crude",
+   "asset_class": "commodity",
+   "unit": "price",
+   "last": 80.63,
+   "session_date": "2026-12-24",
+   "chg_1d": -0.37,
+   "chg_1w": -1.08,
+   "chg_1m": -1.73,
+   "chg_ytd": 40.42,
+   "spark": [
+    80.17,
+    82.05,
+    83.68,
+    83.08,
+    82.4,
+    86.41,
+    86.99,
+    84.36,
+    83.15,
+    81.59,
+    82.29,
+    82.01,
+    81.91,
+    77.2,
+    77.52,
+    76.08,
+    78.34,
+    81.51,
+    81.25,
+    81.94,
+    84.34,
+    81.29,
+    80.63
+   ]
+  },
+  "BRENT": {
+   "label": "Brent crude",
+   "asset_class": "commodity",
+   "unit": "price",
+   "last": 87.94,
+   "session_date": "2026-12-24",
+   "chg_1d": -0.32,
+   "chg_1w": -1.92,
+   "chg_1m": -3.79,
+   "chg_ytd": 44.52,
+   "spark": [
+    89.37,
+    91.4,
+    94.61,
+    95.44,
+    95.66,
+    94.79,
+    95.33,
+    92.94,
+    91.63,
+    89.89,
+    90.75,
+    89.7,
+    90.18,
+    84.77,
+    84.78,
+    83.17,
+    86.18,
+    89.66,
+    90.02,
+    90.61,
+    93.9,
+    90.65,
+    87.94
+   ]
+  },
+  "NATGAS": {
+   "label": "US natural gas",
+   "asset_class": "commodity",
+   "unit": "price",
+   "last": 3.126,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.03,
+   "chg_1w": -13.34,
+   "chg_1m": -5.93,
+   "chg_ytd": -15.19,
+   "spark": [
+    3.184,
+    3.323,
+    3.269,
+    3.491,
+    3.383,
+    3.485,
+    3.552,
+    3.659,
+    3.584,
+    3.477,
+    3.607,
+    3.648,
+    3.974,
+    3.971,
+    3.939,
+    3.852,
+    3.897,
+    3.607,
+    3.571,
+    3.499,
+    3.579,
+    3.543,
+    3.126
+   ]
+  },
+  "GOLD": {
+   "label": "Gold",
+   "asset_class": "commodity",
+   "unit": "price",
+   "last": 3651.5,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.13,
+   "chg_1w": -2.23,
+   "chg_1m": 2.52,
+   "chg_ytd": -15.89,
+   "spark": [
+    3651.3999,
+    3561.8999,
+    3535.8,
+    3639.6001,
+    3665.8,
+    3627.7,
+    3679.5,
+    3770.8999,
+    3783.3,
+    3784.8,
+    3797.1001,
+    3801.8,
+    3745.8,
+    3743.7,
+    3689.6001,
+    3738.1001,
+    3638.8,
+    3734.6001,
+    3677.8999,
+    3635.8999,
+    3607.3,
+    3618.6001,
+    3651.5
+   ]
+  },
+  "SILVER": {
+   "label": "Silver",
+   "asset_class": "commodity",
+   "unit": "price",
+   "last": 42.81,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.13,
+   "chg_1w": -1.18,
+   "chg_1m": 5.03,
+   "chg_ytd": -38.96,
+   "spark": [
+    43.147,
+    40.76,
+    40.052,
+    43.167,
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    44.634,
+    44.924,
+    45.467,
+    43.903,
+    43.292,
+    41.73,
+    42.938,
+    41.381,
+    43.322,
+    42.746,
+    41.925,
+    40.977,
+    41.461,
+    42.81
+   ]
+  },
+  "COPPER": {
+   "label": "Copper",
+   "asset_class": "commodity",
+   "unit": "price",
+   "last": 5.5125,
+   "session_date": "2026-12-24",
+   "chg_1d": -0.02,
+   "chg_1w": 1.87,
+   "chg_1m": 2.8,
+   "chg_ytd": -2.09,
+   "spark": [
+    5.627,
+    5.3625,
+    5.3325,
+    5.517,
+    5.462,
+    5.504,
+    5.589,
+    5.618,
+    5.578,
+    5.469,
+    5.5025,
+    5.5785,
+    5.475,
+    5.389,
+    5.235,
+    5.2435,
+    5.2225,
+    5.4115,
+    5.383,
+    5.416,
+    5.3885,
+    5.411,
+    5.5125
+   ]
+  },
+  "BTC": {
+   "label": "Bitcoin",
+   "asset_class": "crypto",
+   "unit": "price",
+   "last": 49460.0312,
+   "session_date": "2026-12-27",
+   "chg_1d": 0.49,
+   "chg_1w": 6.58,
+   "chg_1m": -17.38,
+   "chg_ytd": -43.48,
+   "spark": [
+    43018.3359,
+    46408.9492,
+    47403.4336,
+    47297.5195,
+    50420.1289,
+    46876.6289,
+    46930.4453,
+    47602.0625,
+    47585.7734,
+    45696.6406,
+    44234.3945,
+    43988.5391,
+    44772.5352,
+    45702.8281,
+    47046.8398,
+    46406.3281,
+    44984.3203,
+    47983.5195,
+    46998.7852,
+    49187.4961,
+    49856.1289,
+    49297.6445,
+    49460.0312
+   ]
+  },
+  "ETH": {
+   "label": "Ether",
+   "asset_class": "crypto",
+   "unit": "price",
+   "last": 1578.8101,
+   "session_date": "2026-12-27",
+   "chg_1d": 0.26,
+   "chg_1w": 2.51,
+   "chg_1m": -4.95,
+   "chg_ytd": -46.79,
+   "spark": [
+    1327.8859,
+    1431.2723,
+    1442.1001,
+    1428.8314,
+    1509.6072,
+    1448.0616,
+    1448.6273,
+    1457.7064,
+    1469.5276,
+    1383.4368,
+    1379.5851,
+    1358.8394,
+    1435.2389,
+    1514.7931,
+    1563.3582,
+    1540.1575,
+    1485.674,
+    1545.0103,
+    1524.1122,
+    1559.9957,
+    1587.8247,
+    1578.0806,
+    1578.8101
+   ]
+  },
+  "SOL": {
+   "label": "Solana",
+   "asset_class": "crypto",
+   "unit": "price",
+   "last": 59.98,
+   "session_date": "2026-12-27",
+   "chg_1d": 0.08,
+   "chg_1w": 0.9,
+   "chg_1m": -16.21,
+   "chg_ytd": -51.82,
+   "spark": [
+    56.5435,
+    61.2493,
+    59.2481,
+    59.6503,
+    62.3841,
+    57.8792,
+    57.2734,
+    57.0893,
+    57.4743,
+    55.7936,
+    54.8685,
+    54.1541,
+    55.9877,
+    57.6936,
+    60.282,
+    59.4429,
+    58.0067,
+    60.4073,
+    59.1451,
+    61.2576,
+    61.3613,
+    59.9285,
+    59.98
+   ]
+  },
+  "VIX": {
+   "label": "VIX",
+   "asset_class": "vol_credit",
+   "unit": "price",
+   "last": 14.82,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.0,
+   "chg_1w": -27.28,
+   "chg_1m": -43.78,
+   "chg_ytd": -0.87,
+   "spark": [
+    26.36,
+    28.29,
+    26.8,
+    23.81,
+    21.96,
+    19.26,
+    18.38,
+    18.46,
+    21.67,
+    23.26,
+    21.83,
+    20.73,
+    26.23,
+    23.25,
+    24.61,
+    25.4,
+    23.77,
+    20.38,
+    17.39,
+    17.0,
+    17.35,
+    15.68,
+    14.82
+   ]
+  },
+  "MOVE": {
+   "label": "MOVE index",
+   "asset_class": "vol_credit",
+   "unit": "price",
+   "last": 82.73,
+   "session_date": "2026-12-24",
+   "chg_1d": -2.73,
+   "chg_1w": -5.82,
+   "chg_1m": -16.3,
+   "chg_ytd": 29.35,
+   "spark": [
+    100.91,
+    98.84,
+    97.54,
+    95.3,
+    94.37,
+    90.55,
+    89.43,
+    92.72,
+    90.43,
+    94.25,
+    93.51,
+    88.74,
+    86.09,
+    87.59,
+    92.36,
+    92.6,
+    86.56,
+    87.84,
+    87.04,
+    86.93,
+    86.89,
+    85.05,
+    82.73
+   ]
+  },
+  "HYG": {
+   "label": "US high yield (HYG)",
+   "asset_class": "vol_credit",
+   "unit": "price",
+   "last": 76.37,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.22,
+   "chg_1w": 0.14,
+   "chg_1m": -0.08,
+   "chg_ytd": -5.28,
+   "spark": [
+    76.52,
+    76.43,
+    76.52,
+    76.61,
+    76.62,
+    76.24,
+    76.33,
+    76.33,
+    76.35,
+    76.16,
+    76.21,
+    76.34,
+    75.95,
+    76.12,
+    76.1,
+    76.07,
+    76.08,
+    76.26,
+    76.04,
+    76.16,
+    76.12,
+    76.2,
+    76.37
+   ]
+  },
+  "LQD": {
+   "label": "US IG credit (LQD)",
+   "asset_class": "vol_credit",
+   "unit": "price",
+   "last": 103.04,
+   "session_date": "2026-12-24",
+   "chg_1d": 0.01,
+   "chg_1w": -0.4,
+   "chg_1m": -0.72,
+   "chg_ytd": -6.49,
+   "spark": [
+    103.93,
+    103.79,
+    104.29,
+    104.0,
+    103.97,
+    102.85,
+    102.91,
+    102.97,
+    103.24,
+    103.21,
+    103.23,
+    103.66,
+    103.75,
+    103.79,
+    104.0,
+    104.07,
+    103.65,
+    103.45,
+    103.2,
+    102.97,
+    102.92,
+    103.03,
+    103.04
+   ]
+  }
+ },
+ "crypto_global": {
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "outlook_events": [
+  {
+   "id": "chip-curbs",
+   "title": "Chip export bill and China's response",
+   "scenarios": [
+    {
+     "id": "measured-response",
+     "name": "Bill becomes law; China answers with measured steps",
+     "probability": "47%"
+    },
+    {
+     "id": "rare-earth-retaliation",
+     "name": "China curbs rare-earth exports",
+     "probability": "33%"
+    },
+    {
+     "id": "selloff-fades",
+     "name": "China holds fire under the truce; chips recover",
+     "probability": "20%"
+    }
+   ]
+  },
+  {
+   "id": "fed-hike-pricing",
+   "title": "FOMC minutes vs ≈85% January hike pricing",
+   "scenarios": [
+    {
+     "id": "minutes-confirm",
+     "name": "Minutes back a January hike; pricing holds",
+     "probability": "52%"
+    },
+    {
+     "id": "minutes-hawkish",
+     "name": "Minutes signal a series of hikes",
+     "probability": "28%"
+    },
+    {
+     "id": "minutes-dovish",
+     "name": "Minutes show doubts about January",
+     "probability": "20%"
+    }
+   ]
+  },
+  {
+   "id": "iran-oil",
+   "title": "Gulf tanker attacks vs a building oil glut",
+   "scenarios": [
+    {
+     "id": "truce-hopes-hold",
+     "name": "Flows hold despite attacks; Brent drifts lower",
+     "probability": "50%"
+    },
+    {
+     "id": "premium-returns",
+     "name": "A supply hit or new strikes bring the risk premium back",
+     "probability": "40%"
+    },
+    {
+     "id": "deal-confirmed",
+     "name": "De-escalation confirmed; crude breaks lower",
+     "probability": "10%"
+    }
+   ]
+  },
+  {
+   "id": "holiday-rally",
+   "title": "Can the Santa rally survive thin year-end trade?",
+   "scenarios": [
+    {
+     "id": "santa-drift",
+     "name": "Low-volume drift higher",
+     "probability": "40%"
+    },
+    {
+     "id": "chop",
+     "name": "Gains stall; range trade",
+     "probability": "38%"
+    },
+    {
+     "id": "rally-fails",
+     "name": "The rally fails on rates, oil or chips",
+     "probability": "22%"
+    }
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "id": "20261227-1",
+   "text": "The Nasdaq 100 ends the year below 28,000",
+   "horizon": "week",
+   "check": "NDX < 28000 on 2026-12-31",
+   "event": "chip-curbs"
+  },
+  {
+   "id": "20261227-2",
+   "text": "USD/CNY ends the year at or above 6.67",
+   "horizon": "week",
+   "check": "USDCNY >= 6.67 on 2026-12-31",
+   "event": "chip-curbs"
+  },
+  {
+   "id": "20261227-3",
+   "text": "WTI ends the year below $82",
+   "horizon": "week",
+   "check": "WTI < 82 on 2026-12-31",
+   "event": "iran-oil"
+  },
+  {
+   "id": "20261227-4",
+   "text": "Bitcoin ends the year below $52,000",
+   "horizon": "week",
+   "check": "BTC < 52000 on 2026-12-31",
+   "event": "holiday-rally"
+  },
+  {
+   "id": "20261225-1",
+   "text": "The Nasdaq 100 ends the year below 28,300",
+   "horizon": "week",
+   "check": "NDX < 28300 on 2026-12-31"
+  },
+  {
+   "id": "20261225-2",
+   "text": "Brent ends the year at or above $88",
+   "horizon": "week",
+   "check": "BRENT >= 88 on 2026-12-31"
+  },
+  {
+   "id": "20261225-3",
+   "text": "USD/JPY ends the year at or above 160.50",
+   "horizon": "week",
+   "check": "USDJPY >= 160.5 on 2026-12-31"
+  },
+  {
+   "id": "20261225-4",
+   "text": "Bitcoin ends the year at or above $48,000",
+   "horizon": "week",
+   "check": "BTC >= 48000 on 2026-12-31"
+  },
+  {
+   "id": "20261224-1",
+   "text": "The S&P 500 ends the year at or above 7,400",
+   "horizon": "week",
+   "check": "SPX >= 7400 on 2026-12-31"
+  },
+  {
+   "id": "20261224-2",
+   "text": "The VIX ends the year below 17",
+   "horizon": "week",
+   "check": "VIX < 17 on 2026-12-31"
+  },
+  {
+   "id": "20261224-3",
+   "text": "Bitcoin holds $45,000 through year-end",
+   "horizon": "week",
+   "check": "BTC >= 45000 on 2026-12-31"
+  },
+  {
+   "id": "20261224-4",
+   "text": "WTI ends the year below $84",
+   "horizon": "week",
+   "check": "WTI < 84 on 2026-12-31"
+  },
+  {
+   "id": "20261224-5",
+   "text": "Gold ends the year below $3,750",
+   "horizon": "week",
+   "check": "GOLD < 3750 on 2026-12-31"
+  },
+  {
+   "id": "20261223-1",
+   "text": "Brent holds $85 through year-end",
+   "horizon": "week",
+   "check": "BRENT >= 85 on 2026-12-31"
+  },
+  {
+   "id": "20261223-2",
+   "text": "The Nasdaq 100 ends the year above 27,500",
+   "horizon": "week",
+   "check": "NDX >= 27500 on 2026-12-31"
+  },
+  {
+   "id": "20261223-3",
+   "text": "The S&P 500 ends the year at or above 7,300",
+   "horizon": "week",
+   "check": "SPX >= 7300 on 2026-12-31"
+  },
+  {
+   "id": "20261223-4",
+   "text": "The US 10Y ends the year at or above 5.00%",
+   "horizon": "week",
+   "check": "US10Y >= 5.00 on 2026-12-31"
+  },
+  {
+   "id": "20261223-5",
+   "text": "USD/JPY ends the year below 162.50",
+   "horizon": "week",
+   "check": "USDJPY < 162.5 on 2026-12-31"
+  }
+ ]
+}</script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <div class="mast-top">
+      <span class="brand"><a href="../../">Market Wrap</a></span>
+      <span class="mast-date">Sunday 27 December 2026</span>
+      <span class="edition">weekend edition</span>
+      <span class="mast-meta">Prices as of 2026-12-27 22:35 UTC</span>
+    </div>
+    <div class="sessions"><div class="session"><div class="session-name">Asia</div><div class="session-line"><span class="session-label">Nikkei 225</span><span class="session-last">60,245.04</span><span class="session-last down">−0.61%</span></div></div><div class="session"><div class="session-name">Europe</div><div class="session-line"><span class="session-label">STOXX Europe 600</span><span class="session-last">658.61</span><span class="session-last up">+1.24%</span></div></div><div class="session"><div class="session-name">Americas</div><div class="session-line"><span class="session-label">S&amp;P 500</span><span class="session-last">7,430.93</span><span class="session-last up">+0.71%</span></div></div><div class="session"><div class="session-name">Crypto 24/7</div><div class="session-line"><span class="session-label">Bitcoin</span><span class="session-last">49,460</span><span class="session-last up">+0.49%</span></div></div></div>
+  </div>
+</header>
+<nav class="jump" aria-label="Sections">
+  <div class="wrap">
+    <a href="#dashboard">Dashboard</a><a href="#notes">Notes</a><a href="#events">Events</a><a href="#calendar">Calendar</a><a href="#outlook">Outlook</a><a href="#scorecard">Scorecard</a><a href="#sources">Sources</a><a href="../../">Archive</a>
+  </div>
+</nav>
+<main class="wrap">
+  <div class="lead">
+    <div>
+      <h1>Trump lets the chip bill become law unsigned and declares China&#x27;s farm deal “DEAD” as Bitcoin holds just under $50,000</h1>
+      <p class="dek">Trump reversed his pledge to sign the chip export bill but will let it pass into law around 1 January, and he called China&#x27;s planned extra farm purchases “DEAD”. Beijing is reported to be weighing a rare-earth ban (single source). Markets reopen Monday into a year-end week that turns on that response, Wednesday&#x27;s FOMC minutes and unverified Iranian tanker claims.</p>
+    </div>
+    <ul class="takeaways"><li><b>Nasdaq 100 28,003.51 (Thursday)</b>: Trump said Sunday he will not sign the chip export bill but will let it become law, and called China's planned extra farm purchases “DEAD”. Monday is the first US session to price the harsher tone.</li><li><b>Rare-earth risk</b>: Beijing is weighing broader rare-earth export limits, possibly a ban, if the bill becomes law (Reuters, relayed by investingLive; single source). No Chinese reply to Sunday's post has been reported.</li><li><b>BTC $49,460.03, +0.49%</b>: Bitcoin held just under $50,000 on a quiet weekend. Perp funding is near flat at 0.0006% per 8h, and options OI fell −35.18% after the Christmas expiry. Spot ETFs have net outflows of $1.7B in December.</li><li><b>Brent $87.94 (Thursday, March contract)</b>: Iran now claims 5 tankers hit mines in two days. The ships are unnamed and CENTCOM denies any mine strike in the traffic lanes. Kpler puts Hormuz oil flows at 11.9M b/d, ≈70% of prewar levels.</li><li><b>Week ahead</b>: the FOMC minutes land Wednesday 30 December at 19:00 UTC, and China's PMIs follow. Treasuries auction $69B in 2-year and $70B in 5-year notes Monday. Japan's last session of the year is Wednesday, and US bonds close early Thursday.</li></ul>
+  </div>
+  <section id="dashboard">
+    <h2 class="eyebrow">Cross-asset dashboard <small>yields in bp · rows dated when the session is older</small></h2>
+    <div class="seg period-seg" role="group" aria-label="Change period">
+      <span class="seg-label">Change</span>
+      <button type="button" data-period="1d" aria-pressed="true">1D</button>
+      <button type="button" data-period="1w" aria-pressed="false">1W</button>
+      <button type="button" data-period="1m" aria-pressed="false">1M</button>
+      <button type="button" data-period="ytd" aria-pressed="false">YTD</button>
+    </div>
+    <div class="table-scroll"><table class="dash" id="dash" data-period="1d"><thead><tr><th>Instrument</th><th class="num">Last</th><th class="num p-1d">1D</th><th class="num p-1w">1W</th><th class="num p-1m">1M</th><th class="num p-ytd">YTD</th><th>1M trend</th></tr></thead><tbody><tr class="group"><td colspan="7">Equities</td></tr><tr><td class="inst">S&amp;P 500</td><td class="num">7,430.93</td><td class="num p-1d up" data-label="1D">+0.71%</td><td class="num p-1w up" data-label="1W">+3.26%</td><td class="num p-1m up" data-label="1M">+3.19%</td><td class="num p-ytd up" data-label="YTD">+8.55%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,9.5 7.1,10.7 11.2,11.3 15.3,7.5 19.4,5.9 23.5,3.9 27.5,4.0 31.6,3.8 35.7,7.5 39.8,10.0 43.9,8.8 48.0,8.8 52.1,15.9 56.2,15.2 60.3,17.9 64.4,21.0 68.5,18.3 72.5,10.8 76.6,7.3 80.7,5.7 84.8,6.8 88.9,4.8 93.0,3.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="3.0" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">Nasdaq 100</td><td class="num">28,003.51</td><td class="num p-1d up" data-label="1D">+0.50%</td><td class="num p-1w up" data-label="1W">+2.18%</td><td class="num p-1m up" data-label="1M">+6.83%</td><td class="num p-ytd up" data-label="YTD">+10.91%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,12.9 7.1,17.2 11.2,18.5 15.3,13.1 19.4,10.4 23.5,6.8 27.5,8.0 31.6,6.1 35.7,11.8 39.8,15.3 43.9,13.4 48.0,12.1 52.1,19.0 56.2,16.4 60.3,19.2 64.4,21.0 68.5,16.9 72.5,7.7 76.6,4.4 80.7,3.8 84.8,6.8 88.9,4.1 93.0,3.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="3.0" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">Dow Jones</td><td class="num">50,539.15</td><td class="num p-1d up" data-label="1D">+0.86%</td><td class="num p-1w up" data-label="1W">+3.20%</td><td class="num p-1m up" data-label="1M">+1.04%</td><td class="num p-ytd up" data-label="YTD">+5.15%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,11.4 7.1,9.3 11.2,8.5 15.3,5.5 19.4,5.2 23.5,4.6 27.5,3.0 31.6,3.5 35.7,5.5 39.8,7.2 43.9,5.6 48.0,5.7 52.1,13.7 56.2,14.5 60.3,17.0 64.4,21.0 68.5,20.0 72.5,14.6 76.6,11.5 80.7,10.4 84.8,10.5 88.9,8.8 93.0,6.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="6.6" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">Russell 2000</td><td class="num">2,701.40</td><td class="num p-1d up" data-label="1D">+0.47%</td><td class="num p-1w up" data-label="1W">+1.26%</td><td class="num p-1m up" data-label="1M">+0.61%</td><td class="num p-ytd up" data-label="YTD">+8.84%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,13.3 7.1,11.9 11.2,10.1 15.3,5.8 19.4,5.8 23.5,4.4 27.5,3.0 31.6,3.2 35.7,3.8 39.8,8.1 43.9,9.0 48.0,7.3 52.1,14.8 56.2,15.4 60.3,17.8 64.4,21.0 68.5,19.0 72.5,13.4 76.6,11.7 80.7,10.9 84.8,12.6 88.9,11.5 93.0,10.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="10.3" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">STOXX Europe 600</td><td class="num">658.61</td><td class="num p-1d up" data-label="1D">+1.24%</td><td class="num p-1w up" data-label="1W">+3.47%</td><td class="num p-1m up" data-label="1M">+4.09%</td><td class="num p-ytd up" data-label="YTD">+11.11%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,17.3 7.1,21.0 11.2,15.0 15.3,11.2 19.4,11.1 23.5,8.4 27.5,4.4 31.6,4.1 35.7,4.1 39.8,5.0 43.9,6.0 48.0,4.4 52.1,9.0 56.2,11.3 60.3,12.1 64.4,16.2 68.5,19.3 72.5,15.2 76.6,11.2 80.7,9.4 84.8,7.5 88.9,3.9 93.0,3.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="3.0" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">DAX<span class="stale">23 Dec</span></td><td class="num">26,305.62</td><td class="num p-1d up" data-label="1D">+1.41%</td><td class="num p-1w up" data-label="1W">+5.97%</td><td class="num p-1m up" data-label="1M">+3.82%</td><td class="num p-ytd up" data-label="YTD">+7.41%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,13.9 7.1,17.5 11.2,21.0 15.3,15.2 19.4,12.7 23.5,13.5 27.5,11.4 31.6,8.7 35.7,8.5 39.8,7.4 43.9,8.7 48.0,9.1 52.1,6.7 56.2,10.9 60.3,14.1 64.4,13.6 68.5,16.1 72.5,19.6 76.6,15.7 80.7,12.4 84.8,8.8 88.9,7.1 93.0,3.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="3.0" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">FTSE 100</td><td class="num">10,938.00</td><td class="num p-1d up" data-label="1D">+0.28%</td><td class="num p-1w up" data-label="1W">+3.22%</td><td class="num p-1m up" data-label="1M">+4.50%</td><td class="num p-ytd up" data-label="YTD">+10.14%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,19.7 7.1,21.0 11.2,15.0 15.3,12.1 19.4,12.2 23.5,9.3 27.5,4.8 31.6,4.7 35.7,3.1 39.8,3.0 43.9,3.9 48.0,3.0 52.1,6.3 56.2,9.1 60.3,10.2 64.4,15.2 68.5,18.7 72.5,15.5 76.6,12.6 80.7,10.3 84.8,8.7 88.9,5.3 93.0,4.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="4.3" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">CAC 40</td><td class="num">8,382.20</td><td class="num p-1d up" data-label="1D">+0.32%</td><td class="num p-1w up" data-label="1W">+3.81%</td><td class="num p-1m up" data-label="1M">+4.25%</td><td class="num p-ytd up" data-label="YTD">+2.86%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,18.3 7.1,21.0 11.2,15.3 15.3,13.1 19.4,13.4 23.5,10.4 27.5,4.0 31.6,3.7 35.7,4.6 39.8,4.6 43.9,6.2 48.0,3.3 52.1,8.4 56.2,9.8 60.3,10.4 64.4,14.6 68.5,19.5 72.5,16.8 76.6,13.2 80.7,10.2 84.8,8.2 88.9,4.2 93.0,3.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="3.0" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">Nikkei 225<span class="stale">25 Dec</span></td><td class="num">60,245.04</td><td class="num p-1d down" data-label="1D">−0.61%</td><td class="num p-1w down" data-label="1W">−0.39%</td><td class="num p-1m up" data-label="1M">+5.67%</td><td class="num p-ytd up" data-label="YTD">+19.68%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,21.0 7.1,19.1 11.2,14.3 15.3,9.0 19.4,7.9 23.5,6.8 27.5,3.0 31.6,9.5 35.7,10.8 39.8,9.3 43.9,11.8 48.0,10.0 52.1,18.8 56.2,14.5 60.3,16.4 64.4,17.0 68.5,10.2 72.5,7.4 76.6,3.7 80.7,5.3 84.8,8.5 88.9,6.9 93.0,8.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="8.3" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">Hang Seng</td><td class="num">22,697.41</td><td class="num p-1d up" data-label="1D">+0.46%</td><td class="num p-1w up" data-label="1W">+3.77%</td><td class="num p-1m up" data-label="1M">+2.15%</td><td class="num p-ytd down" data-label="YTD">−11.44%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,14.9 7.1,19.4 11.2,14.8 15.3,6.6 19.4,3.0 23.5,4.8 27.5,7.2 31.6,9.4 35.7,14.0 39.8,12.6 43.9,9.1 48.0,11.0 52.1,11.4 56.2,14.8 60.3,13.0 64.4,16.6 68.5,19.5 72.5,21.0 76.6,18.7 80.7,15.0 84.8,14.7 88.9,8.4 93.0,6.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="6.6" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">Shanghai Composite<span class="stale">25 Dec</span></td><td class="num">3,557.74</td><td class="num p-1d down" data-label="1D">−0.72%</td><td class="num p-1w down" data-label="1W">−1.71%</td><td class="num p-1m up" data-label="1M">+2.34%</td><td class="num p-ytd down" data-label="YTD">−10.36%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,21.0 7.1,21.0 11.2,9.2 15.3,3.0 19.4,4.9 23.5,3.6 27.5,4.0 31.6,8.1 35.7,9.7 39.8,6.2 43.9,6.6 48.0,5.0 52.1,7.1 56.2,6.8 60.3,7.3 64.4,7.8 68.5,8.3 72.5,8.0 76.6,7.6 80.7,9.5 84.8,11.7 88.9,11.3 93.0,13.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="13.6" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">KOSPI</td><td class="num">5,246.43</td><td class="num p-1d up" data-label="1D">+0.44%</td><td class="num p-1w up" data-label="1W">+1.80%</td><td class="num p-1m up" data-label="1M">+4.80%</td><td class="num p-ytd up" data-label="YTD">+24.49%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,14.2 7.1,21.0 11.2,20.7 15.3,16.2 19.4,9.5 23.5,8.1 27.5,6.7 31.6,3.0 35.7,9.1 39.8,9.5 43.9,7.2 48.0,8.6 52.1,6.7 56.2,13.0 60.3,11.5 64.4,14.1 68.5,13.5 72.5,11.0 76.6,11.1 80.7,8.0 84.8,10.6 88.9,9.5 93.0,9.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="9.0" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">S&amp;P/ASX 200</td><td class="num">9,026.90</td><td class="num p-1d up" data-label="1D">+0.65%</td><td class="num p-1w up" data-label="1W">+3.47%</td><td class="num p-1m up" data-label="1M">+3.44%</td><td class="num p-ytd up" data-label="YTD">+3.59%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,21.0 7.1,18.3 11.2,15.6 15.3,11.9 19.4,9.3 23.5,6.7 27.5,4.5 31.6,3.0 35.7,3.8 39.8,4.0 43.9,6.0 48.0,5.5 52.1,14.0 56.2,14.4 60.3,15.4 64.4,19.9 68.5,19.8 72.5,17.3 76.6,14.0 80.7,13.4 84.8,10.4 88.9,8.2 93.0,8.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="8.2" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">BSE Sensex</td><td class="num">82,179.20</td><td class="num p-1d down" data-label="1D">−0.95%</td><td class="num p-1w down" data-label="1W">−1.68%</td><td class="num p-1m down" data-label="1M">−0.31%</td><td class="num p-ytd down" data-label="YTD">−3.57%</td><td class="spark"><svg class="down" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend down"><polyline points="3.0,19.4 7.1,9.9 11.2,7.4 15.3,13.7 19.4,3.0 23.5,6.4 27.5,11.8 31.6,13.5 35.7,10.8 39.8,6.4 43.9,6.9 48.0,6.2 52.1,10.5 56.2,5.6 60.3,5.7 64.4,6.6 68.5,12.4 72.5,12.1 76.6,11.7 80.7,14.0 84.8,16.9 88.9,16.0 93.0,21.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="21.0" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">MSCI EM (EEM)</td><td class="num">57.11</td><td class="num p-1d up" data-label="1D">+0.30%</td><td class="num p-1w down" data-label="1W">−0.73%</td><td class="num p-1m up" data-label="1M">+0.74%</td><td class="num p-ytd up" data-label="YTD">+4.39%</td><td class="spark"><svg class="down" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend down"><polyline points="3.0,11.5 7.1,15.1 11.2,16.0 15.3,10.7 19.4,5.5 23.5,3.4 27.5,4.8 31.6,3.0 35.7,7.4 39.8,10.9 43.9,9.7 48.0,7.8 52.1,14.1 56.2,13.2 60.3,15.8 64.4,21.0 68.5,17.7 72.5,12.4 76.6,13.9 80.7,12.4 84.8,15.1 88.9,14.3 93.0,13.7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="13.7" r="2.5" fill="currentColor"/></svg></td></tr><tr class="group"><td colspan="7">US rates</td></tr><tr><td class="inst">US 13-week bill</td><td class="num">4.330%</td><td class="num p-1d down" data-label="1D">−0.5bp</td><td class="num p-1w up" data-label="1W">+5.0bp</td><td class="num p-1m up" data-label="1M">+16.2bp</td><td class="num p-ytd up" data-label="YTD">+78.3bp</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,21.0 7.1,19.0 11.2,20.2 15.3,20.4 19.4,21.0 23.5,15.3 27.5,14.5 31.6,14.7 35.7,14.2 39.8,12.9 43.9,11.4 48.0,11.8 52.1,12.1 56.2,11.6 60.3,9.9 64.4,9.0 68.5,8.7 72.5,8.3 76.6,7.3 80.7,6.1 84.8,3.5 88.9,3.0 93.0,3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="3.5" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">US 5Y</td><td class="num">4.862%</td><td class="num p-1d down" data-label="1D">−0.7bp</td><td class="num p-1w up" data-label="1W">+5.7bp</td><td class="num p-1m up" data-label="1M">+15.0bp</td><td class="num p-ytd up" data-label="YTD">+114.0bp</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,16.3 7.1,17.4 11.2,21.0 15.3,15.1 19.4,14.4 23.5,5.5 27.5,3.3 31.6,3.0 35.7,7.4 39.8,8.9 43.9,8.1 48.0,12.9 52.1,13.1 56.2,15.9 60.3,17.9 64.4,20.1 68.5,16.6 72.5,11.1 76.6,10.2 80.7,7.7 84.8,7.8 88.9,6.7 93.0,7.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="7.2" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">US 10Y</td><td class="num">5.028%</td><td class="num p-1d flat" data-label="1D">+0.0bp</td><td class="num p-1w up" data-label="1W">+5.7bp</td><td class="num p-1m up" data-label="1M">+12.4bp</td><td class="num p-ytd up" data-label="YTD">+86.5bp</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,15.0 7.1,16.1 11.2,20.3 15.3,13.6 19.4,14.6 23.5,4.7 27.5,3.0 31.6,3.0 35.7,7.1 39.8,8.5 43.9,8.5 48.0,13.6 52.1,14.2 56.2,17.7 60.3,19.5 64.4,21.0 68.5,16.7 72.5,11.0 76.6,10.4 80.7,8.0 84.8,7.9 88.9,6.6 93.0,6.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="6.6" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">US 30Y</td><td class="num">5.432%</td><td class="num p-1d up" data-label="1D">+0.6bp</td><td class="num p-1w up" data-label="1W">+6.8bp</td><td class="num p-1m up" data-label="1M">+14.0bp</td><td class="num p-ytd up" data-label="YTD">+59.2bp</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,15.6 7.1,15.8 11.2,21.0 15.3,12.8 19.4,15.0 23.5,4.6 27.5,3.6 31.6,4.3 35.7,7.9 39.8,9.0 43.9,8.9 48.0,14.0 52.1,14.8 56.2,18.1 60.3,20.4 64.4,20.3 68.5,15.2 72.5,9.2 76.6,8.5 80.7,6.0 84.8,5.0 88.9,3.5 93.0,3.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="3.0" r="2.5" fill="currentColor"/></svg></td></tr><tr class="group"><td colspan="7">FX</td></tr><tr><td class="inst">US Dollar Index</td><td class="num">106.06</td><td class="num p-1d down" data-label="1D">−0.29%</td><td class="num p-1w up" data-label="1W">+0.01%</td><td class="num p-1m up" data-label="1M">+2.17%</td><td class="num p-ytd up" data-label="YTD">+7.92%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,17.0 7.1,20.1 11.2,21.0 15.3,18.9 19.4,16.6 23.5,14.6 27.5,13.9 31.6,12.6 35.7,13.5 39.8,15.1 43.9,14.5 48.0,15.0 52.1,8.8 56.2,9.8 60.3,7.3 64.4,8.5 68.5,3.0 72.5,6.5 76.6,5.0 80.7,5.8 84.8,6.1 88.9,4.5 93.0,6.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="6.4" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">EUR/USD<span class="stale">27 Dec</span></td><td class="num">1.0696</td><td class="num p-1d up" data-label="1D">+0.20%</td><td class="num p-1w down" data-label="1W">−0.32%</td><td class="num p-1m down" data-label="1M">−2.51%</td><td class="num p-ytd down" data-label="YTD">−8.95%</td><td class="spark"><svg class="down" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend down"><polyline points="3.0,3.6 7.1,3.1 11.2,3.0 15.3,5.3 19.4,8.3 23.5,9.8 27.5,10.7 31.6,12.5 35.7,12.0 39.8,9.1 43.9,9.4 48.0,7.8 52.1,15.6 56.2,14.2 60.3,16.7 64.4,15.7 68.5,21.0 72.5,17.5 76.6,20.5 80.7,18.9 84.8,19.1 88.9,20.8 93.0,19.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="19.6" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">USD/JPY<span class="stale">27 Dec</span></td><td class="num">161.85</td><td class="num p-1d down" data-label="1D">−0.07%</td><td class="num p-1w up" data-label="1W">+0.22%</td><td class="num p-1m up" data-label="1M">+1.61%</td><td class="num p-ytd up" data-label="YTD">+3.47%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,20.7 7.1,21.0 11.2,20.6 15.3,18.9 19.4,18.6 23.5,11.8 27.5,12.6 31.6,10.4 35.7,11.6 39.8,14.1 43.9,11.7 48.0,9.5 52.1,6.6 56.2,7.5 60.3,5.3 64.4,5.2 68.5,3.0 72.5,7.0 76.6,5.8 80.7,5.8 84.8,6.3 88.9,5.1 93.0,4.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="4.8" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">GBP/USD<span class="stale">27 Dec</span></td><td class="num">1.2799</td><td class="num p-1d up" data-label="1D">+0.38%</td><td class="num p-1w up" data-label="1W">+0.05%</td><td class="num p-1m down" data-label="1M">−2.35%</td><td class="num p-ytd down" data-label="YTD">−4.96%</td><td class="spark"><svg class="down" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend down"><polyline points="3.0,3.0 7.1,3.0 11.2,3.3 15.3,3.8 19.4,6.6 23.5,7.9 27.5,7.8 31.6,10.3 35.7,9.3 39.8,8.7 43.9,7.8 48.0,6.1 52.1,13.2 56.2,12.7 60.3,16.1 64.4,16.5 68.5,20.5 72.5,18.9 76.6,19.4 80.7,19.6 84.8,18.6 88.9,21.0 93.0,18.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="18.6" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">USD/CNY<span class="stale">27 Dec</span></td><td class="num">6.6713</td><td class="num p-1d up" data-label="1D">+0.03%</td><td class="num p-1w down" data-label="1W">−0.51%</td><td class="num p-1m up" data-label="1M">+0.11%</td><td class="num p-ytd down" data-label="YTD">−4.64%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,19.6 7.1,19.6 11.2,19.6 15.3,19.6 19.4,19.6 23.5,19.8 27.5,20.8 31.6,21.0 35.7,17.4 39.8,18.8 43.9,16.0 48.0,16.1 52.1,14.6 56.2,14.6 60.3,14.6 64.4,6.7 68.5,3.0 72.5,5.0 76.6,5.0 80.7,5.0 84.8,5.0 88.9,5.0 93.0,17.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="17.0" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">AUD/USD<span class="stale">27 Dec</span></td><td class="num">0.6518</td><td class="num p-1d up" data-label="1D">+0.23%</td><td class="num p-1w up" data-label="1W">+1.12%</td><td class="num p-1m down" data-label="1M">−1.78%</td><td class="num p-ytd down" data-label="YTD">−2.69%</td><td class="spark"><svg class="down" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend down"><polyline points="3.0,4.0 7.1,4.4 11.2,3.8 15.3,3.0 19.4,5.4 23.5,4.8 27.5,3.8 31.6,5.0 35.7,7.4 39.8,7.8 43.9,8.0 48.0,6.3 52.1,13.9 56.2,11.8 60.3,16.6 64.4,18.3 68.5,21.0 72.5,17.2 76.6,15.9 80.7,13.8 84.8,13.1 88.9,13.2 93.0,12.1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="12.1" r="2.5" fill="currentColor"/></svg></td></tr><tr class="group"><td colspan="7">Commodities</td></tr><tr><td class="inst">WTI crude</td><td class="num">80.63</td><td class="num p-1d down" data-label="1D">−0.37%</td><td class="num p-1w down" data-label="1W">−1.08%</td><td class="num p-1m down" data-label="1M">−1.73%</td><td class="num p-ytd up" data-label="YTD">+40.42%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,14.3 7.1,11.2 11.2,8.5 15.3,9.5 19.4,10.6 23.5,4.0 27.5,3.0 31.6,7.3 35.7,9.3 39.8,11.9 43.9,10.8 48.0,11.2 52.1,11.4 56.2,19.2 60.3,18.6 64.4,21.0 68.5,17.3 72.5,12.0 76.6,12.5 80.7,11.3 84.8,7.4 88.9,12.4 93.0,13.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="13.5" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">Brent crude<span class="stale" title="1W/1M/YTD span a front-month roll">roll</span></td><td class="num">87.94</td><td class="num p-1d down" data-label="1D">−0.32%</td><td class="num p-1w down" data-label="1W">−1.92%</td><td class="num p-1m down" data-label="1M">−3.79%</td><td class="num p-ytd up" data-label="YTD">+44.52%</td><td class="spark"><svg class="down" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend down"><polyline points="3.0,12.1 7.1,9.1 11.2,4.5 15.3,3.3 19.4,3.0 23.5,4.3 27.5,3.5 31.6,6.9 35.7,8.8 39.8,11.3 43.9,10.1 48.0,11.6 52.1,10.9 56.2,18.7 60.3,18.7 64.4,21.0 68.5,16.7 72.5,11.6 76.6,11.1 80.7,10.3 84.8,5.5 88.9,10.2 93.0,14.1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="14.1" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">US natural gas<span class="stale" title="1W/1M/YTD span a front-month roll">roll</span></td><td class="num">3.1260</td><td class="num p-1d up" data-label="1D">+0.03%</td><td class="num p-1w down" data-label="1W">−13.34%</td><td class="num p-1m down" data-label="1M">−5.93%</td><td class="num p-ytd down" data-label="YTD">−15.19%</td><td class="spark"><svg class="down" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend down"><polyline points="3.0,19.8 7.1,16.8 11.2,18.0 15.3,13.3 19.4,15.5 23.5,13.4 27.5,12.0 31.6,9.7 35.7,11.3 39.8,13.5 43.9,10.8 48.0,9.9 52.1,3.0 56.2,3.1 60.3,3.7 64.4,5.6 68.5,4.6 72.5,10.8 76.6,11.6 80.7,13.1 84.8,11.4 88.9,12.1 93.0,21.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="21.0" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">Gold<span class="stale" title="1W/1M/YTD span a front-month roll">roll</span></td><td class="num">3,651.50</td><td class="num p-1d up" data-label="1D">+0.13%</td><td class="num p-1w down" data-label="1W">−2.23%</td><td class="num p-1m up" data-label="1M">+2.52%</td><td class="num p-ytd down" data-label="YTD">−15.89%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,13.2 7.1,19.2 11.2,21.0 15.3,14.0 19.4,12.2 23.5,14.8 27.5,11.3 31.6,5.1 35.7,4.3 39.8,4.2 43.9,3.3 48.0,3.0 52.1,6.8 56.2,6.9 60.3,10.6 64.4,7.3 68.5,14.0 72.5,7.5 76.6,11.4 80.7,14.2 84.8,16.2 88.9,15.4 93.0,13.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="13.2" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">Silver<span class="stale" title="1W/1M/YTD span a front-month roll">roll</span></td><td class="num">42.81</td><td class="num p-1d up" data-label="1D">+0.13%</td><td class="num p-1w down" data-label="1W">−1.18%</td><td class="num p-1m up" data-label="1M">+5.03%</td><td class="num p-ytd down" data-label="YTD">−38.96%</td><td class="spark"><svg class="down" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend down"><polyline points="3.0,11.5 7.1,18.8 11.2,21.0 15.3,11.5 19.4,12.2 23.5,12.6 27.5,8.2 31.6,3.0 35.7,3.7 39.8,7.0 43.9,6.1 48.0,4.4 52.1,9.2 56.2,11.1 60.3,15.9 64.4,12.2 68.5,16.9 72.5,11.0 76.6,12.7 80.7,15.3 84.8,18.2 88.9,16.7 93.0,12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="12.5" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">Copper<span class="stale" title="1W/1M/YTD span a front-month roll">roll</span></td><td class="num">5.5125</td><td class="num p-1d down" data-label="1D">−0.02%</td><td class="num p-1w up" data-label="1W">+1.87%</td><td class="num p-1m up" data-label="1M">+2.80%</td><td class="num p-ytd down" data-label="YTD">−2.09%</td><td class="spark"><svg class="down" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend down"><polyline points="3.0,3.0 7.1,14.8 11.2,16.1 15.3,7.9 19.4,10.3 23.5,8.5 27.5,4.7 31.6,3.4 35.7,5.2 39.8,10.0 43.9,8.5 48.0,5.2 52.1,9.8 56.2,13.6 60.3,20.4 64.4,20.1 68.5,21.0 72.5,12.6 76.6,13.9 80.7,12.4 84.8,13.6 88.9,12.6 93.0,8.1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="8.1" r="2.5" fill="currentColor"/></svg></td></tr><tr class="group"><td colspan="7">Crypto</td></tr><tr><td class="inst">Bitcoin<span class="stale">27 Dec</span></td><td class="num">49,460</td><td class="num p-1d up" data-label="1D">+0.49%</td><td class="num p-1w up" data-label="1W">+6.58%</td><td class="num p-1m down" data-label="1M">−17.38%</td><td class="num p-ytd down" data-label="YTD">−43.48%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,21.0 7.1,12.8 11.2,10.3 15.3,10.6 19.4,3.0 23.5,11.6 27.5,11.5 31.6,9.9 35.7,9.9 39.8,14.5 43.9,18.0 48.0,18.6 52.1,16.7 56.2,14.5 60.3,11.2 64.4,12.8 68.5,16.2 72.5,8.9 76.6,11.3 80.7,6.0 84.8,4.4 88.9,5.7 93.0,5.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="5.3" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">Ether<span class="stale">27 Dec</span></td><td class="num">1,579</td><td class="num p-1d up" data-label="1D">+0.26%</td><td class="num p-1w up" data-label="1W">+2.51%</td><td class="num p-1m down" data-label="1M">−4.95%</td><td class="num p-ytd down" data-label="YTD">−46.79%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,21.0 7.1,13.8 11.2,13.1 15.3,14.0 19.4,8.4 23.5,12.7 27.5,12.6 31.6,12.0 35.7,11.2 39.8,17.2 43.9,17.4 48.0,18.9 52.1,13.6 56.2,8.1 60.3,4.7 64.4,6.3 68.5,10.1 72.5,6.0 76.6,7.4 80.7,4.9 84.8,3.0 88.9,3.7 93.0,3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="3.6" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">Solana<span class="stale">27 Dec</span></td><td class="num">59.98</td><td class="num p-1d up" data-label="1D">+0.08%</td><td class="num p-1w up" data-label="1W">+0.90%</td><td class="num p-1m down" data-label="1M">−16.21%</td><td class="num p-ytd down" data-label="YTD">−51.82%</td><td class="spark"><svg class="up" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend up"><polyline points="3.0,15.8 7.1,5.5 11.2,9.9 15.3,9.0 19.4,3.0 23.5,12.9 27.5,14.2 31.6,14.6 35.7,13.7 39.8,17.4 43.9,19.4 48.0,21.0 52.1,17.0 56.2,13.3 60.3,7.6 64.4,9.4 68.5,12.6 72.5,7.3 76.6,10.1 80.7,5.5 84.8,5.2 88.9,8.4 93.0,8.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="8.3" r="2.5" fill="currentColor"/></svg></td></tr><tr class="group"><td colspan="7">Volatility & credit</td></tr><tr><td class="inst">VIX</td><td class="num">14.82</td><td class="num p-1d flat" data-label="1D">+0.00%</td><td class="num p-1w down" data-label="1W">−27.28%</td><td class="num p-1m down" data-label="1M">−43.78%</td><td class="num p-ytd down" data-label="YTD">−0.87%</td><td class="spark"><svg class="down" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend down"><polyline points="3.0,5.6 7.1,3.0 11.2,5.0 15.3,9.0 19.4,11.5 23.5,15.1 27.5,16.2 31.6,16.1 35.7,11.8 39.8,9.7 43.9,11.6 48.0,13.1 52.1,5.8 56.2,9.7 60.3,7.9 64.4,6.9 68.5,9.0 72.5,13.6 76.6,17.6 80.7,18.1 84.8,17.6 88.9,19.9 93.0,21.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="21.0" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">MOVE index</td><td class="num">82.73</td><td class="num p-1d down" data-label="1D">−2.73%</td><td class="num p-1w down" data-label="1W">−5.82%</td><td class="num p-1m down" data-label="1M">−16.30%</td><td class="num p-ytd up" data-label="YTD">+29.35%</td><td class="spark"><svg class="down" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend down"><polyline points="3.0,3.0 7.1,5.0 11.2,6.3 15.3,8.6 19.4,9.5 23.5,13.3 27.5,14.4 31.6,11.1 35.7,13.4 39.8,9.6 43.9,10.3 48.0,15.0 52.1,17.7 56.2,16.2 60.3,11.5 64.4,11.2 68.5,17.2 72.5,15.9 76.6,16.7 80.7,16.8 84.8,16.9 88.9,18.7 93.0,21.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="21.0" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">US high yield (HYG)</td><td class="num">76.37</td><td class="num p-1d up" data-label="1D">+0.22%</td><td class="num p-1w up" data-label="1W">+0.14%</td><td class="num p-1m down" data-label="1M">−0.08%</td><td class="num p-ytd down" data-label="YTD">−5.28%</td><td class="spark"><svg class="down" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend down"><polyline points="3.0,5.7 7.1,8.1 11.2,5.7 15.3,3.3 19.4,3.0 23.5,13.2 27.5,10.8 31.6,10.8 35.7,10.3 39.8,15.4 43.9,14.0 48.0,10.5 52.1,21.0 56.2,16.4 60.3,17.0 64.4,17.8 68.5,17.5 72.5,12.7 76.6,18.6 80.7,15.4 84.8,16.4 88.9,14.3 93.0,9.7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="9.7" r="2.5" fill="currentColor"/></svg></td></tr><tr><td class="inst">US IG credit (LQD)</td><td class="num">103.04</td><td class="num p-1d up" data-label="1D">+0.01%</td><td class="num p-1w down" data-label="1W">−0.40%</td><td class="num p-1m down" data-label="1M">−0.72%</td><td class="num p-ytd down" data-label="YTD">−6.49%</td><td class="spark"><svg class="down" width="96" height="24" viewBox="0 0 96 24" role="img" aria-label="trend down"><polyline points="3.0,7.5 7.1,9.2 11.2,3.0 15.3,6.6 19.4,7.0 23.5,21.0 27.5,20.2 31.6,19.5 35.7,16.1 39.8,16.5 43.9,16.2 48.0,10.9 52.1,9.8 56.2,9.2 60.3,6.6 64.4,5.8 68.5,11.0 72.5,13.5 76.6,16.6 80.7,19.5 84.8,20.1 88.9,18.7 93.0,18.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="93.0" cy="18.6" r="2.5" fill="currentColor"/></svg></td></tr></tbody></table></div>
+  </section>
+  <div class="grid-2" id="notes"><section id="crypto"><h2 class="eyebrow">Crypto</h2><div class="prose"><p><b>Legacy markets are closed for the weekend; equity, rates and commodity rows are Thursday's closes, the Nikkei 225 and Shanghai Composite rows Friday's.</b> Crypto and FX quotes are live.</p><p><b>Bitcoin is consolidating below $50,000.</b> BTC trades at $49,460.03 (+0.49%, +6.58% on the week) after a Christmas Day high of $50,681 on Coinbase. The week's low was $44,425. Volume was subdued, and no weekend catalyst was reported. Desks credit the weekly gain to the 24 December ETF inflow and the post-expiry short squeeze, but none establishes the cause. ETH is $1,578.81 (+0.26%) and SOL $59.98 (+0.08%). SOL has lagged after SOL Strategies sold about 35% of its holdings since late September to service loans (CoinDesk). ZEC is up +19.3% on the week, mostly on 22 December.</p><p><b>Leverage has cooled.</b> BTC funding is 0.0006% per 8h, against 0.0099% on Christmas Day, and options OI fell −35.18% to $21.43B after the expiry. Account positioning still leans long in SOL (73.8%) and XRP (68.2%). Spot BTC ETFs took in a net +$7.6M over 21–24 December. Their December net outflow is $1.7B, so Monday's reopen tests whether the 24 December inflow of +$281.7M lasts.</p><p><b>Coinbase confirmed the 25 December deposit-bug exploit</b> took a “small amount” of corporate cash and no customer funds. It disclosed no figure. Onchain trackers estimate $80–86M (unconfirmed). Monday is COIN's first session since the exploit. About $459M of token unlocks are due across 38 altcoins through 3 January (single source).</p></div><div class="table-scroll"><table class="cards extra"><thead><tr><th>Item</th><th class="num">Level</th><th class="num">Change</th><th>Note</th></tr></thead><tbody><tr><td class="inst">Spot BTC ETF flows (21–24 Dec) <span class="web-tag">web</span></td><td class="num">+$7.6M</td><td class="num up">+$281.7M on 24 Dec</td><td class="muted note">Farside via CryptoTicker</td></tr><tr><td class="inst">Spot BTC ETF flows (December to date) <span class="web-tag">web</span></td><td class="num">−$1.7B</td><td class="num down"></td><td class="muted note">The Company Chronicle</td></tr><tr><td class="inst">BTC perp funding (8h) <span class="web-tag">web</span></td><td class="num">0.0006%</td><td class="num down"></td><td class="muted note">11:06 UTC 27 Dec; 0.0099% on 25 Dec (TokenPost)</td></tr><tr><td class="inst">BTC options OI <span class="web-tag">web</span></td><td class="num">$21.43B</td><td class="num down">−35.18%</td><td class="muted note">After the 25 Dec expiry (CoinGlass via TokenPost)</td></tr><tr><td class="inst">ZEC <span class="web-tag">web</span></td><td class="num">$803.17</td><td class="num up">+19.3% 1W</td><td class="muted note">Top-10 gainer; most of the move on 22 Dec</td></tr></tbody></table></div></section><section id="weekend-news"><h2 class="eyebrow">Weekend news</h2><div class="prose"><p><b>Trump will not sign the chip export bill but will let it become law.</b> On Sunday he reversed his 24 December pledge to sign. With no action by 1 January the bill becomes law unsigned, and Senate holiday sessions rule out a pocket veto. It bars licences for the most advanced chips, such as Nvidia's Blackwell, while H200-class parts can still be licensed with 15 days' notice to Congress. The curbs were expected. The new element is the tone: Trump said China had been preparing to double its farm purchases and that this is now “DEAD”. He gave no evidence, and Beijing has announced no cancellation. Existing commitments are at least 25M metric tons of US soybeans a year through 2028. Monday's exposure is to Nvidia, chip-equipment makers, Asian semis, the yuan and the Australian dollar, plus soybean, corn, wheat and hog futures.</p><p><b>China is weighing broader rare-earth limits, including a possible ban, if the bill becomes law</b> (Reuters, via investingLive; single source). The US extended the Busan trade arrangement to 10 July 2027 on 24 December. China's suspension of its expanded rare-earth controls runs to 10 January, and Beijing has not said how it will treat the extension.</p><p><b>Iran's armed forces claim 5 tankers caught fire on mines over two days.</b> The ships are unnamed and the claim is unverified. CENTCOM says no ship has hit a mine in the recognised traffic lanes. Kpler puts Hormuz oil flows at 11.9M b/d in the week to 22 December, ≈70% of prewar levels. Visible crossings averaged 7.4 a day, likely an undercount. Brent's dashboard row has rolled to the March contract at $87.94; the expiring February contract last settled at $90.80. Elsewhere, Russia resumed strikes after a two-day Christmas ceasefire.</p></div></section></div>
+  <section id="events">
+    <h2 class="eyebrow">Market-moving events</h2>
+    <div class="events"><div class="event"><div><span class="pill high">high</span></div><div><h3>Trump won&#x27;t sign the chip bill but lets it become law</h3><div class="prose"><p>The bill becomes law unsigned around 1 January. Trump also declared China's planned extra farm purchases “DEAD”. The curbs were priced; the harsher tone and any Chinese reply are not.</p></div></div></div><div class="event"><div><span class="pill medium">medium</span></div><div><h3>China weighs a rare-earth export ban (single source)</h3><div class="prose"><p>Reuters reports Beijing is considering broader rare-earth limits, possibly a ban, if the bill becomes law. That would put the truce, extended to July 2027, at risk. Rare-earth stocks hit limit-up on Friday.</p></div></div></div><div class="event"><div><span class="pill medium">medium</span></div><div><h3>Iran claims 5 tanker mine hits; CENTCOM denies</h3><div class="prose"><p>The claims are unverified and the ships unnamed. Hormuz flows run at ≈70% of prewar levels (Kpler). Crude reopens Monday with the claims untested by trade.</p></div></div></div><div class="event"><div><span class="pill low">low</span></div><div><h3>Coinbase confirms exploit, discloses no loss figure</h3><div class="prose"><p>Only corporate funds were taken. Onchain estimates of $80–86M are unconfirmed, and about $604K was reportedly frozen at Bybit. COIN trades Monday for the first time since the exploit.</p></div></div></div><div class="event"><div><span class="pill low">low</span></div><div><h3>Russia resumes strikes after the Christmas ceasefire</h3><div class="prose"><p>Moscow rejected an extension of the ceasefire. Ukraine says North Korean missiles hit a Kyiv power plant. Zelensky warns of a large attack before New Year, a risk for European gas.</p></div></div></div></div>
+  </section>
+  <section id="calendar">
+    <h2 class="eyebrow">Calendar ahead <small>times <span id="cal-tz-label">AEDT</span></small></h2>
+    <div class="cal-controls">
+      <div class="seg" role="group" aria-label="Minimum impact">
+        <span class="seg-label">Impact</span>
+        <button type="button" id="cal-min-low" data-min="low" aria-pressed="true">All</button>
+        <button type="button" id="cal-min-medium" data-min="medium" aria-pressed="false">Medium+</button>
+        <button type="button" id="cal-min-high" data-min="high" aria-pressed="false">High</button>
+      </div>
+      <div class="seg" role="group" aria-label="Time zone">
+        <span class="seg-label">Time</span>
+        <button type="button" id="cal-tz-syd" data-tz="syd" aria-pressed="true">Sydney</button>
+        <button type="button" id="cal-tz-ny" data-tz="ny" aria-pressed="false">New York</button>
+        <button type="button" id="cal-tz-utc" data-tz="utc" aria-pressed="false">UTC</button>
+      </div>
+    </div>
+    <div class="table-scroll"><table id="cal-table" class="cards cal"><thead><tr><th>Date</th><th>Time</th><th>Region</th><th>Event</th><th class="num">Consensus</th><th class="num">Prior</th><th>Impact</th></tr></thead><tbody><tr data-impact="medium" data-utc="2026-12-27T23:50:00+00:00"><td class="mono cal-date">Mon 28 Dec</td><td class="mono cal-time">10:50</td><td class="region"><abbr class="region" tabindex="0" data-name="Japan" aria-label="Japan">JP</abbr></td><td class="event">Retail Trade (YoY)</td><td class="num" data-label="Cons">2.7%</td><td class="num" data-label="Prior">3.6%</td><td class="impact"><span class="pill medium">medium</span></td></tr><tr data-impact="medium" data-utc="2026-12-27T23:50:00+00:00"><td class="mono cal-date">Mon 28 Dec</td><td class="mono cal-time">10:50</td><td class="region"><abbr class="region" tabindex="0" data-name="Japan" aria-label="Japan">JP</abbr></td><td class="event">BoJ Summary of Opinions (December meeting) (secondary calendar) <span class="web-tag">web</span></td><td class="num" data-label="Cons">—</td><td class="num" data-label="Prior">—</td><td class="impact"><span class="pill medium">medium</span></td></tr><tr data-impact="low" data-utc="2026-12-28T13:30:00+00:00"><td class="mono cal-date">Tue 29 Dec</td><td class="mono cal-time">00:30</td><td class="region"><abbr class="region" tabindex="0" data-name="United States" aria-label="United States">US</abbr></td><td class="event">Advance goods trade balance (Nov) <span class="web-tag">web</span></td><td class="num" data-label="Cons">—</td><td class="num" data-label="Prior">—</td><td class="impact"><span class="pill low">low</span></td></tr><tr data-impact="low" data-utc="2026-12-28T15:30:00+00:00"><td class="mono cal-date">Tue 29 Dec</td><td class="mono cal-time">02:30</td><td class="region"><abbr class="region" tabindex="0" data-name="United States" aria-label="United States">US</abbr></td><td class="event">Dallas Fed manufacturing index (Dec) (consensus unconfirmed) <span class="web-tag">web</span></td><td class="num" data-label="Cons">6.5</td><td class="num" data-label="Prior">6.8</td><td class="impact"><span class="pill low">low</span></td></tr><tr data-impact="medium" data-utc="2026-12-28T18:00:00+00:00"><td class="mono cal-date">Tue 29 Dec</td><td class="mono cal-time">05:00</td><td class="region"><abbr class="region" tabindex="0" data-name="United States" aria-label="United States">US</abbr></td><td class="event">2-Year Note Auction</td><td class="num" data-label="Cons">—</td><td class="num" data-label="Prior">4.7%</td><td class="impact"><span class="pill medium">medium</span></td></tr><tr data-impact="medium" data-utc="2026-12-28T18:00:00+00:00"><td class="mono cal-date">Tue 29 Dec</td><td class="mono cal-time">05:00</td><td class="region"><abbr class="region" tabindex="0" data-name="United States" aria-label="United States">US</abbr></td><td class="event">5-Year Note Auction</td><td class="num" data-label="Cons">—</td><td class="num" data-label="Prior">4.719%</td><td class="impact"><span class="pill medium">medium</span></td></tr><tr data-impact="medium" ><td class="mono cal-date">Mon 28 Dec</td><td class="mono cal-time">—</td><td class="region"><abbr class="region" tabindex="0" data-name="Crypto markets" aria-label="Crypto markets">Crypto</abbr></td><td class="event">Spot crypto ETFs reopen; COIN&#x27;s first session since the exploit <span class="web-tag">web</span></td><td class="num" data-label="Cons">—</td><td class="num" data-label="Prior">—</td><td class="impact"><span class="pill medium">medium</span></td></tr><tr data-impact="medium" data-utc="2026-12-29T15:00:00+00:00"><td class="mono cal-date">Wed 30 Dec</td><td class="mono cal-time">02:00</td><td class="region"><abbr class="region" tabindex="0" data-name="United States" aria-label="United States">US</abbr></td><td class="event">Consumer Confidence</td><td class="num" data-label="Cons">—</td><td class="num" data-label="Prior">—</td><td class="impact"><span class="pill medium">medium</span></td></tr><tr data-impact="medium" data-utc="2026-12-29T18:00:00+00:00"><td class="mono cal-date">Wed 30 Dec</td><td class="mono cal-time">05:00</td><td class="region"><abbr class="region" tabindex="0" data-name="United States" aria-label="United States">US</abbr></td><td class="event">7-Year Note Auction</td><td class="num" data-label="Cons">—</td><td class="num" data-label="Prior">4.708%</td><td class="impact"><span class="pill medium">medium</span></td></tr><tr data-impact="medium" data-utc="2026-12-30T14:45:00+00:00"><td class="mono cal-date">Thu 31 Dec</td><td class="mono cal-time">01:45</td><td class="region"><abbr class="region" tabindex="0" data-name="United States" aria-label="United States">US</abbr></td><td class="event">Chicago PMI</td><td class="num" data-label="Cons">56.6</td><td class="num" data-label="Prior">57.4</td><td class="impact"><span class="pill medium">medium</span></td></tr><tr data-impact="high" data-utc="2026-12-30T19:00:00+00:00"><td class="mono cal-date">Thu 31 Dec</td><td class="mono cal-time">06:00</td><td class="region"><abbr class="region" tabindex="0" data-name="United States" aria-label="United States">US</abbr></td><td class="event">FOMC minutes (8–9 Dec meeting) <span class="web-tag">web</span></td><td class="num" data-label="Cons">—</td><td class="num" data-label="Prior">—</td><td class="impact"><span class="pill high">high</span></td></tr><tr data-impact="low" ><td class="mono cal-date">Wed 30 Dec</td><td class="mono cal-time">—</td><td class="region"><abbr class="region" tabindex="0" data-name="Japan" aria-label="Japan">JP</abbr></td><td class="event">Tokyo&#x27;s last session of 2026; closed 31 Dec–3 Jan <span class="web-tag">web</span></td><td class="num" data-label="Cons">—</td><td class="num" data-label="Prior">—</td><td class="impact"><span class="pill low">low</span></td></tr><tr data-impact="high" data-utc="2026-12-31T01:30:00+00:00"><td class="mono cal-date">Thu 31 Dec</td><td class="mono cal-time">12:30</td><td class="region"><abbr class="region" tabindex="0" data-name="China" aria-label="China">CN</abbr></td><td class="event">NBS Manufacturing PMI</td><td class="num" data-label="Cons">49.4</td><td class="num" data-label="Prior">49.4</td><td class="impact"><span class="pill high">high</span></td></tr><tr data-impact="high" data-utc="2026-12-31T01:30:00+00:00"><td class="mono cal-date">Thu 31 Dec</td><td class="mono cal-time">12:30</td><td class="region"><abbr class="region" tabindex="0" data-name="China" aria-label="China">CN</abbr></td><td class="event">NBS Non-Manufacturing PMI</td><td class="num" data-label="Cons">49.7</td><td class="num" data-label="Prior">49.7</td><td class="impact"><span class="pill high">high</span></td></tr><tr data-impact="medium" data-utc="2026-12-31T13:30:00+00:00"><td class="mono cal-date">Fri 1 Jan</td><td class="mono cal-time">00:30</td><td class="region"><abbr class="region" tabindex="0" data-name="United States" aria-label="United States">US</abbr></td><td class="event">Initial Jobless Claims</td><td class="num" data-label="Cons">185.0</td><td class="num" data-label="Prior">181.0</td><td class="impact"><span class="pill medium">medium</span></td></tr><tr data-impact="low" ><td class="mono cal-date">Thu 31 Dec</td><td class="mono cal-time">—</td><td class="region"><abbr class="region" tabindex="0" data-name="United States" aria-label="United States">US</abbr></td><td class="event">Bond market early close (14:00 ET); stocks full day. Xetra shut; London early close <span class="web-tag">web</span></td><td class="num" data-label="Cons">—</td><td class="num" data-label="Prior">—</td><td class="impact"><span class="pill low">low</span></td></tr><tr data-impact="high" ><td class="mono cal-date">Fri 1 Jan</td><td class="mono cal-time">—</td><td class="region"><abbr class="region" tabindex="0" data-name="United States" aria-label="United States">US</abbr></td><td class="event">Chip export bill becomes law unsigned; US, UK, Europe, China markets closed <span class="web-tag">web</span></td><td class="num" data-label="Cons">—</td><td class="num" data-label="Prior">—</td><td class="impact"><span class="pill high">high</span></td></tr><tr data-impact="medium" ><td class="mono cal-date">Fri 1 Jan</td><td class="mono cal-time">—</td><td class="region"><abbr class="region" tabindex="0" data-name="Canada" aria-label="Canada">CA</abbr></td><td class="event">US tariffs on Canadian vehicles, parts and steel rise to 50%; Canada pledges to match <span class="web-tag">web</span></td><td class="num" data-label="Cons">—</td><td class="num" data-label="Prior">—</td><td class="impact"><span class="pill medium">medium</span></td></tr><tr data-impact="low" ><td class="mono cal-date">Fri 1 Jan</td><td class="mono cal-time">—</td><td class="region"><abbr class="region" tabindex="0" data-name="United Kingdom" aria-label="United Kingdom">UK</abbr></td><td class="event">UK carbon border adjustment mechanism starts <span class="web-tag">web</span></td><td class="num" data-label="Cons">—</td><td class="num" data-label="Prior">—</td><td class="impact"><span class="pill low">low</span></td></tr><tr data-impact="low" ><td class="mono cal-date">Fri 1 Jan</td><td class="mono cal-time">—</td><td class="region"><abbr class="region" tabindex="0" data-name="Crypto markets" aria-label="Crypto markets">Crypto</abbr></td><td class="event">Token unlocks: MemeCore ≈$22.1M, XDC ≈$20.2M, Sui (tracker figures vary) <span class="web-tag">web</span></td><td class="num" data-label="Cons">—</td><td class="num" data-label="Prior">—</td><td class="impact"><span class="pill low">low</span></td></tr><tr data-impact="medium" ><td class="mono cal-date">Sat 2 Jan</td><td class="mono cal-time">—</td><td class="region"><abbr class="region" tabindex="0" data-name="United States" aria-label="United States">US</abbr></td><td class="event">Tesla Q4 deliveries (date not announced; consensus Visible Alpha) <span class="web-tag">web</span></td><td class="num" data-label="Cons">≈477,000</td><td class="num" data-label="Prior">418,227</td><td class="impact"><span class="pill medium">medium</span></td></tr><tr class="cal-empty" hidden><td colspan="7" class="muted">No events at this impact level.</td></tr></tbody></table></div>
+  </section>
+  <section id="outlook">
+    <h2 class="eyebrow">Outlook <small>Through year-end (31 Dec)</small></h2>
+    <div class="prose"><p>The same four catalysts decide the year's final week, and the weekend raised the odds on one of them. On the <b>chip bill</b>, the law is now certain, but Trump's farm-deal outburst and a reported rare-earth ban option make a sharper Chinese response more likely. The <b>FOMC minutes</b> on Wednesday test ≈85% January hike pricing with the 10Y at 5.028%. In the Gulf, <b>Iranian tanker claims</b> keep piling up without verification while flows hold at ≈70% of prewar levels. The <b>Santa rally</b> has to absorb both. The combination to fear is a rare-earth move plus hawkish minutes in the same week, hitting the Nasdaq 100, the yuan and Bitcoin together. A quiet China and benign minutes would let the thin-liquidity drift run to year-end.</p></div>
+    <h3>Net by asset</h3>
+    <div class="table-scroll"><table class="cards net"><thead><tr><th>Asset</th><th class="num">Now</th><th>Lean</th><th>Driven by</th><th class="num">Level</th><th>Why the level</th></tr></thead><tbody><tr><td class="inst">Nasdaq 100</td><td class="num muted" data-label="Now">28,003.51</td><td class="lean down">▼ down</td><td class="driver" data-label="Driven by"><a href="#ev-chip-curbs">Chip export bill and China&#x27;s response</a></td><td class="num" data-label="Level">27,500</td><td class="why">Last week&#x27;s chip-bill low area; the rare-earth ban report raises retaliation odds</td></tr><tr><td class="inst">S&amp;P 500</td><td class="num muted" data-label="Now">7,430.93</td><td class="lean two-way">⇅ two-way</td><td class="driver" data-label="Driven by"><a href="#ev-holiday-rally">Can the Santa rally survive thin year-end trade?</a></td><td class="num" data-label="Level">7,400</td><td class="why">Round number just under Thursday&#x27;s 7,430.93 close</td></tr><tr><td class="inst">US 10Y</td><td class="num muted" data-label="Now">5.028%</td><td class="lean up">▲ up</td><td class="driver" data-label="Driven by"><a href="#ev-fed-hike-pricing">FOMC minutes vs ≈85% January hike pricing</a></td><td class="num" data-label="Level">5.05%</td><td class="why">Just above this month&#x27;s 5.044% high; minutes and $183B of auctions this week</td></tr><tr><td class="inst">USD/JPY</td><td class="num muted" data-label="Now">161.85</td><td class="lean two-way">⇅ two-way</td><td class="driver" data-label="Driven by"><a href="#ev-fed-hike-pricing">FOMC minutes vs ≈85% January hike pricing</a></td><td class="num" data-label="Level">162.00</td><td class="why">Twice rejected at 161.98; intervention zone</td></tr><tr><td class="inst">Brent crude</td><td class="num muted" data-label="Now">87.94</td><td class="lean two-way">⇅ two-way</td><td class="driver" data-label="Driven by"><a href="#ev-iran-oil">Gulf tanker attacks vs a building oil glut</a></td><td class="num" data-label="Level">$90</td><td class="why">Round number on the March contract; a close above says the mine claims are being priced</td></tr><tr><td class="inst">Gold</td><td class="num muted" data-label="Now">3,651.50</td><td class="lean flat">▬ flat</td><td class="driver" data-label="Driven by"><a href="#ev-fed-hike-pricing">FOMC minutes vs ≈85% January hike pricing</a></td><td class="num" data-label="Level">$3,750</td><td class="why">Last week&#x27;s range top; hawkish minutes cap it</td></tr><tr><td class="inst">Bitcoin</td><td class="num muted" data-label="Now">49,460</td><td class="lean two-way">⇅ two-way</td><td class="driver" data-label="Driven by"><a href="#ev-holiday-rally">Can the Santa rally survive thin year-end trade?</a></td><td class="num" data-label="Level">$50,000</td><td class="why">Round number that capped the Christmas squeeze; funding near flat</td></tr><tr><td class="inst">USD/CNY</td><td class="num muted" data-label="Now">6.6713</td><td class="lean up">▲ up</td><td class="driver" data-label="Driven by"><a href="#ev-chip-curbs">Chip export bill and China&#x27;s response</a></td><td class="num" data-label="Level">6.70</td><td class="why">Round number; a trade-war escalation would weaken the yuan</td></tr></tbody></table></div>
+    <h3 class="ol-title">Events ahead</h3>
+    <section class="ol-event" id="ev-chip-curbs"><div class="ol-head"><h3>Chip export bill and China&#x27;s response</h3><span class="ol-when">Ongoing · resolves on: the bill becoming law around 1 January and Beijing&#x27;s first formal countermeasure</span></div><p class="ol-why">Trump lets the bill pass and calls China&#x27;s extra farm deal “DEAD”; Beijing reportedly weighs a rare-earth ban.</p><div class="ol-cards"><div class="ol-card likely"><div class="ol-card-head"><h4>Bill becomes law; China answers with measured steps</h4><span class="prob">47%</span><span class="delta" title="50% on 25 Dec">▼3pp</span></div><div class="prob-bar" aria-hidden="true"><span style="width:47%"></span></div><div class="scenario-tag">Most likely</div><div class="prose"><p>Entity listings, probes or farm-purchase delays, with the truce kept. Confirmed by a MOFCOM notice that stops short of export curbs.</p></div></div><div class="ol-card"><div class="ol-card-head"><h4>China curbs rare-earth exports</h4><span class="prob">33%</span><span class="delta" title="27% on 25 Dec">▲6pp</span></div><div class="prob-bar" aria-hidden="true"><span style="width:33%"></span></div><div class="prose"><p>Beijing tightens or bans rare-earth or chip-tool exports. Confirmed by a MOFCOM licensing notice and limit-up rare-earth stocks.</p></div></div><div class="ol-card"><div class="ol-card-head"><h4>China holds fire under the truce; chips recover</h4><span class="prob">20%</span><span class="delta" title="23% on 25 Dec">▼3pp</span></div><div class="prob-bar" aria-hidden="true"><span style="width:20%"></span></div><div class="prose"><p>Beijing's words stay words, with the Busan arrangement extended to July 2027. Confirmed by Asian chip stocks recovering Friday's losses.</p></div></div></div><div class="table-scroll"><table class="cards ev"><thead><tr><th>Asset</th><th class="num">Now</th><th class="num likely">Bill becomes law; China answers with measured steps</th><th class="num">China curbs rare-earth exports</th><th class="num">China holds fire under the truce; chips recover</th></tr></thead><tbody><tr><td class="inst">Nasdaq 100</td><td class="num muted" data-label="Now">28,003.51</td><td class="num flat likely" data-label="Bill becomes law; China answers with measured steps" aria-label="flat 27,500–28,200">▬ 27,500–28,200</td><td class="num down" data-label="China curbs rare-earth exports" aria-label="down &lt;27,000">▼ &lt;27,000</td><td class="num up" data-label="China holds fire under the truce; chips recover" aria-label="up 28,300+">▲ 28,300+</td></tr><tr><td class="inst">USD/CNY</td><td class="num muted" data-label="Now">6.6713</td><td class="num flat likely" data-label="Bill becomes law; China answers with measured steps" aria-label="flat 6.65–6.70">▬ 6.65–6.70</td><td class="num up" data-label="China curbs rare-earth exports" aria-label="up 6.72+">▲ 6.72+</td><td class="num down" data-label="China holds fire under the truce; chips recover" aria-label="down &lt;6.65">▼ &lt;6.65</td></tr><tr><td class="inst">Shanghai Composite</td><td class="num muted" data-label="Now">3,557.74</td><td class="num flat likely" data-label="Bill becomes law; China answers with measured steps" aria-label="flat">▬</td><td class="num down" data-label="China curbs rare-earth exports" aria-label="down">▼</td><td class="num up" data-label="China holds fire under the truce; chips recover" aria-label="up">▲</td></tr><tr><td class="inst">Soybean futures <span class="web-tag">web</span></td><td class="num muted" data-label="Now">—</td><td class="num down likely" data-label="Bill becomes law; China answers with measured steps" aria-label="down">▼</td><td class="num down" data-label="China curbs rare-earth exports" aria-label="down">▼</td><td class="num flat" data-label="China holds fire under the truce; chips recover" aria-label="flat">▬</td></tr></tbody></table></div></section><section class="ol-event" id="ev-fed-hike-pricing"><div class="ol-head"><h3>FOMC minutes vs ≈85% January hike pricing</h3><span class="ol-when">Wed 30 Dec 19:00 UTC · the minutes&#x27; language on further firming</span></div><p class="ol-why">The 10Y sits at 5.028% on hike pricing; the minutes are the last Fed signal of the year.</p><div class="ol-cards"><div class="ol-card likely"><div class="ol-card-head"><h4>Minutes back a January hike; pricing holds</h4><span class="prob">52%</span><span class="delta" title="52% on 25 Dec">unch</span></div><div class="prob-bar" aria-hidden="true"><span style="width:52%"></span></div><div class="scenario-tag">Most likely</div><div class="prose"><p>Most participants see further firming soon. Confirmed if January odds stay at 80–90%.</p></div></div><div class="ol-card"><div class="ol-card-head"><h4>Minutes signal a series of hikes</h4><span class="prob">28%</span><span class="delta" title="28% on 25 Dec">unch</span></div><div class="prob-bar" aria-hidden="true"><span style="width:28%"></span></div><div class="prose"><p>Several members flag more than one hike. Confirmed by March odds above 75% and the 10Y through 5.05%.</p></div></div><div class="ol-card"><div class="ol-card-head"><h4>Minutes show doubts about January</h4><span class="prob">20%</span><span class="delta" title="20% on 25 Dec">unch</span></div><div class="prob-bar" aria-hidden="true"><span style="width:20%"></span></div><div class="prose"><p>Growth worries temper the bias. Confirmed by January odds falling below 70%.</p></div></div></div><div class="table-scroll"><table class="cards ev"><thead><tr><th>Asset</th><th class="num">Now</th><th class="num likely">Minutes back a January hike; pricing holds</th><th class="num">Minutes signal a series of hikes</th><th class="num">Minutes show doubts about January</th></tr></thead><tbody><tr><td class="inst">US 10Y</td><td class="num muted" data-label="Now">5.028%</td><td class="num flat likely" data-label="Minutes back a January hike; pricing holds" aria-label="flat 4.98–5.05%">▬ 4.98–5.05%</td><td class="num up" data-label="Minutes signal a series of hikes" aria-label="up 5.05–5.15%">▲ 5.05–5.15%</td><td class="num down" data-label="Minutes show doubts about January" aria-label="down &lt;4.95%">▼ &lt;4.95%</td></tr><tr><td class="inst">USD/JPY</td><td class="num muted" data-label="Now">161.85</td><td class="num flat likely" data-label="Minutes back a January hike; pricing holds" aria-label="flat 161–162">▬ 161–162</td><td class="num up" data-label="Minutes signal a series of hikes" aria-label="up 162+ (intervention risk)">▲ 162+ (intervention risk)</td><td class="num down" data-label="Minutes show doubts about January" aria-label="down &lt;160.5">▼ &lt;160.5</td></tr><tr><td class="inst">Gold</td><td class="num muted" data-label="Now">3,651.50</td><td class="num flat likely" data-label="Minutes back a January hike; pricing holds" aria-label="flat">▬</td><td class="num down" data-label="Minutes signal a series of hikes" aria-label="down &lt;$3,550">▼ &lt;$3,550</td><td class="num up" data-label="Minutes show doubts about January" aria-label="up $3,750+">▲ $3,750+</td></tr><tr><td class="inst">Bitcoin</td><td class="num muted" data-label="Now">49,460</td><td class="num flat likely" data-label="Minutes back a January hike; pricing holds" aria-label="flat">▬</td><td class="num down" data-label="Minutes signal a series of hikes" aria-label="down &lt;$47,000">▼ &lt;$47,000</td><td class="num up" data-label="Minutes show doubts about January" aria-label="up $51,000+">▲ $51,000+</td></tr></tbody></table></div></section><section class="ol-event" id="ev-iran-oil"><div class="ol-head"><h3>Gulf tanker attacks vs a building oil glut</h3><span class="ol-when">Ongoing · resolves on: a verified loss of Gulf exports, or a confirmed halt to attacks</span></div><p class="ol-why">Iran claims 5 mine hits that CENTCOM denies; crude has not traded since Thursday.</p><div class="ol-cards"><div class="ol-card likely"><div class="ol-card-head"><h4>Flows hold despite attacks; Brent drifts lower</h4><span class="prob">50%</span><span class="delta" title="48% on 25 Dec">▲2pp</span></div><div class="prob-bar" aria-hidden="true"><span style="width:50%"></span></div><div class="scenario-tag">Most likely</div><div class="prose"><p>The claims stay unverified and loadings continue near 70% of prewar levels. Confirmed by Brent holding below $90 after Monday's reopen.</p></div></div><div class="ol-card"><div class="ol-card-head"><h4>A supply hit or new strikes bring the risk premium back</h4><span class="prob">40%</span><span class="delta" title="42% on 25 Dec">▼2pp</span></div><div class="prob-bar" aria-hidden="true"><span style="width:40%"></span></div><div class="prose"><p>A verified mine strike, a loading halt or US action against Iran. Confirmed by Brent above $91.</p></div></div><div class="ol-card"><div class="ol-card-head"><h4>De-escalation confirmed; crude breaks lower</h4><span class="prob">10%</span><span class="delta" title="10% on 25 Dec">unch</span></div><div class="prob-bar" aria-hidden="true"><span style="width:10%"></span></div><div class="prose"><p>A confirmed pause in attacks or talks with Iran. Confirmed by Brent below $83.</p></div></div></div><div class="table-scroll"><table class="cards ev"><thead><tr><th>Asset</th><th class="num">Now</th><th class="num likely">Flows hold despite attacks; Brent drifts lower</th><th class="num">A supply hit or new strikes bring the risk premium back</th><th class="num">De-escalation confirmed; crude breaks lower</th></tr></thead><tbody><tr><td class="inst">Brent crude</td><td class="num muted" data-label="Now">87.94</td><td class="num down likely" data-label="Flows hold despite attacks; Brent drifts lower" aria-label="down $84–89">▼ $84–89</td><td class="num up" data-label="A supply hit or new strikes bring the risk premium back" aria-label="up $91–95">▲ $91–95</td><td class="num down" data-label="De-escalation confirmed; crude breaks lower" aria-label="down &lt;$83">▼ &lt;$83</td></tr><tr><td class="inst">WTI crude</td><td class="num muted" data-label="Now">80.63</td><td class="num down likely" data-label="Flows hold despite attacks; Brent drifts lower" aria-label="down $77–81">▼ $77–81</td><td class="num up" data-label="A supply hit or new strikes bring the risk premium back" aria-label="up $84+">▲ $84+</td><td class="num down" data-label="De-escalation confirmed; crude breaks lower" aria-label="down &lt;$76">▼ &lt;$76</td></tr><tr><td class="inst">Gold</td><td class="num muted" data-label="Now">3,651.50</td><td class="num flat likely" data-label="Flows hold despite attacks; Brent drifts lower" aria-label="flat">▬</td><td class="num up" data-label="A supply hit or new strikes bring the risk premium back" aria-label="up">▲</td><td class="num down" data-label="De-escalation confirmed; crude breaks lower" aria-label="down">▼</td></tr></tbody></table></div></section><section class="ol-event" id="ev-holiday-rally"><div class="ol-head"><h3>Can the Santa rally survive thin year-end trade?</h3><span class="ol-when">Ongoing · resolves on: the S&amp;P 500&#x27;s close on 31 December against 7,400</span></div><p class="ol-why">US reopens Monday to Trump&#x27;s China escalation with the VIX at 14.82 and turnover at year lows.</p><div class="ol-cards"><div class="ol-card likely"><div class="ol-card-head"><h4>Low-volume drift higher</h4><span class="prob">40%</span><span class="delta" title="44% on 25 Dec">▼4pp</span></div><div class="prob-bar" aria-hidden="true"><span style="width:40%"></span></div><div class="scenario-tag">Most likely</div><div class="prose"><p>China's reply stays verbal and dip buyers return. Confirmed by the S&amp;P 500 holding 7,400 through Wednesday's minutes.</p></div></div><div class="ol-card"><div class="ol-card-head"><h4>Gains stall; range trade</h4><span class="prob">38%</span><span class="delta" title="37% on 25 Dec">▲1pp</span></div><div class="prob-bar" aria-hidden="true"><span style="width:38%"></span></div><div class="prose"><p>Chip weakness offsets the rest. Confirmed by the S&amp;P 500 trading 7,350–7,450 into year-end.</p></div></div><div class="ol-card"><div class="ol-card-head"><h4>The rally fails on rates, oil or chips</h4><span class="prob">22%</span><span class="delta" title="19% on 25 Dec">▲3pp</span></div><div class="prob-bar" aria-hidden="true"><span style="width:22%"></span></div><div class="prose"><p>A Chinese countermeasure, hawkish minutes or an oil spike. Confirmed by a close below 7,300 and the VIX above 17.</p></div></div></div><div class="table-scroll"><table class="cards ev"><thead><tr><th>Asset</th><th class="num">Now</th><th class="num likely">Low-volume drift higher</th><th class="num">Gains stall; range trade</th><th class="num">The rally fails on rates, oil or chips</th></tr></thead><tbody><tr><td class="inst">S&amp;P 500</td><td class="num muted" data-label="Now">7,430.93</td><td class="num up likely" data-label="Low-volume drift higher" aria-label="up 7,450–7,520">▲ 7,450–7,520</td><td class="num flat" data-label="Gains stall; range trade" aria-label="flat 7,350–7,450">▬ 7,350–7,450</td><td class="num down" data-label="The rally fails on rates, oil or chips" aria-label="down &lt;7,300">▼ &lt;7,300</td></tr><tr><td class="inst">VIX</td><td class="num muted" data-label="Now">14.82</td><td class="num down likely" data-label="Low-volume drift higher" aria-label="down &lt;14">▼ &lt;14</td><td class="num flat" data-label="Gains stall; range trade" aria-label="flat 14–16">▬ 14–16</td><td class="num up" data-label="The rally fails on rates, oil or chips" aria-label="up 17+">▲ 17+</td></tr><tr><td class="inst">Bitcoin</td><td class="num muted" data-label="Now">49,460</td><td class="num up likely" data-label="Low-volume drift higher" aria-label="up $50,000–53,000">▲ $50,000–53,000</td><td class="num flat" data-label="Gains stall; range trade" aria-label="flat $47,800–50,700">▬ $47,800–50,700</td><td class="num down" data-label="The rally fails on rates, oil or chips" aria-label="down &lt;$47,000">▼ &lt;$47,000</td></tr></tbody></table></div></section>
+    <h3>Calls</h3>
+    <ol class="calls"><li><span class="call-id">20261227-1</span><span>The Nasdaq 100 ends the year below 28,000 <span class="muted">(week)</span> <a class="call-event" href="#ev-chip-curbs">Chip export bill and China&#x27;s response</a></span><span class="call-check">Check: NDX &lt; 28000 on 2026-12-31</span></li><li><span class="call-id">20261227-2</span><span>USD/CNY ends the year at or above 6.67 <span class="muted">(week)</span> <a class="call-event" href="#ev-chip-curbs">Chip export bill and China&#x27;s response</a></span><span class="call-check">Check: USDCNY &gt;= 6.67 on 2026-12-31</span></li><li><span class="call-id">20261227-3</span><span>WTI ends the year below $82 <span class="muted">(week)</span> <a class="call-event" href="#ev-iran-oil">Gulf tanker attacks vs a building oil glut</a></span><span class="call-check">Check: WTI &lt; 82 on 2026-12-31</span></li><li><span class="call-id">20261227-4</span><span>Bitcoin ends the year below $52,000 <span class="muted">(week)</span> <a class="call-event" href="#ev-holiday-rally">Can the Santa rally survive thin year-end trade?</a></span><span class="call-check">Check: BTC &lt; 52000 on 2026-12-31</span></li></ol>
+  </section>
+  <section id="scorecard"><h2 class="eyebrow">Scorecard: calls from 25 Dec <small>14 pending</small></h2><div class="table-scroll"><table class="cards score"><thead><tr><th>Call</th><th>Text</th><th>Result</th><th>Why</th></tr></thead><tbody><tr><td class="mono call">20261225-1</td><td class="text">The Nasdaq 100 ends the year below 28,300</td><td class="result"><span class="pill pending">pending</span></td><td class="muted note">Resolves 31 Dec; 28,003.51 Thursday</td></tr><tr><td class="mono call">20261225-2</td><td class="text">Brent ends the year at or above $88</td><td class="result"><span class="pill pending">pending</span></td><td class="muted note">Resolves 31 Dec; $87.94 after the roll to the March contract</td></tr><tr><td class="mono call">20261225-3</td><td class="text">USD/JPY ends the year at or above 160.50</td><td class="result"><span class="pill pending">pending</span></td><td class="muted note">Resolves 31 Dec; 161.848 now</td></tr><tr><td class="mono call">20261225-4</td><td class="text">Bitcoin ends the year at or above $48,000</td><td class="result"><span class="pill pending">pending</span></td><td class="muted note">Resolves 31 Dec; $49,460.03 now</td></tr><tr><td class="mono call">20261224-1</td><td class="text">The S&amp;P 500 ends the year at or above 7,400</td><td class="result"><span class="pill pending">pending</span></td><td class="muted note">Resolves 31 Dec; 7,430.93 Thursday</td></tr><tr><td class="mono call">20261224-2</td><td class="text">The VIX ends the year below 17</td><td class="result"><span class="pill pending">pending</span></td><td class="muted note">Resolves 31 Dec; 14.82 Thursday</td></tr><tr><td class="mono call">20261224-3</td><td class="text">Bitcoin holds $45,000 through year-end</td><td class="result"><span class="pill pending">pending</span></td><td class="muted note">Resolves 31 Dec; $49,460.03 now</td></tr><tr><td class="mono call">20261224-4</td><td class="text">WTI ends the year below $84</td><td class="result"><span class="pill pending">pending</span></td><td class="muted note">Resolves 31 Dec; $80.63 Thursday</td></tr><tr><td class="mono call">20261224-5</td><td class="text">Gold ends the year below $3,750</td><td class="result"><span class="pill pending">pending</span></td><td class="muted note">Resolves 31 Dec; $3,651.50 Thursday (rolled contract)</td></tr><tr><td class="mono call">20261223-1</td><td class="text">Brent holds $85 through year-end</td><td class="result"><span class="pill pending">pending</span></td><td class="muted note">Resolves 31 Dec; $87.94 (March contract)</td></tr><tr><td class="mono call">20261223-2</td><td class="text">The Nasdaq 100 ends the year above 27,500</td><td class="result"><span class="pill pending">pending</span></td><td class="muted note">Resolves 31 Dec; 28,003.51 Thursday</td></tr><tr><td class="mono call">20261223-3</td><td class="text">The S&amp;P 500 ends the year at or above 7,300</td><td class="result"><span class="pill pending">pending</span></td><td class="muted note">Resolves 31 Dec; 7,430.93 Thursday</td></tr><tr><td class="mono call">20261223-4</td><td class="text">The US 10Y ends the year at or above 5.00%</td><td class="result"><span class="pill pending">pending</span></td><td class="muted note">Resolves 31 Dec; 5.028% Thursday</td></tr><tr><td class="mono call">20261223-5</td><td class="text">USD/JPY ends the year below 162.50</td><td class="result"><span class="pill pending">pending</span></td><td class="muted note">Resolves 31 Dec; 161.848 now</td></tr></tbody></table></div></section>
+  <section id="sources">
+    <details>
+      <summary>Sources (21)</summary>
+      <ol class="sources"><li><a href="https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/">Trump says he will not sign chip export bill but will allow it to move forward</a> <span class="muted">· CBS News</span> <span class="muted">· 2026-12-27</span></li><li><a href="https://investinglive.com/stocks/no-veto-from-trump-china-chip-curbs-set-to-become-law-despite-his-farm-warning/">No veto from Trump: China chip curbs set to become law despite his farm warning</a> <span class="muted">· investingLive</span> <span class="muted">· 2026-12-27</span></li><li><a href="https://www.newsnationnow.com/politics/trump-refuses-ai-chip-export-bill-china/">Trump refuses to sign AI chip export bill</a> <span class="muted">· NewsNation</span> <span class="muted">· 2026-12-27</span></li><li><a href="https://www.ibtimes.com.au/iran-fifth-tanker-fire-strait-hormuz-shipping-restricted-1881990">Iran claims fifth tanker fire as Strait of Hormuz shipping is restricted</a> <span class="muted">· IBTimes AU</span> <span class="muted">· 2026-12-27</span></li><li><a href="https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant">Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant</a> <span class="muted">· Al Jazeera</span> <span class="muted">· 2026-12-26</span></li><li><a href="https://news.metal.com/newscontent/HBE6SGX5GKO5655RYCZXVACWDLFW7FIJE4TOL5Q-us-extends-busan-trade-agreement-with-china-by-six-months-to-july-2027-covering-rare-earths">US extends Busan trade agreement with China by six months</a> <span class="muted">· SMM</span> <span class="muted">· 2026-12-24</span></li><li><a href="https://cryptoticker.io/en/crypto-market-week-52-2026/">Crypto market week 52, 2026</a> <span class="muted">· CryptoTicker</span> <span class="muted">· 2026-12-27</span></li><li><a href="https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026">Crypto prices today, December 27, 2026</a> <span class="muted">· The Company Chronicle</span> <span class="muted">· 2026-12-27</span></li><li><a href="https://www.tokenpost.com/news/investing/82627">Perp funding and open interest snapshot</a> <span class="muted">· TokenPost</span> <span class="muted">· 2026-12-27</span></li><li><a href="https://tokenpost.com/news/investing/82494">BTC options open interest after the year-end expiry</a> <span class="muted">· TokenPost</span> <span class="muted">· 2026-12-26</span></li><li><a href="https://www.bloomberg.com/news/articles/2026-12-26/coinbase-hit-as-hackers-take-small-amount-of-corporate-cash">Coinbase hit as hackers take small amount of corporate cash</a> <span class="muted">· Bloomberg</span> <span class="muted">· 2026-12-26</span></li><li><a href="https://finance.yahoo.com/markets/crypto/articles/coin-stock-face-first-trading-071032995.html">COIN stock faces first trading session after exploit</a> <span class="muted">· Stocktwits via Yahoo Finance</span> <span class="muted">· 2026-12-27</span></li><li><a href="https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/">Bitcoin holds near $50,000 as crypto markets search for direction</a> <span class="muted">· Motley Fool</span> <span class="muted">· 2026-12-27</span></li><li><a href="https://en.bitcoinsistemi.com/attention-significant-token-unlocks-expected-in-38-altcoins-this-week-here-s-the-list-day-by-day-hou/">Token unlocks expected in 38 altcoins this week</a> <span class="muted">· Bitcoin Sistemi</span> <span class="muted">· 2026-12-27</span></li><li><a href="https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est">Primer: FOMC minutes due Wednesday December 30th at 19:00GMT</a> <span class="muted">· Newsquawk</span> <span class="muted">· 2026-12-27</span></li><li><a href="https://www.eoption.com/weekly-event-calendar-12-27-2026-12-31-2026/">Weekly event calendar, 27–31 December 2026</a> <span class="muted">· eOption</span> <span class="muted">· 2026-12-27</span></li><li><a href="https://www.riotimesonline.com/key-market-events-for-the-week-of-december-28-january-1-2027/">Key market events for the week of December 28 – January 1</a> <span class="muted">· Rio Times</span> <span class="muted">· 2026-12-27</span></li><li><a href="https://www.sifma.org/resources/guides-playbook/holiday-schedule">Holiday schedule</a> <span class="muted">· SIFMA</span></li><li><a href="https://www.cbsnews.com/news/trump-canadian-automotive-steel-tariffs/">Trump&#x27;s Canadian automotive and steel tariffs</a> <span class="muted">· CBS News</span></li><li><a href="https://www.gov.uk/government/publications/introduction-of-carbon-border-adjustment-mechanism/carbon-border-adjustment-mechanism">Carbon border adjustment mechanism</a> <span class="muted">· GOV.UK</span></li><li><a href="https://www.tradingkey.com/analysis/stocks/us-stocks/262354240-tesla-q4-deliveries-preview-tsla-stock-381-72-pivot-477000-consensus-record-year-december-20-2026-tradingkey">Tesla Q4 deliveries preview</a> <span class="muted">· TradingKey</span> <span class="muted">· 2026-12-20</span></li></ol>
+    </details>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Prices: Yahoo Finance, CoinGecko. Rows tagged <span class="web-tag">web</span> come from cited sources.</span>
+    <span>Generated 2026-12-27 22:39 UTC</span>
+    <span>Not investment advice.</span>
+  </div>
+</footer>
+<script>
+/* Dashboard period toggle: phones show one change column, picked here; desktop shows all. */
+(() => {
+  const table = document.getElementById("dash");
+  if (!table) return;
+  const buttons = document.querySelectorAll("button[data-period]");
+  function apply(period) {
+    table.dataset.period = period;
+    buttons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.period === period)));
+    try { localStorage.setItem("market-wrap-period", period); } catch (e) {}
+  }
+  buttons.forEach((b) => b.addEventListener("click", () => apply(b.dataset.period)));
+  let saved = null;
+  try { saved = localStorage.getItem("market-wrap-period"); } catch (e) {}
+  apply([...buttons].some((b) => b.dataset.period === saved) ? saved : "1d");
+})();
+/* Calendar controls: rows carry data-utc (timed) and data-impact; Sydney is pre-rendered. */
+(() => {
+  const table = document.getElementById("cal-table");
+  if (!table) return;
+  const zones = {
+    syd: { tz: "Australia/Sydney", locale: "en-AU" },
+    ny: { tz: "America/New_York", locale: "en-US" },
+    utc: { tz: "UTC", locale: "en-GB" },
+  };
+  const rank = { low: 0, medium: 1, high: 2 };
+  const state = { tz: "syd", min: "low" };
+  try { Object.assign(state, JSON.parse(localStorage.getItem("market-wrap-cal") || "{}")); } catch (e) {}
+  if (!zones[state.tz]) state.tz = "syd";
+  if (!(state.min in rank)) state.min = "low";
+
+  function apply() {
+    const z = zones[state.tz];
+    const dateFmt = new Intl.DateTimeFormat("en-GB", { timeZone: z.tz, weekday: "short", day: "numeric", month: "short" });
+    const timeFmt = new Intl.DateTimeFormat("en-GB", { timeZone: z.tz, hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+    let visible = 0;
+    table.querySelectorAll("tbody tr[data-impact]").forEach((row) => {
+      if (row.dataset.utc) {
+        const d = new Date(row.dataset.utc);
+        row.querySelector(".cal-date").textContent = dateFmt.format(d).replace(",", "");
+        row.querySelector(".cal-time").textContent = timeFmt.format(d);
+      }
+      row.hidden = rank[row.dataset.impact] < rank[state.min];
+      if (!row.hidden) visible++;
+    });
+    table.querySelector(".cal-empty").hidden = visible > 0;
+    const first = table.querySelector("tr[data-utc]");
+    const at = first ? new Date(first.dataset.utc) : new Date();
+    const name = new Intl.DateTimeFormat(z.locale, { timeZone: z.tz, timeZoneName: "short" })
+      .formatToParts(at).find((p) => p.type === "timeZoneName");
+    document.getElementById("cal-tz-label").textContent = state.tz === "utc" ? "UTC" : (name ? name.value : z.tz);
+    document.querySelectorAll("[data-tz]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.tz === state.tz)));
+    document.querySelectorAll("[data-min]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.min === state.min)));
+    try { localStorage.setItem("market-wrap-cal", JSON.stringify(state)); } catch (e) {}
+  }
+  document.querySelectorAll("[data-tz]").forEach((b) => b.addEventListener("click", () => { state.tz = b.dataset.tz; apply(); }));
+  document.querySelectorAll("[data-min]").forEach((b) => b.addEventListener("click", () => { state.min = b.dataset.min; apply(); }));
+  apply();
+})();
+</script>
+</body>
+</html>

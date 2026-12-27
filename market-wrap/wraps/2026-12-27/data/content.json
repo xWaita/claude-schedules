@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-27",
+  "edition": "weekend",
+  "headline": "Trump lets the chip bill become law unsigned and declares China's farm deal “DEAD” as Bitcoin holds just under $50,000",
+  "dek": "Trump reversed his pledge to sign the chip export bill but will let it pass into law around 1 January, and he called China's planned extra farm purchases “DEAD”. Beijing is reported to be weighing a rare-earth ban (single source). Markets reopen Monday into a year-end week that turns on that response, Wednesday's FOMC minutes and unverified Iranian tanker claims.",
+  "takeaways": [
+    "<b>Nasdaq 100 28,003.51 (Thursday)</b>: Trump said Sunday he will not sign the chip export bill but will let it become law, and called China's planned extra farm purchases “DEAD”. Monday is the first US session to price the harsher tone.",
+    "<b>Rare-earth risk</b>: Beijing is weighing broader rare-earth export limits, possibly a ban, if the bill becomes law (Reuters, relayed by investingLive; single source). No Chinese reply to Sunday's post has been reported.",
+    "<b>BTC $49,460.03, +0.49%</b>: Bitcoin held just under $50,000 on a quiet weekend. Perp funding is near flat at 0.0006% per 8h, and options OI fell −35.18% after the Christmas expiry. Spot ETFs have net outflows of $1.7B in December.",
+    "<b>Brent $87.94 (Thursday, March contract)</b>: Iran now claims 5 tankers hit mines in two days. The ships are unnamed and CENTCOM denies any mine strike in the traffic lanes. Kpler puts Hormuz oil flows at 11.9M b/d, ≈70% of prewar levels.",
+    "<b>Week ahead</b>: the FOMC minutes land Wednesday 30 December at 19:00 UTC, and China's PMIs follow. Treasuries auction $69B in 2-year and $70B in 5-year notes Monday. Japan's last session of the year is Wednesday, and US bonds close early Thursday."
+  ],
+  "sections": [
+    {
+      "id": "crypto",
+      "title": "Crypto",
+      "body_html": "<p><b>Legacy markets are closed for the weekend; equity, rates and commodity rows are Thursday's closes, the Nikkei 225 and Shanghai Composite rows Friday's.</b> Crypto and FX quotes are live.</p><p><b>Bitcoin is consolidating below $50,000.</b> BTC trades at $49,460.03 (+0.49%, +6.58% on the week) after a Christmas Day high of $50,681 on Coinbase. The week's low was $44,425. Volume was subdued, and no weekend catalyst was reported. Desks credit the weekly gain to the 24 December ETF inflow and the post-expiry short squeeze, but none establishes the cause. ETH is $1,578.81 (+0.26%) and SOL $59.98 (+0.08%). SOL has lagged after SOL Strategies sold about 35% of its holdings since late September to service loans (CoinDesk). ZEC is up +19.3% on the week, mostly on 22 December.</p><p><b>Leverage has cooled.</b> BTC funding is 0.0006% per 8h, against 0.0099% on Christmas Day, and options OI fell −35.18% to $21.43B after the expiry. Account positioning still leans long in SOL (73.8%) and XRP (68.2%). Spot BTC ETFs took in a net +$7.6M over 21–24 December. Their December net outflow is $1.7B, so Monday's reopen tests whether the 24 December inflow of +$281.7M lasts.</p><p><b>Coinbase confirmed the 25 December deposit-bug exploit</b> took a “small amount” of corporate cash and no customer funds. It disclosed no figure. Onchain trackers estimate $80–86M (unconfirmed). Monday is COIN's first session since the exploit. About $459M of token unlocks are due across 38 altcoins through 3 January (single source).</p>",
+      "extra_rows": [
+        {"label": "Spot BTC ETF flows (21–24 Dec)", "value": "+$7.6M", "change": "+$281.7M on 24 Dec", "direction": "up", "note": "Farside via CryptoTicker"},
+        {"label": "Spot BTC ETF flows (December to date)", "value": "−$1.7B", "direction": "down", "note": "The Company Chronicle"},
+        {"label": "BTC perp funding (8h)", "value": "0.0006%", "direction": "down", "note": "11:06 UTC 27 Dec; 0.0099% on 25 Dec (TokenPost)"},
+        {"label": "BTC options OI", "value": "$21.43B", "change": "−35.18%", "direction": "down", "note": "After the 25 Dec expiry (CoinGlass via TokenPost)"},
+        {"label": "ZEC", "value": "$803.17", "change": "+19.3% 1W", "direction": "up", "note": "Top-10 gainer; most of the move on 22 Dec"}
+      ]
+    },
+    {
+      "id": "weekend-news",
+      "title": "Weekend news",
+      "body_html": "<p><b>Trump will not sign the chip export bill but will let it become law.</b> On Sunday he reversed his 24 December pledge to sign. With no action by 1 January the bill becomes law unsigned, and Senate holiday sessions rule out a pocket veto. It bars licences for the most advanced chips, such as Nvidia's Blackwell, while H200-class parts can still be licensed with 15 days' notice to Congress. The curbs were expected. The new element is the tone: Trump said China had been preparing to double its farm purchases and that this is now “DEAD”. He gave no evidence, and Beijing has announced no cancellation. Existing commitments are at least 25M metric tons of US soybeans a year through 2028. Monday's exposure is to Nvidia, chip-equipment makers, Asian semis, the yuan and the Australian dollar, plus soybean, corn, wheat and hog futures.</p><p><b>China is weighing broader rare-earth limits, including a possible ban, if the bill becomes law</b> (Reuters, via investingLive; single source). The US extended the Busan trade arrangement to 10 July 2027 on 24 December. China's suspension of its expanded rare-earth controls runs to 10 January, and Beijing has not said how it will treat the extension.</p><p><b>Iran's armed forces claim 5 tankers caught fire on mines over two days.</b> The ships are unnamed and the claim is unverified. CENTCOM says no ship has hit a mine in the recognised traffic lanes. Kpler puts Hormuz oil flows at 11.9M b/d in the week to 22 December, ≈70% of prewar levels. Visible crossings averaged 7.4 a day, likely an undercount. Brent's dashboard row has rolled to the March contract at $87.94; the expiring February contract last settled at $90.80. Elsewhere, Russia resumed strikes after a two-day Christmas ceasefire.</p>"
+    }
+  ],
+  "events": [
+    {"title": "Trump won't sign the chip bill but lets it become law", "impact": "high", "body_html": "<p>The bill becomes law unsigned around 1 January. Trump also declared China's planned extra farm purchases “DEAD”. The curbs were priced; the harsher tone and any Chinese reply are not.</p>"},
+    {"title": "China weighs a rare-earth export ban (single source)", "impact": "medium", "body_html": "<p>Reuters reports Beijing is considering broader rare-earth limits, possibly a ban, if the bill becomes law. That would put the truce, extended to July 2027, at risk. Rare-earth stocks hit limit-up on Friday.</p>"},
+    {"title": "Iran claims 5 tanker mine hits; CENTCOM denies", "impact": "medium", "body_html": "<p>The claims are unverified and the ships unnamed. Hormuz flows run at ≈70% of prewar levels (Kpler). Crude reopens Monday with the claims untested by trade.</p>"},
+    {"title": "Coinbase confirms exploit, discloses no loss figure", "impact": "low", "body_html": "<p>Only corporate funds were taken. Onchain estimates of $80–86M are unconfirmed, and about $604K was reportedly frozen at Bybit. COIN trades Monday for the first time since the exploit.</p>"},
+    {"title": "Russia resumes strikes after the Christmas ceasefire", "impact": "low", "body_html": "<p>Moscow rejected an extension of the ceasefire. Ukraine says North Korean missiles hit a Kyiv power plant. Zelensky warns of a large attack before New Year, a risk for European gas.</p>"}
+  ],
+  "calendar_include": [
+    "fxs:a4916511-a0ee-45a9-af95-b4b9e84133ef",
+    "fxs:8edd5b5d-4593-4212-9938-8a2ebdba6d78",
+    "fxs:c6c4e68f-a915-4646-a3d1-a63bdfa5fe5d",
+    "fxs:c284b768-1462-4025-bb2d-9c2408acc0e4",
+    "fxs:77bb9962-9137-4a9e-b0eb-20c745a0c548",
+    "fxs:80b60a6c-38b9-4479-a336-a8935ce75f3b",
+    "fxs:0a3b2a6a-1eb0-45e7-b9eb-60b697859588"
+  ],
+  "calendar": [
+    {"date": "2026-12-27", "time_utc": "23:50", "region": "JP", "event": "BoJ Summary of Opinions (December meeting) (secondary calendar)", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2026-12-28", "time_utc": "13:30", "region": "US", "event": "Advance goods trade balance (Nov)", "consensus": "", "prior": "", "importance": "low"},
+    {"date": "2026-12-28", "time_utc": "15:30", "region": "US", "event": "Dallas Fed manufacturing index (Dec) (consensus unconfirmed)", "consensus": "6.5", "prior": "6.8", "importance": "low"},
+    {"date": "2026-12-28", "time_utc": "", "region": "Crypto", "event": "Spot crypto ETFs reopen; COIN's first session since the exploit", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2026-12-30", "time_utc": "19:00", "region": "US", "event": "FOMC minutes (8–9 Dec meeting)", "consensus": "", "prior": "", "importance": "high"},
+    {"date": "2026-12-30", "time_utc": "", "region": "JP", "event": "Tokyo's last session of 2026; closed 31 Dec–3 Jan", "consensus": "", "prior": "", "importance": "low"},
+    {"date": "2026-12-31", "time_utc": "", "region": "US", "event": "Bond market early close (14:00 ET); stocks full day. Xetra shut; London early close", "consensus": "", "prior": "", "importance": "low"},
+    {"date": "2027-01-01", "time_utc": "", "region": "US", "event": "Chip export bill becomes law unsigned; US, UK, Europe, China markets closed", "consensus": "", "prior": "", "importance": "high"},
+    {"date": "2027-01-01", "time_utc": "", "region": "CA", "event": "US tariffs on Canadian vehicles, parts and steel rise to 50%; Canada pledges to match", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2027-01-01", "time_utc": "", "region": "UK", "event": "UK carbon border adjustment mechanism starts", "consensus": "", "prior": "", "importance": "low"},
+    {"date": "2027-01-01", "time_utc": "", "region": "Crypto", "event": "Token unlocks: MemeCore ≈$22.1M, XDC ≈$20.2M, Sui (tracker figures vary)", "consensus": "", "prior": "", "importance": "low"},
+    {"date": "2027-01-02", "time_utc": "", "region": "US", "event": "Tesla Q4 deliveries (date not announced; consensus Visible Alpha)", "consensus": "≈477,000", "prior": "418,227", "importance": "medium"}
+  ],
+  "outlook": {
+    "horizon": "Through year-end (31 Dec)",
+    "summary_html": "<p>The same four catalysts decide the year's final week, and the weekend raised the odds on one of them. On the <b>chip bill</b>, the law is now certain, but Trump's farm-deal outburst and a reported rare-earth ban option make a sharper Chinese response more likely. The <b>FOMC minutes</b> on Wednesday test ≈85% January hike pricing with the 10Y at 5.028%. In the Gulf, <b>Iranian tanker claims</b> keep piling up without verification while flows hold at ≈70% of prewar levels. The <b>Santa rally</b> has to absorb both. The combination to fear is a rare-earth move plus hawkish minutes in the same week, hitting the Nasdaq 100, the yuan and Bitcoin together. A quiet China and benign minutes would let the thin-liquidity drift run to year-end.</p>",
+    "net": [
+      {"key": "NDX", "lean": "down", "event": "chip-curbs", "level": "27,500", "why": "Last week's chip-bill low area; the rare-earth ban report raises retaliation odds"},
+      {"key": "SPX", "lean": "two-way", "event": "holiday-rally", "level": "7,400", "why": "Round number just under Thursday's 7,430.93 close"},
+      {"key": "US10Y", "lean": "up", "event": "fed-hike-pricing", "level": "5.05%", "why": "Just above this month's 5.044% high; minutes and $183B of auctions this week"},
+      {"key": "USDJPY", "lean": "two-way", "event": "fed-hike-pricing", "level": "162.00", "why": "Twice rejected at 161.98; intervention zone"},
+      {"key": "BRENT", "lean": "two-way", "event": "iran-oil", "level": "$90", "why": "Round number on the March contract; a close above says the mine claims are being priced"},
+      {"key": "GOLD", "lean": "flat", "event": "fed-hike-pricing", "level": "$3,750", "why": "Last week's range top; hawkish minutes cap it"},
+      {"key": "BTC", "lean": "two-way", "event": "holiday-rally", "level": "$50,000", "why": "Round number that capped the Christmas squeeze; funding near flat"},
+      {"key": "USDCNY", "lean": "up", "event": "chip-curbs", "level": "6.70", "why": "Round number; a trade-war escalation would weaken the yuan"}
+    ],
+    "events": [
+      {
+        "id": "chip-curbs",
+        "title": "Chip export bill and China's response",
+        "when": "ongoing",
+        "time_utc": "",
+        "resolves": "the bill becoming law around 1 January and Beijing's first formal countermeasure",
+        "why": "Trump lets the bill pass and calls China's extra farm deal “DEAD”; Beijing reportedly weighs a rare-earth ban.",
+        "scenarios": [
+          {"id": "measured-response", "name": "Bill becomes law; China answers with measured steps", "probability": "47%", "body_html": "<p>Entity listings, probes or farm-purchase delays, with the truce kept. Confirmed by a MOFCOM notice that stops short of export curbs.</p>"},
+          {"id": "rare-earth-retaliation", "name": "China curbs rare-earth exports", "probability": "33%", "body_html": "<p>Beijing tightens or bans rare-earth or chip-tool exports. Confirmed by a MOFCOM licensing notice and limit-up rare-earth stocks.</p>"},
+          {"id": "selloff-fades", "name": "China holds fire under the truce; chips recover", "probability": "20%", "body_html": "<p>Beijing's words stay words, with the Busan arrangement extended to July 2027. Confirmed by Asian chip stocks recovering Friday's losses.</p>"}
+        ],
+        "assets": [
+          {"key": "NDX", "moves": {"measured-response": {"dir": "flat", "target": "27,500–28,200"}, "rare-earth-retaliation": {"dir": "down", "target": "<27,000"}, "selloff-fades": {"dir": "up", "target": "28,300+"}}},
+          {"key": "USDCNY", "moves": {"measured-response": {"dir": "flat", "target": "6.65–6.70"}, "rare-earth-retaliation": {"dir": "up", "target": "6.72+"}, "selloff-fades": {"dir": "down", "target": "<6.65"}}},
+          {"key": "SSE", "moves": {"measured-response": {"dir": "flat"}, "rare-earth-retaliation": {"dir": "down"}, "selloff-fades": {"dir": "up"}}},
+          {"label": "Soybean futures", "moves": {"measured-response": {"dir": "down"}, "rare-earth-retaliation": {"dir": "down"}, "selloff-fades": {"dir": "flat"}}}
+        ]
+      },
+      {
+        "id": "fed-hike-pricing",
+        "title": "FOMC minutes vs ≈85% January hike pricing",
+        "when": "2026-12-30",
+        "time_utc": "19:00",
+        "resolves": "the minutes' language on further firming",
+        "why": "The 10Y sits at 5.028% on hike pricing; the minutes are the last Fed signal of the year.",
+        "scenarios": [
+          {"id": "minutes-confirm", "name": "Minutes back a January hike; pricing holds", "probability": "52%", "body_html": "<p>Most participants see further firming soon. Confirmed if January odds stay at 80–90%.</p>"},
+          {"id": "minutes-hawkish", "name": "Minutes signal a series of hikes", "probability": "28%", "body_html": "<p>Several members flag more than one hike. Confirmed by March odds above 75% and the 10Y through 5.05%.</p>"},
+          {"id": "minutes-dovish", "name": "Minutes show doubts about January", "probability": "20%", "body_html": "<p>Growth worries temper the bias. Confirmed by January odds falling below 70%.</p>"}
+        ],
+        "assets": [
+          {"key": "US10Y", "moves": {"minutes-confirm": {"dir": "flat", "target": "4.98–5.05%"}, "minutes-hawkish": {"dir": "up", "target": "5.05–5.15%"}, "minutes-dovish": {"dir": "down", "target": "<4.95%"}}},
+          {"key": "USDJPY", "moves": {"minutes-confirm": {"dir": "flat", "target": "161–162"}, "minutes-hawkish": {"dir": "up", "target": "162+ (intervention risk)"}, "minutes-dovish": {"dir": "down", "target": "<160.5"}}},
+          {"key": "GOLD", "moves": {"minutes-confirm": {"dir": "flat"}, "minutes-hawkish": {"dir": "down", "target": "<$3,550"}, "minutes-dovish": {"dir": "up", "target": "$3,750+"}}},
+          {"key": "BTC", "moves": {"minutes-confirm": {"dir": "flat"}, "minutes-hawkish": {"dir": "down", "target": "<$47,000"}, "minutes-dovish": {"dir": "up", "target": "$51,000+"}}}
+        ]
+      },
+      {
+        "id": "iran-oil",
+        "title": "Gulf tanker attacks vs a building oil glut",
+        "when": "ongoing",
+        "time_utc": "",
+        "resolves": "a verified loss of Gulf exports, or a confirmed halt to attacks",
+        "why": "Iran claims 5 mine hits that CENTCOM denies; crude has not traded since Thursday.",
+        "scenarios": [
+          {"id": "truce-hopes-hold", "name": "Flows hold despite attacks; Brent drifts lower", "probability": "50%", "body_html": "<p>The claims stay unverified and loadings continue near 70% of prewar levels. Confirmed by Brent holding below $90 after Monday's reopen.</p>"},
+          {"id": "premium-returns", "name": "A supply hit or new strikes bring the risk premium back", "probability": "40%", "body_html": "<p>A verified mine strike, a loading halt or US action against Iran. Confirmed by Brent above $91.</p>"},
+          {"id": "deal-confirmed", "name": "De-escalation confirmed; crude breaks lower", "probability": "10%", "body_html": "<p>A confirmed pause in attacks or talks with Iran. Confirmed by Brent below $83.</p>"}
+        ],
+        "assets": [
+          {"key": "BRENT", "moves": {"truce-hopes-hold": {"dir": "down", "target": "$84–89"}, "premium-returns": {"dir": "up", "target": "$91–95"}, "deal-confirmed": {"dir": "down", "target": "<$83"}}},
+          {"key": "WTI", "moves": {"truce-hopes-hold": {"dir": "down", "target": "$77–81"}, "premium-returns": {"dir": "up", "target": "$84+"}, "deal-confirmed": {"dir": "down", "target": "<$76"}}},
+          {"key": "GOLD", "moves": {"truce-hopes-hold": {"dir": "flat"}, "premium-returns": {"dir": "up"}, "deal-confirmed": {"dir": "down"}}}
+        ]
+      },
+      {
+        "id": "holiday-rally",
+        "title": "Can the Santa rally survive thin year-end trade?",
+        "when": "ongoing",
+        "time_utc": "",
+        "resolves": "the S&P 500's close on 31 December against 7,400",
+        "why": "US reopens Monday to Trump's China escalation with the VIX at 14.82 and turnover at year lows.",
+        "scenarios": [
+          {"id": "santa-drift", "name": "Low-volume drift higher", "probability": "40%", "body_html": "<p>China's reply stays verbal and dip buyers return. Confirmed by the S&amp;P 500 holding 7,400 through Wednesday's minutes.</p>"},
+          {"id": "chop", "name": "Gains stall; range trade", "probability": "38%", "body_html": "<p>Chip weakness offsets the rest. Confirmed by the S&amp;P 500 trading 7,350–7,450 into year-end.</p>"},
+          {"id": "rally-fails", "name": "The rally fails on rates, oil or chips", "probability": "22%", "body_html": "<p>A Chinese countermeasure, hawkish minutes or an oil spike. Confirmed by a close below 7,300 and the VIX above 17.</p>"}
+        ],
+        "assets": [
+          {"key": "SPX", "moves": {"santa-drift": {"dir": "up", "target": "7,450–7,520"}, "chop": {"dir": "flat", "target": "7,350–7,450"}, "rally-fails": {"dir": "down", "target": "<7,300"}}},
+          {"key": "VIX", "moves": {"santa-drift": {"dir": "down", "target": "<14"}, "chop": {"dir": "flat", "target": "14–16"}, "rally-fails": {"dir": "up", "target": "17+"}}},
+          {"key": "BTC", "moves": {"santa-drift": {"dir": "up", "target": "$50,000–53,000"}, "chop": {"dir": "flat", "target": "$47,800–50,700"}, "rally-fails": {"dir": "down", "target": "<$47,000"}}}
+        ]
+      }
+    ],
+    "calls": [
+      {"id": "20261227-1", "text": "The Nasdaq 100 ends the year below 28,000", "horizon": "week", "check": "NDX < 28000 on 2026-12-31", "event": "chip-curbs"},
+      {"id": "20261227-2", "text": "USD/CNY ends the year at or above 6.67", "horizon": "week", "check": "USDCNY >= 6.67 on 2026-12-31", "event": "chip-curbs"},
+      {"id": "20261227-3", "text": "WTI ends the year below $82", "horizon": "week", "check": "WTI < 82 on 2026-12-31", "event": "iran-oil"},
+      {"id": "20261227-4", "text": "Bitcoin ends the year below $52,000", "horizon": "week", "check": "BTC < 52000 on 2026-12-31", "event": "holiday-rally"}
+    ]
+  },
+  "scorecard": {"wrap_date": "2026-12-25", "items": [
+    {"id": "20261225-1", "text": "The Nasdaq 100 ends the year below 28,300", "result": "pending", "note": "Resolves 31 Dec; 28,003.51 Thursday", "horizon": "week", "check": "NDX < 28300 on 2026-12-31"},
+    {"id": "20261225-2", "text": "Brent ends the year at or above $88", "result": "pending", "note": "Resolves 31 Dec; $87.94 after the roll to the March contract", "horizon": "week", "check": "BRENT >= 88 on 2026-12-31"},
+    {"id": "20261225-3", "text": "USD/JPY ends the year at or above 160.50", "result": "pending", "note": "Resolves 31 Dec; 161.848 now", "horizon": "week", "check": "USDJPY >= 160.5 on 2026-12-31"},
+    {"id": "20261225-4", "text": "Bitcoin ends the year at or above $48,000", "result": "pending", "note": "Resolves 31 Dec; $49,460.03 now", "horizon": "week", "check": "BTC >= 48000 on 2026-12-31"},
+    {"id": "20261224-1", "text": "The S&P 500 ends the year at or above 7,400", "result": "pending", "note": "Resolves 31 Dec; 7,430.93 Thursday", "horizon": "week", "check": "SPX >= 7400 on 2026-12-31"},
+    {"id": "20261224-2", "text": "The VIX ends the year below 17", "result": "pending", "note": "Resolves 31 Dec; 14.82 Thursday", "horizon": "week", "check": "VIX < 17 on 2026-12-31"},
+    {"id": "20261224-3", "text": "Bitcoin holds $45,000 through year-end", "result": "pending", "note": "Resolves 31 Dec; $49,460.03 now", "horizon": "week", "check": "BTC >= 45000 on 2026-12-31"},
+    {"id": "20261224-4", "text": "WTI ends the year below $84", "result": "pending", "note": "Resolves 31 Dec; $80.63 Thursday", "horizon": "week", "check": "WTI < 84 on 2026-12-31"},
+    {"id": "20261224-5", "text": "Gold ends the year below $3,750", "result": "pending", "note": "Resolves 31 Dec; $3,651.50 Thursday (rolled contract)", "horizon": "week", "check": "GOLD < 3750 on 2026-12-31"},
+    {"id": "20261223-1", "text": "Brent holds $85 through year-end", "result": "pending", "note": "Resolves 31 Dec; $87.94 (March contract)", "horizon": "week", "check": "BRENT >= 85 on 2026-12-31"},
+    {"id": "20261223-2", "text": "The Nasdaq 100 ends the year above 27,500", "result": "pending", "note": "Resolves 31 Dec; 28,003.51 Thursday", "horizon": "week", "check": "NDX >= 27500 on 2026-12-31"},
+    {"id": "20261223-3", "text": "The S&P 500 ends the year at or above 7,300", "result": "pending", "note": "Resolves 31 Dec; 7,430.93 Thursday", "horizon": "week", "check": "SPX >= 7300 on 2026-12-31"},
+    {"id": "20261223-4", "text": "The US 10Y ends the year at or above 5.00%", "result": "pending", "note": "Resolves 31 Dec; 5.028% Thursday", "horizon": "week", "check": "US10Y >= 5.00 on 2026-12-31"},
+    {"id": "20261223-5", "text": "USD/JPY ends the year below 162.50", "result": "pending", "note": "Resolves 31 Dec; 161.848 now", "horizon": "week", "check": "USDJPY < 162.5 on 2026-12-31"}
+  ]},
+  "sources": [
+    {"title": "Trump says he will not sign chip export bill but will allow it to move forward", "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/", "publisher": "CBS News", "date": "2026-12-27"},
+    {"title": "No veto from Trump: China chip curbs set to become law despite his farm warning", "url": "https://investinglive.com/stocks/no-veto-from-trump-china-chip-curbs-set-to-become-law-despite-his-farm-warning/", "publisher": "investingLive", "date": "2026-12-27"},
+    {"title": "Trump refuses to sign AI chip export bill", "url": "https://www.newsnationnow.com/politics/trump-refuses-ai-chip-export-bill-china/", "publisher": "NewsNation", "date": "2026-12-27"},
+    {"title": "Iran claims fifth tanker fire as Strait of Hormuz shipping is restricted", "url": "https://www.ibtimes.com.au/iran-fifth-tanker-fire-strait-hormuz-shipping-restricted-1881990", "publisher": "IBTimes AU", "date": "2026-12-27"},
+    {"title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant", "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant", "publisher": "Al Jazeera", "date": "2026-12-26"},
+    {"title": "US extends Busan trade agreement with China by six months", "url": "https://news.metal.com/newscontent/HBE6SGX5GKO5655RYCZXVACWDLFW7FIJE4TOL5Q-us-extends-busan-trade-agreement-with-china-by-six-months-to-july-2027-covering-rare-earths", "publisher": "SMM", "date": "2026-12-24"},
+    {"title": "Crypto market week 52, 2026", "url": "https://cryptoticker.io/en/crypto-market-week-52-2026/", "publisher": "CryptoTicker", "date": "2026-12-27"},
+    {"title": "Crypto prices today, December 27, 2026", "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026", "publisher": "The Company Chronicle", "date": "2026-12-27"},
+    {"title": "Perp funding and open interest snapshot", "url": "https://www.tokenpost.com/news/investing/82627", "publisher": "TokenPost", "date": "2026-12-27"},
+    {"title": "BTC options open interest after the year-end expiry", "url": "https://tokenpost.com/news/investing/82494", "publisher": "TokenPost", "date": "2026-12-26"},
+    {"title": "Coinbase hit as hackers take small amount of corporate cash", "url": "https://www.bloomberg.com/news/articles/2026-12-26/coinbase-hit-as-hackers-take-small-amount-of-corporate-cash", "publisher": "Bloomberg", "date": "2026-12-26"},
+    {"title": "COIN stock faces first trading session after exploit", "url": "https://finance.yahoo.com/markets/crypto/articles/coin-stock-face-first-trading-071032995.html", "publisher": "Stocktwits via Yahoo Finance", "date": "2026-12-27"},
+    {"title": "Bitcoin holds near $50,000 as crypto markets search for direction", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/", "publisher": "Motley Fool", "date": "2026-12-27"},
+    {"title": "Token unlocks expected in 38 altcoins this week", "url": "https://en.bitcoinsistemi.com/attention-significant-token-unlocks-expected-in-38-altcoins-this-week-here-s-the-list-day-by-day-hou/", "publisher": "Bitcoin Sistemi", "date": "2026-12-27"},
+    {"title": "Primer: FOMC minutes due Wednesday December 30th at 19:00GMT", "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est", "publisher": "Newsquawk", "date": "2026-12-27"},
+    {"title": "Weekly event calendar, 27–31 December 2026", "url": "https://www.eoption.com/weekly-event-calendar-12-27-2026-12-31-2026/", "publisher": "eOption", "date": "2026-12-27"},
+    {"title": "Key market events for the week of December 28 – January 1", "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-december-28-january-1-2027/", "publisher": "Rio Times", "date": "2026-12-27"},
+    {"title": "Holiday schedule", "url": "https://www.sifma.org/resources/guides-playbook/holiday-schedule", "publisher": "SIFMA"},
+    {"title": "Trump's Canadian automotive and steel tariffs", "url": "https://www.cbsnews.com/news/trump-canadian-automotive-steel-tariffs/", "publisher": "CBS News"},
+    {"title": "Carbon border adjustment mechanism", "url": "https://www.gov.uk/government/publications/introduction-of-carbon-border-adjustment-mechanism/carbon-border-adjustment-mechanism", "publisher": "GOV.UK"},
+    {"title": "Tesla Q4 deliveries preview", "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262354240-tesla-q4-deliveries-preview-tsla-stock-381-72-pivot-477000-consensus-record-year-december-20-2026-tradingkey", "publisher": "TradingKey", "date": "2026-12-20"}
+  ]
+}
