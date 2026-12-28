@@ -1,0 +1,1136 @@
+{
+ "date": "2026-12-28",
+ "edition": "weekday",
+ "headline": "US strikes Cuba as the China chip law sinks Asian tech; Wall Street slips only 0.16%",
+ "dek": "Trump's “precision strike” on Havana's drone and missile sites, and his decision to let the China chip-curbs bill become law, hit Asian chips hardest (Hang Seng Tech −3.48%, KOSPI −2.1%). Wall Street slipped, the dollar took the haven bid and natural gas fell 12% on warm forecasts. Wednesday's FOMC minutes now test ≈85% odds of a January hike.",
+ "takeaways": [
+  "<b>S&amp;P 500 −0.16%, Nasdaq 100 −0.28%</b>: a modest dip despite the Cuba strike and the chip law. Chip-equipment makers recovered intraday (ASML +4.3%, Lam +3.8%, single source), while communication services (−1%) and megacaps led the losses.",
+  "<b>Hang Seng Tech −3.48%, KOSPI −2.1%</b>: Asia took the chip law first. SMIC fell 5.63% and Hua Hong 6.42%, and Samsung and SK hynix led Seoul lower. Beijing has pledged “resolute countermeasures”.",
+  "<b>DXY +0.33% to 106.41, USD/JPY 162.63</b>: the dollar, not Treasuries, drew the haven bid. The yen is at its weakest since late July, though no new intervention warning came. Soft 2Y and 5Y auctions held the US 10Y at 5.036%.",
+  "<b>Natural gas −12.00% to $2.75</b>: warm early-January forecasts and a storage surplus 6.6% above the 5-year average drove the drop. The January-to-February roll inflates the headline; like-for-like January fell about 10%.",
+  "<b>Bitcoin −2.16% to $48,474</b>: off a $47,644 intraday low. Long liquidations ($319.5M in 24h), a 34,358 BTC Mt. Gox wallet move and paused buying at Strategy and BitMine piled onto the risk-off tone."
+ ],
+ "sections": [
+  {
+   "id": "equities",
+   "title": "Equities",
+   "body_html": "<p>Wall Street absorbed two shocks with small losses. Before the open Trump announced a “precision strike” on a military facility and naval shipyard in Havana, aimed at Cuba's drone and missile program. He had also let the China AI-chip export bill become law without his signature, effective 1 January. The S&amp;P 500 fell 0.16% and the Nasdaq 100 0.28%, and the Russell 2000 lagged at −0.34%. Four of 11 sectors rose. Energy led (+0.5%) and communication services fell most (−1%). Tesla fell 2%, Alphabet and Meta about 1%, and Apple and Microsoft 0.6%.</p><p>Chips rebounded from the open. One source has the SOX −1.7% early and +0.8% at the close, led by equipment makers ASML, Lam and KLA. Micron fell 1.8% after the Pentagon dropped China's CXMT from its military-company list. Nvidia ended near flat but fell almost 3% after hours (CNBC). Rare-earth names jumped on retaliation risk: Critical Metals +19%, USA Rare Earth +13%. Airlines and cruise lines fell early after the FAA closed Cuban airspace to US carriers. Moderna fell 6.4%, the worst in the S&amp;P 500, with no reported cause.</p><p>Asia had traded Monday, and the dashboard's Asian closes predate it. The Nikkei fell 0.5% to 59,947, the KOSPI 2.1% to 5,139 and the Hang Seng 1.38% to 22,383, with Hang Seng Tech −3.48%. Shanghai slipped 0.11%, while India's Sensex rose 0.41% to 82,519. Europe rose for a seventh day in thin trade (STOXX 600 +0.44%, DAX +0.57%), led by Rheinmetall +3.7% and the banks; autos and Stellantis lagged. London was closed.</p>",
+   "extra_rows": [
+    {
+     "label": "Nikkei 225 (28 Dec)",
+     "value": "59,947.27",
+     "change": "−0.5%",
+     "direction": "down",
+     "note": "chip law; Kioxia sharply lower"
+    },
+    {
+     "label": "KOSPI (28 Dec)",
+     "value": "5,139.09",
+     "change": "−2.1%",
+     "direction": "down",
+     "note": "Samsung, SK hynix led"
+    },
+    {
+     "label": "Hang Seng (28 Dec)",
+     "value": "22,383",
+     "change": "−1.38%",
+     "direction": "down",
+     "note": "Hang Seng Tech −3.48% to 3,495"
+    },
+    {
+     "label": "Shanghai Composite (28 Dec)",
+     "value": "3,553",
+     "change": "−0.11%",
+     "direction": "down",
+     "note": "Shenzhen −0.34%"
+    },
+    {
+     "label": "Sensex (28 Dec)",
+     "value": "82,519.08",
+     "change": "+0.41%",
+     "direction": "up",
+     "note": "IT, banks led a recovery"
+    },
+    {
+     "label": "SMIC (HK)",
+     "change": "−5.63%",
+     "direction": "down",
+     "note": "Hua Hong −6.42%"
+    },
+    {
+     "label": "ASML (US)",
+     "change": "+4.3%",
+     "direction": "up",
+     "note": "single source; SOX +0.8%"
+    },
+    {
+     "label": "Micron",
+     "change": "−1.8%",
+     "direction": "down",
+     "note": "CXMT removed from Pentagon list"
+    },
+    {
+     "label": "Critical Metals",
+     "change": "+19%",
+     "direction": "up",
+     "note": "China rare-earth retaliation bets"
+    },
+    {
+     "label": "Moderna",
+     "change": "−6.4%",
+     "direction": "down",
+     "note": "no reported cause"
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "title": "Rates",
+   "body_html": "<p>Treasuries drew no haven bid. The US 10Y rose 0.8bp to 5.036% and the 2Y was unchanged at 4.849%, so 2s10s steepened to about 17.5bp. Both auctions were soft. The $69B 2Y stopped at 4.864%, the highest since May 2024, with bid-to-cover 2.47 against 2.65. The $70B 5Y tailed 0.8bp at 4.888% (secondary sources). Markets price 83–85% odds of a January Fed hike. The Dallas Fed manufacturing index fell to −1.9 from 6.8, while its prices-paid gauge rose to 45.8.</p><p>In Europe, the Bund 10Y held near 3.27%, close to its highest since 4 December. About 50% is priced for another ECB hike in March. The JGB 10Y rose to 2.73% (single source). The BOJ's Summary of Opinions leaned toward more hikes after December's move to 1.5%, citing the weak yen, but set no pace.</p>",
+   "extra_rows": [
+    {
+     "label": "UST 2Y",
+     "value": "4.849%",
+     "change": "0bp",
+     "direction": "flat",
+     "note": "2s10s ≈17.5bp"
+    },
+    {
+     "label": "2Y auction ($69B)",
+     "value": "4.864%",
+     "note": "highest since May 2024; cover 2.47 vs 2.65"
+    },
+    {
+     "label": "5Y auction ($70B)",
+     "value": "4.888%",
+     "note": "0.8bp tail (single secondary source)"
+    },
+    {
+     "label": "Bund 10Y",
+     "value": "3.266%",
+     "note": "intraday, up slightly; near highest since 4 Dec"
+    },
+    {
+     "label": "Gilt 10Y",
+     "value": "5.03%",
+     "change": "0bp",
+     "direction": "flat",
+     "note": "UK holiday; indicative"
+    },
+    {
+     "label": "JGB 10Y",
+     "value": "2.73%",
+     "note": "up; single source; bp change unconfirmed"
+    }
+   ]
+  },
+  {
+   "id": "fx",
+   "title": "FX",
+   "body_html": "<p>The dollar was the year-end haven. DXY rose 0.33% to 106.41, and risk currencies slid on the Cuba strike and on Beijing's pledged countermeasures to the chip law (Reuters). USD/JPY gained 0.51% to 162.63, near a 162.9 high and the yen's weakest since late July. No fresh official warning came on Monday; the last on record date from mid-December. SMBC Nikko said intervention is possible but hard to justify when the driver is dollar demand. EUR/USD was flat at 1.0675 and USD/CNY unchanged at 6.6713.</p>"
+  },
+  {
+   "id": "commodities",
+   "title": "Commodities",
+   "body_html": "<p>Natural gas fell 12.00% to $2.75, its biggest daily drop since February. The Climate Prediction Center's outlook favors a warm early January, and storage stands at 3,655 Bcf, 6.6% above the 5-year average. The January contract expires Tuesday, and like-for-like January fell about 10% intraday.</p><p>Crude eased: WTI −1.00% to $80.12, Brent −0.17% to $88.07. Hopes for US–Iran talks and the IEA's 2.5m b/d surplus for 2027 outweighed the Gulf attacks. UKMTO reported a tanker hit by a projectile off Khasab, Oman, on Sunday. Iran's army claims 11 tankers struck mines near Hormuz in two days, which is unverified. Oil gave up an early bounce on the Cuba strike.</p><p>Gold fell 1.09% to $3,607 and silver 1.53% to $42.10 on the firmer dollar and hike bets; the Cuba strike brought no haven bid. Gold sits more than 35% below January's record. StoneX sees “probably one more leg down” in metals. Copper slipped 0.66% with the LME closed.</p>",
+   "extra_rows": [
+    {
+     "label": "US gas storage (wk to 18 Dec)",
+     "value": "3,655 Bcf",
+     "note": "+227 Bcf / +6.6% vs 5-yr avg"
+    },
+    {
+     "label": "Natgas Jan contract (like-for-like)",
+     "change": "−10.2%",
+     "direction": "down",
+     "note": "intraday vs 24 Dec; expires 29 Dec"
+    }
+   ]
+  },
+  {
+   "id": "crypto",
+   "title": "Crypto",
+   "body_html": "<p>Bitcoin fell 2.16% to $48,474 after a $47,644 low on Bitstamp, giving back the move above $50,000 over Christmas. Most of the drop from Sunday's high came before the Cuba announcement, and the strike added to it. Long liquidations of $319.5M in 24h amplified the move (CoinGlass, early snapshot). Mt. Gox wallets moved 34,358 BTC (≈$1.67B) to new addresses, their first big move in six months; a transfer is not a sale. Strategy bought no bitcoin last week and BitMine paused ETH buying, which removed two steady bids. Ether fell 2.10% and Solana 1.45%. Total crypto market cap fell 3.14% in 24h to $1.79T.</p><p>Coinbase says a deposit-processing bug let attackers take corporate cash, not customer funds. On-chain trackers estimate $80–86M, which Coinbase has not confirmed. Spot BTC ETFs are set for their first year of net outflows. Monday's flow figures conflict and are not used.</p>",
+   "extra_rows": [
+    {
+     "label": "BTC liquidations (24h)",
+     "value": "$319.5M",
+     "note": "early snapshot; 93.7% longs in latest hour"
+    },
+    {
+     "label": "Mt. Gox wallet move",
+     "value": "34,358 BTC",
+     "note": "≈$1.67B; purpose unconfirmed"
+    },
+    {
+     "label": "Spot BTC ETFs (wk to 24 Dec)",
+     "value": "+$7.6M",
+     "note": "net, holiday week"
+    },
+    {
+     "label": "BTC funding (8h)",
+     "value": "−0.0031%",
+     "note": "single source; venues disagree on sign"
+    }
+   ]
+  },
+  {
+   "id": "vol-credit",
+   "title": "Volatility & credit",
+   "body_html": "<p>The VIX rose 4.12% to 15.43, still 35% below a month ago. The MOVE index jumped 7.20% to 88.69, and no reported cause explains it beyond the soft auctions and the headlines. HYG fell 0.11% and LQD 0.12%. The latest spread prints (24 December) had tightened: IG OAS 0.96% and HY OAS 3.53%.</p>",
+   "extra_rows": [
+    {
+     "label": "US IG OAS (24 Dec)",
+     "value": "0.96%",
+     "change": "−3bp 1W",
+     "direction": "down",
+     "note": "FRED; latest print"
+    },
+    {
+     "label": "US HY OAS (24 Dec)",
+     "value": "3.53%",
+     "change": "−18bp 1W",
+     "direction": "down",
+     "note": "FRED; latest print"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "title": "US launches “precision strike” on Cuba",
+   "impact": "high",
+   "body_html": "<p>US Southern Command fighter jets hit a military facility and naval shipyard in Havana that Trump said housed Cuba's drone and missile program. Trump threatened a far stronger attack if Cuba retaliates. He told the WSJ no more strikes are expected, but also said “Phase 1” is “not the end” (NBC). The FAA closed Cuban airspace to US carriers. Markets dipped briefly, with the dollar the main haven.</p>"
+  },
+  {
+   "title": "China chip-curbs bill set to become law; Asian tech slides",
+   "impact": "high",
+   "body_html": "<p>Trump will neither sign nor veto the bill, so it becomes law by 1 January. China's Commerce Ministry vowed countermeasures, casting doubt on the Busan truce. Hang Seng Tech fell 3.48% and the KOSPI 2.1%. Beijing has not acted; a rare-earth ban is still only reported as under consideration.</p>"
+  },
+  {
+   "title": "Soft 2Y and 5Y auctions keep the 10Y above 5%",
+   "impact": "medium",
+   "body_html": "<p>The 2Y stopped at 4.864%, the highest since May 2024, with weaker cover, and the 5Y tailed. Supply plus ≈85% January hike pricing kept Treasuries from rallying on the strike.</p>"
+  },
+  {
+   "title": "Gulf tanker attacks continue as US–Iran talks hopes cap crude",
+   "impact": "medium",
+   "body_html": "<p>UKMTO confirmed a projectile strike on a tanker off Oman on Sunday. Iran's claim that 11 tankers hit mines is unverified. Tehran has not answered the US offer of direct talks and set seven conditions. Brent held near $88.</p>"
+  },
+  {
+   "title": "Natural gas has its biggest daily drop since February",
+   "impact": "medium",
+   "body_html": "<p>Warm early-January forecasts and ample storage pushed Henry Hub down 12% to $2.75, and gas producers EQT (−3.6%) and Expand Energy (−4.4%) fell with it.</p>"
+  },
+  {
+   "title": "Pentagon drops China's CXMT from its military list",
+   "impact": "low",
+   "body_html": "<p>The removal weighed on Micron (−1.8%) and memory peers. Export controls on CXMT are unchanged (Seeking Alpha).</p>"
+  }
+ ],
+ "calendar_include": [
+  "fxs:77bb9962-9137-4a9e-b0eb-20c745a0c548",
+  "fxs:c284b768-1462-4025-bb2d-9c2408acc0e4",
+  "fxs:80b60a6c-38b9-4479-a336-a8935ce75f3b",
+  "fxs:0a3b2a6a-1eb0-45e7-b9eb-60b697859588"
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-29",
+   "time_utc": "",
+   "region": "US",
+   "event": "NYMEX January natural gas contract expires",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "date": "2026-12-30",
+   "time_utc": "15:30",
+   "region": "US",
+   "event": "EIA weekly petroleum status report (third-party calendars)",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "date": "2026-12-30",
+   "time_utc": "",
+   "region": "Crypto",
+   "event": "Token unlock: Lighter (LIT) ≈$34.4M",
+   "consensus": "",
+   "prior": "",
+   "importance": "low"
+  },
+  {
+   "date": "2026-12-31",
+   "time_utc": "",
+   "region": "US",
+   "event": "EIA natural gas storage report (moved for holiday, per one source)",
+   "consensus": "",
+   "prior": "−101 Bcf",
+   "importance": "medium"
+  },
+  {
+   "date": "2026-12-31",
+   "time_utc": "19:00",
+   "region": "US",
+   "event": "US bond market early close; stocks trade a full day",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "date": "2026-12-31",
+   "time_utc": "00:00",
+   "region": "Crypto",
+   "event": "Token unlock: Hedera ≈3.83bn HBAR (≈$198M) (single source)",
+   "consensus": "",
+   "prior": "",
+   "importance": "low"
+  },
+  {
+   "date": "2026-12-31",
+   "time_utc": "",
+   "region": "RU",
+   "event": "US-brokered Russia–Ukraine New Year ceasefire, 31 Dec–2 Jan (single source)",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "date": "2027-01-01",
+   "time_utc": "",
+   "region": "US",
+   "event": "China chip export curbs become law; US markets closed",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "date": "2027-01-01",
+   "time_utc": "",
+   "region": "Global",
+   "event": "Iran's Hormuz ban on ships calling at Israeli ports takes effect",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "date": "2027-01-01",
+   "time_utc": "",
+   "region": "CN",
+   "event": "China cuts import tariffs on 936 products",
+   "consensus": "",
+   "prior": "",
+   "importance": "low"
+  },
+  {
+   "date": "2027-01-02",
+   "time_utc": "",
+   "region": "US",
+   "event": "Tesla Q4 deliveries (date unconfirmed; consensus Visible Alpha)",
+   "consensus": "479,600",
+   "prior": "418,227",
+   "importance": "medium"
+  },
+  {
+   "date": "2027-01-02",
+   "time_utc": "",
+   "region": "Crypto",
+   "event": "Token unlock: Bitway (BTW) ≈$55.8M, 10.19% of market cap; week's unlocks ≈$250M",
+   "consensus": "",
+   "prior": "",
+   "importance": "low"
+  },
+  {
+   "date": "2027-01-03",
+   "time_utc": "",
+   "region": "US",
+   "event": "New US Congress convenes",
+   "consensus": "",
+   "prior": "",
+   "importance": "low"
+  }
+ ],
+ "outlook": {
+  "horizon": "Year-end, 29–31 Dec",
+  "summary_html": "<p>Three days remain in 2026, and four catalysts compete in thin trade. <b>China's answer to the chip law</b> is the biggest equity risk: Asia has priced some of it, but rare-earth curbs would hit chips and the yuan. <b>Wednesday's FOMC minutes</b> decide whether the ≈85% January hike pricing grows into a series, which would push up the dollar and USD/JPY and weigh on gold and bitcoin. <b>Gulf tanker attacks</b> and the 1 January Hormuz ban keep a floor under Brent despite the glut. <b>Cuba</b> is the wildcard: a second strike or retaliation would extend the dollar's haven bid. The risks compound for the yen: a hawkish read plus haven dollar demand could push USD/JPY through 163 into intervention territory.</p>",
+  "net": [
+   {
+    "key": "USDJPY",
+    "lean": "up",
+    "event": "fed-hike-pricing",
+    "level": "163.00",
+    "why": "Round number above the 162.9 high; the intervention-risk zone"
+   },
+   {
+    "key": "NDX",
+    "lean": "two-way",
+    "event": "chip-curbs",
+    "level": "27,500",
+    "why": "Mid-December support; a break needs Chinese retaliation"
+   },
+   {
+    "key": "BRENT",
+    "lean": "flat",
+    "event": "iran-oil",
+    "level": "$86–90",
+    "why": "Range between glut and attack risk; 1 Jan Hormuz ban is the test"
+   },
+   {
+    "key": "GOLD",
+    "lean": "down",
+    "event": "fed-hike-pricing",
+    "level": "$3,550",
+    "why": "Next support below; no haven bid even on the Cuba strike"
+   },
+   {
+    "key": "NATGAS",
+    "lean": "down",
+    "event": "iran-oil",
+    "level": "$2.50",
+    "why": "Round number; warm January forecasts plus storage surplus"
+   },
+   {
+    "key": "BTC",
+    "lean": "two-way",
+    "event": "fed-hike-pricing",
+    "level": "$47,500",
+    "why": "Near Monday's $47,644 low; $50,000 is the cap"
+   },
+   {
+    "key": "DXY",
+    "lean": "up",
+    "event": "cuba-strike",
+    "level": "107.00",
+    "why": "Round number; haven plus Fed-hike support"
+   }
+  ],
+  "events": [
+   {
+    "id": "chip-curbs",
+    "title": "Chip export law and China's response",
+    "when": "2027-01-01",
+    "time_utc": "",
+    "resolves": "China's announced countermeasures, or none by the 1 January effective date",
+    "why": "Asian chips already sold off; rare-earth curbs would spread the hit to US semis and CNY.",
+    "scenarios": [
+     {
+      "id": "measured-response",
+      "name": "Law takes effect; China answers with measured steps",
+      "probability": "52%",
+      "body_html": "<p>MOFCOM names targeted entities or probes without touching rare earths. Confirmed by a statement that leaves the Busan truce formally in place.</p>"
+     },
+     {
+      "id": "rare-earth-retaliation",
+      "name": "China curbs rare-earth exports",
+      "probability": "30%",
+      "body_html": "<p>Beijing ends the rare-earth suspension early or announces new licensing. Confirmed by an official MOFCOM notice.</p>"
+     },
+     {
+      "id": "selloff-fades",
+      "name": "China holds fire under the truce; chips recover",
+      "probability": "18%",
+      "body_html": "<p>No action before year-end, and Hang Seng Tech recoups Monday's loss.</p>"
+     }
+    ],
+    "assets": [
+     {
+      "key": "NDX",
+      "moves": {
+       "measured-response": {
+        "dir": "flat",
+        "target": "27,600–28,100"
+       },
+       "rare-earth-retaliation": {
+        "dir": "down",
+        "target": "<27,300"
+       },
+       "selloff-fades": {
+        "dir": "up",
+        "target": ">28,100"
+       }
+      }
+     },
+     {
+      "key": "USDCNY",
+      "moves": {
+       "measured-response": {
+        "dir": "flat",
+        "target": "6.66–6.69"
+       },
+       "rare-earth-retaliation": {
+        "dir": "up",
+        "target": ">6.70"
+       },
+       "selloff-fades": {
+        "dir": "down",
+        "target": "<6.66"
+       }
+      }
+     },
+     {
+      "label": "Hang Seng Tech",
+      "moves": {
+       "measured-response": {
+        "dir": "flat"
+       },
+       "rare-earth-retaliation": {
+        "dir": "down"
+       },
+       "selloff-fades": {
+        "dir": "up",
+        "target": ">3,600"
+       }
+      }
+     },
+     {
+      "label": "Rare-earth miners (MP, USAR)",
+      "moves": {
+       "measured-response": {
+        "dir": "flat"
+       },
+       "rare-earth-retaliation": {
+        "dir": "up"
+       },
+       "selloff-fades": {
+        "dir": "down"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "fed-hike-pricing",
+    "title": "FOMC minutes vs ≈85% January hike pricing",
+    "when": "2026-12-30",
+    "time_utc": "19:00",
+    "resolves": "",
+    "why": "Front-end pricing, the dollar and the yen all hinge on whether the minutes back a series of hikes.",
+    "scenarios": [
+     {
+      "id": "minutes-confirm",
+      "name": "Minutes back a January hike; pricing holds",
+      "probability": "52%",
+      "body_html": "<p>Most participants see a further hike as likely soon. Odds stay 80–90%.</p>"
+     },
+     {
+      "id": "minutes-hawkish",
+      "name": "Minutes signal a series of hikes",
+      "probability": "30%",
+      "body_html": "<p>Language on several hikes or upside inflation risks. The UST 2Y tops 4.90%.</p>"
+     },
+     {
+      "id": "minutes-dovish",
+      "name": "Minutes show doubts about January",
+      "probability": "18%",
+      "body_html": "<p>Several participants favor waiting. January odds fall below 70%.</p>"
+     }
+    ],
+    "assets": [
+     {
+      "label": "UST 2Y",
+      "moves": {
+       "minutes-confirm": {
+        "dir": "flat",
+        "target": "4.82–4.88%"
+       },
+       "minutes-hawkish": {
+        "dir": "up",
+        "target": ">4.90%"
+       },
+       "minutes-dovish": {
+        "dir": "down",
+        "target": "<4.78%"
+       }
+      }
+     },
+     {
+      "key": "USDJPY",
+      "moves": {
+       "minutes-confirm": {
+        "dir": "flat",
+        "target": "162–163"
+       },
+       "minutes-hawkish": {
+        "dir": "up",
+        "target": ">163"
+       },
+       "minutes-dovish": {
+        "dir": "down",
+        "target": "<161.5"
+       }
+      }
+     },
+     {
+      "key": "GOLD",
+      "moves": {
+       "minutes-confirm": {
+        "dir": "flat",
+        "target": "$3,570–3,650"
+       },
+       "minutes-hawkish": {
+        "dir": "down",
+        "target": "<$3,550"
+       },
+       "minutes-dovish": {
+        "dir": "up",
+        "target": ">$3,680"
+       }
+      }
+     },
+     {
+      "key": "BTC",
+      "moves": {
+       "minutes-confirm": {
+        "dir": "flat"
+       },
+       "minutes-hawkish": {
+        "dir": "down",
+        "target": "<$47,000"
+       },
+       "minutes-dovish": {
+        "dir": "up",
+        "target": ">$50,000"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "iran-oil",
+    "title": "Gulf tanker attacks vs a building oil glut",
+    "when": "ongoing",
+    "time_utc": "",
+    "resolves": "a verified supply loss, Iran's reply to the US talks offer, or the 1 January Hormuz ban passing without incident",
+    "why": "Attacks keep a premium in Brent while the IEA's 2.5m b/d 2027 surplus pulls it down.",
+    "scenarios": [
+     {
+      "id": "truce-hopes-hold",
+      "name": "Flows hold despite attacks; Brent drifts lower",
+      "probability": "50%",
+      "body_html": "<p>Shipping continues and the attacks stay isolated. Brent settles below $87.</p>"
+     },
+     {
+      "id": "premium-returns",
+      "name": "A supply hit or new strikes bring the risk premium back",
+      "probability": "40%",
+      "body_html": "<p>A confirmed mine strike, a disruption from the ban or new military action. Brent tops $90.</p>"
+     },
+     {
+      "id": "deal-confirmed",
+      "name": "De-escalation confirmed; crude breaks lower",
+      "probability": "10%",
+      "body_html": "<p>Tehran accepts direct talks. Brent drops below $85.</p>"
+     }
+    ],
+    "assets": [
+     {
+      "key": "BRENT",
+      "moves": {
+       "truce-hopes-hold": {
+        "dir": "down",
+        "target": "$85–87"
+       },
+       "premium-returns": {
+        "dir": "up",
+        "target": "$90–94"
+       },
+       "deal-confirmed": {
+        "dir": "down",
+        "target": "<$85"
+       }
+      }
+     },
+     {
+      "key": "WTI",
+      "moves": {
+       "truce-hopes-hold": {
+        "dir": "down",
+        "target": "$77–80"
+       },
+       "premium-returns": {
+        "dir": "up",
+        "target": ">$83"
+       },
+       "deal-confirmed": {
+        "dir": "down",
+        "target": "<$77"
+       }
+      }
+     },
+     {
+      "label": "Tanker equities",
+      "moves": {
+       "truce-hopes-hold": {
+        "dir": "flat"
+       },
+       "premium-returns": {
+        "dir": "up"
+       },
+       "deal-confirmed": {
+        "dir": "down"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "cuba-strike",
+    "title": "Cuba strike: one-off or campaign?",
+    "when": "ongoing",
+    "time_utc": "",
+    "resolves": "a second US strike or Cuban retaliation, or a week with neither",
+    "why": "Markets treated the strike as contained; escalation would extend the dollar's haven bid and hit travel stocks.",
+    "scenarios": [
+     {
+      "id": "contained",
+      "name": "No further strikes; markets look through it",
+      "probability": "55%",
+      "body_html": "<p>Trump's “no more strikes expected” line holds. Airlines recover.</p>"
+     },
+     {
+      "id": "phase-two",
+      "name": "US launches further strikes",
+      "probability": "35%",
+      "body_html": "<p>A “Phase 2” announcement or new target set. The dollar and oil rise, and equities dip again.</p>"
+     },
+     {
+      "id": "retaliation",
+      "name": "Cuba or allies retaliate",
+      "probability": "10%",
+      "body_html": "<p>An attack on US assets, such as Guantánamo, or shipping. Broad risk-off, with the VIX above 20.</p>"
+     }
+    ],
+    "assets": [
+     {
+      "key": "DXY",
+      "moves": {
+       "contained": {
+        "dir": "flat",
+        "target": "106–106.7"
+       },
+       "phase-two": {
+        "dir": "up",
+        "target": ">107"
+       },
+       "retaliation": {
+        "dir": "up",
+        "target": ">107.5"
+       }
+      }
+     },
+     {
+      "key": "VIX",
+      "moves": {
+       "contained": {
+        "dir": "down",
+        "target": "<15"
+       },
+       "phase-two": {
+        "dir": "up",
+        "target": "16–19"
+       },
+       "retaliation": {
+        "dir": "up",
+        "target": ">20"
+       }
+      }
+     },
+     {
+      "key": "SPX",
+      "moves": {
+       "contained": {
+        "dir": "up",
+        "target": ">7,430"
+       },
+       "phase-two": {
+        "dir": "down",
+        "target": "7,300–7,400"
+       },
+       "retaliation": {
+        "dir": "down",
+        "target": "<7,300"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "calls": [
+   {
+    "id": "20261228-1",
+    "text": "USD/JPY ends the year at or above 162.00",
+    "horizon": "week",
+    "check": "USDJPY >= 162 on 2026-12-31",
+    "event": "fed-hike-pricing"
+   },
+   {
+    "id": "20261228-2",
+    "text": "Natural gas ends the year below $3.00",
+    "horizon": "week",
+    "check": "NATGAS < 3.00 on 2026-12-31",
+    "event": "iran-oil"
+   },
+   {
+    "id": "20261228-3",
+    "text": "The S&P 500 ends the year at or above 7,350",
+    "horizon": "week",
+    "check": "SPX >= 7350 on 2026-12-31",
+    "event": "cuba-strike"
+   },
+   {
+    "id": "20261228-4",
+    "text": "Gold ends the year below $3,650",
+    "horizon": "week",
+    "check": "GOLD < 3650 on 2026-12-31",
+    "event": "fed-hike-pricing"
+   },
+   {
+    "id": "20261228-5",
+    "text": "Brent ends the year at or above $86",
+    "horizon": "week",
+    "check": "BRENT >= 86 on 2026-12-31",
+    "event": "iran-oil"
+   }
+  ]
+ },
+ "scorecard": {
+  "wrap_date": "2026-12-27",
+  "items": [
+   {
+    "id": "20261227-1",
+    "text": "The Nasdaq 100 ends the year below 28,000",
+    "result": "pending",
+    "note": "27,924.63 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "NDX < 28000 on 2026-12-31"
+   },
+   {
+    "id": "20261227-2",
+    "text": "USD/CNY ends the year at or above 6.67",
+    "result": "pending",
+    "note": "6.6713 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "USDCNY >= 6.67 on 2026-12-31"
+   },
+   {
+    "id": "20261227-3",
+    "text": "WTI ends the year below $82",
+    "result": "pending",
+    "note": "$80.12 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "WTI < 82 on 2026-12-31"
+   },
+   {
+    "id": "20261227-4",
+    "text": "Bitcoin ends the year below $52,000",
+    "result": "pending",
+    "note": "$48,474 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "BTC < 52000 on 2026-12-31"
+   },
+   {
+    "id": "20261225-1",
+    "text": "The Nasdaq 100 ends the year below 28,300",
+    "result": "pending",
+    "note": "27,924.63 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "NDX < 28300 on 2026-12-31"
+   },
+   {
+    "id": "20261225-2",
+    "text": "Brent ends the year at or above $88",
+    "result": "pending",
+    "note": "$88.07 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "BRENT >= 88 on 2026-12-31"
+   },
+   {
+    "id": "20261225-3",
+    "text": "USD/JPY ends the year at or above 160.50",
+    "result": "pending",
+    "note": "162.63 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "USDJPY >= 160.5 on 2026-12-31"
+   },
+   {
+    "id": "20261225-4",
+    "text": "Bitcoin ends the year at or above $48,000",
+    "result": "pending",
+    "note": "$48,474 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "BTC >= 48000 on 2026-12-31"
+   },
+   {
+    "id": "20261224-1",
+    "text": "The S&P 500 ends the year at or above 7,400",
+    "result": "pending",
+    "note": "7,418.97 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "SPX >= 7400 on 2026-12-31"
+   },
+   {
+    "id": "20261224-2",
+    "text": "The VIX ends the year below 17",
+    "result": "pending",
+    "note": "15.43 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "VIX < 17 on 2026-12-31"
+   },
+   {
+    "id": "20261224-3",
+    "text": "Bitcoin holds $45,000 through year-end",
+    "result": "pending",
+    "note": "$48,474 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "BTC >= 45000 on 2026-12-31"
+   },
+   {
+    "id": "20261224-4",
+    "text": "WTI ends the year below $84",
+    "result": "pending",
+    "note": "$80.12 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "WTI < 84 on 2026-12-31"
+   },
+   {
+    "id": "20261224-5",
+    "text": "Gold ends the year below $3,750",
+    "result": "pending",
+    "note": "$3,607 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "GOLD < 3750 on 2026-12-31"
+   },
+   {
+    "id": "20261223-1",
+    "text": "Brent holds $85 through year-end",
+    "result": "pending",
+    "note": "$88.07 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "BRENT >= 85 on 2026-12-31"
+   },
+   {
+    "id": "20261223-2",
+    "text": "The Nasdaq 100 ends the year above 27,500",
+    "result": "pending",
+    "note": "27,924.63 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "NDX >= 27500 on 2026-12-31"
+   },
+   {
+    "id": "20261223-3",
+    "text": "The S&P 500 ends the year at or above 7,300",
+    "result": "pending",
+    "note": "7,418.97 on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "SPX >= 7300 on 2026-12-31"
+   },
+   {
+    "id": "20261223-4",
+    "text": "The US 10Y ends the year at or above 5.00%",
+    "result": "pending",
+    "note": "5.036% on 28 Dec; on track. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "US10Y >= 5.00 on 2026-12-31"
+   },
+   {
+    "id": "20261223-5",
+    "text": "USD/JPY ends the year below 162.50",
+    "result": "pending",
+    "note": "162.63 on 28 Dec; currently failing. Resolves 31 Dec.",
+    "horizon": "week",
+    "check": "USDJPY < 162.5 on 2026-12-31"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "publisher": "CNBC",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Live updates: Trump says Phase 1 of military strikes on Cuba ‘is not the end’",
+   "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+   "publisher": "NBC News",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Stock futures slip after Trump says U.S. struck Cuba drone program",
+   "url": "https://qz.com/stock-futures-slip-trump-us-strike-cuba-drone-program-122826",
+   "publisher": "Quartz",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Stock market today, 28 December",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
+   "publisher": "TheStreet",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Stocks slip as tensions with Cuba and new AI chip export curbs weigh on tech",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/",
+   "publisher": "Motley Fool",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Asian stocks sink as Trump to allow chip bill",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html",
+   "publisher": "Yahoo Finance",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Hong Kong tech stocks slide as trading resumes after Christmas holiday",
+   "url": "https://www.thestandard.com.hk/finance/article/352482/Hong-Kong-tech-stocks-slide-as-trading-resumes-after-Christmas-holiday",
+   "publisher": "The Standard",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "European stocks close higher again",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html",
+   "publisher": "Yahoo Finance",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Closing bell: Sensex and Nifty finish higher",
+   "url": "https://www.kotakneo.com/news/market-news/closing-bell-28-december-2026-bse-sensex-and-nifty-50-finish-higher-after-recovering-from-early-losses/",
+   "publisher": "Kotak Neo",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "US removes China's CXMT from Pentagon list; Micron slides",
+   "url": "https://seekingalpha.com/news/4686970-us-removes-chinas-cxmt-from-pentagon-list-of-chinese-military-companies-micron-slides",
+   "publisher": "Seeking Alpha",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Euro yields ease off 3-week highs as tech friction and softer oil buoy",
+   "url": "https://in.investing.com/news/stock-market-news/euro-yields-ease-off-3week-highs-as-tech-friction-and-softer-oil-buoy-5773282",
+   "publisher": "Investing.com",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Risk-sensitive currencies slide on chip curbs",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html",
+   "publisher": "Reuters via Yahoo",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Euro zone yields hold steady, all eyes on fallout from US strikes on Cuba",
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba/",
+   "publisher": "BNN Bloomberg/Reuters",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Treasury sells $139 billion of notes; demand thins",
+   "url": "https://dailyletter.us/story/treasury-sells-139-billion-dollars-notes-4-864-4-888-percent-demand-thins",
+   "publisher": "Daily Letter",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Texas Manufacturing Outlook Survey, December 2026",
+   "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
+   "publisher": "Dallas Fed",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "BOJ opinions: weak yen bolstered case for December hike",
+   "url": "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/",
+   "publisher": "investingLive",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "ICE BofA US High Yield OAS",
+   "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "publisher": "FRED",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Natural gas sinks 10% on warm January forecast",
+   "url": "https://thecompanychronicle.com/story/natural-gas-sinks-10-percent-warm-january-forecast-december-28-2026",
+   "publisher": "The Company Chronicle",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+   "url": "https://www.arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003",
+   "publisher": "Arab News/Reuters",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Brent crude near $90 on Iran talks, Hormuz tankers",
+   "url": "https://www.riotimesonline.com/brent-crude-near-us90-iran-talks-hormuz-tankers",
+   "publisher": "Rio Times",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Gold, silver slip on dollar and Fed bets",
+   "url": "https://www.el-balad.com/17080566",
+   "publisher": "El-Balad/Reuters",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Bitcoin falls below $48,000 as US announces Cuba strike",
+   "url": "https://ethnews.com/bitcoin-falls-below-48000-as-us-announces-cuba-strike/",
+   "publisher": "ETHNews",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Mt. Gox wallets move 34,358 BTC",
+   "url": "https://cryptonews.net/news/bitcoin/33956481/",
+   "publisher": "cryptonews.net",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Strategy makes no bitcoin purchases, buys back STRC",
+   "url": "https://cryptonews.com/news/strategy-no-bitcoin-purchases-strc-buyback",
+   "publisher": "Cryptonews",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "BitMine pauses ETH buying after reaching 5% target",
+   "url": "https://www.fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-bitmine-pauses-eth-buying-after-reaching-5-target-202612282007",
+   "publisher": "FXStreet",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Coinbase confirms deposit-processing exploit",
+   "url": "https://financefeeds.com/coinbase-confirms-deposit-processing-exploit-as-on-chain-estimates-put-losses-at-86-million/",
+   "publisher": "FinanceFeeds",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Trump won't sign AI chip export bill",
+   "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+   "publisher": "NBC News",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Tesla Q4 2026 deliveries preview",
+   "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
+   "publisher": "Electrek",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Token unlocks this week",
+   "url": "https://www.tokenpost.com/news/investing/82974",
+   "publisher": "TokenPost",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Week ahead: Fed minutes, Tesla deliveries",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262362136-week-ahead-fed-minutes-tesla-deliveries-spacex-launches-year-end-options-roll-tradingkey",
+   "publisher": "TradingKey",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Five major geopolitical events to watch next week",
+   "url": "https://news.az/news/five-major-geopolitical-events-to-watch-next-week",
+   "publisher": "News.az",
+   "date": "2026-12-27"
+  }
+ ]
+}
