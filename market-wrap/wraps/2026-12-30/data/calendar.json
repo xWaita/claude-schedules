@@ -1,0 +1,575 @@
+{
+ "date": "2026-12-30",
+ "rows": [
+  {
+   "id": "fxs:a15c453e-4388-48ef-a31c-d6f672ef4b51",
+   "date": "2026-12-30",
+   "time_utc": "08:00",
+   "region": "ES",
+   "event": "Harmonized Index of Consumer Prices (YoY)",
+   "consensus": "3.9%",
+   "prior": "4.1%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:18d1046c-d5ee-499c-8b73-37d300b4a3ba",
+   "date": "2026-12-30",
+   "time_utc": "09:00",
+   "region": "CH",
+   "event": "ZEW Survey \u2013 Expectations",
+   "consensus": "",
+   "prior": "2.3",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:80b60a6c-38b9-4479-a336-a8935ce75f3b",
+   "date": "2026-12-30",
+   "time_utc": "14:45",
+   "region": "US",
+   "event": "Chicago PMI",
+   "consensus": "56.6",
+   "prior": "57.4",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:6c64cbb4-5d70-4064-a298-5880763fe0b5",
+   "date": "2026-12-30",
+   "time_utc": "19:00",
+   "region": "US",
+   "event": "FOMC Minutes",
+   "consensus": "",
+   "prior": "",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:3aae80e0-5503-44fc-b71a-4125c4bd4c4e",
+   "date": "2026-12-31",
+   "time_utc": "01:30",
+   "region": "CN",
+   "event": "NBS Manufacturing PMI",
+   "consensus": "49.5",
+   "prior": "49.4",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:aedc2caf-9ad9-495b-a890-b66792bcca55",
+   "date": "2026-12-31",
+   "time_utc": "01:30",
+   "region": "CN",
+   "event": "NBS Non-Manufacturing PMI",
+   "consensus": "49.7",
+   "prior": "49.7",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:0a3b2a6a-1eb0-45e7-b9eb-60b697859588",
+   "date": "2026-12-31",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Initial Jobless Claims",
+   "consensus": "185.0",
+   "prior": "181.0",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:66df0ae2-b422-47a0-9d37-fc933eca387b",
+   "date": "2027-01-04",
+   "time_utc": "01:45",
+   "region": "CN",
+   "event": "RatingDog Manufacturing PMI",
+   "consensus": "",
+   "prior": "51.6",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:d23a16c9-148a-4d03-afa1-e9d504052d39",
+   "date": "2027-01-04",
+   "time_utc": "05:00",
+   "region": "IN",
+   "event": "HSBC Manufacturing PMI",
+   "consensus": "",
+   "prior": "56.5",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:9b7aee4b-815a-4e90-be69-95eb78283192",
+   "date": "2027-01-04",
+   "time_utc": "07:00",
+   "region": "TR",
+   "event": "Consumer Price Index (YoY)",
+   "consensus": "29.8%",
+   "prior": "30.08%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:5d60333d-b543-44cf-b7f7-eab765f8c0a6",
+   "date": "2027-01-04",
+   "time_utc": "07:30",
+   "region": "CH",
+   "event": "Real Retail Sales (YoY)",
+   "consensus": "",
+   "prior": "3.8%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:6c3857f1-4140-4620-a35b-788e439732ff",
+   "date": "2027-01-04",
+   "time_utc": "08:15",
+   "region": "ES",
+   "event": "HCOB Manufacturing PMI",
+   "consensus": "",
+   "prior": "52.3",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:f3f9be13-242f-4544-8db5-e8e6d961a84f",
+   "date": "2027-01-04",
+   "time_utc": "08:45",
+   "region": "IT",
+   "event": "HCOB Manufacturing PMI",
+   "consensus": "",
+   "prior": "50.6",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:30189c10-1164-4807-9937-2696d63a4731",
+   "date": "2027-01-04",
+   "time_utc": "08:55",
+   "region": "DE",
+   "event": "HCOB Manufacturing PMI",
+   "consensus": "",
+   "prior": "52.1",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:12c2d994-32cb-4c60-b0b0-b5e01e1e7d4d",
+   "date": "2027-01-04",
+   "time_utc": "09:30",
+   "region": "EZ",
+   "event": "Sentix Investor Confidence",
+   "consensus": "",
+   "prior": "0.7",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:96a3bc65-9d69-408f-9be0-08f1e0899f61",
+   "date": "2027-01-04",
+   "time_utc": "14:00",
+   "region": "IL",
+   "event": "BoI Interest Rate Decision",
+   "consensus": "",
+   "prior": "3.25%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:ab58410c-dc1f-4f8f-b816-1d16ac7ab534",
+   "date": "2027-01-04",
+   "time_utc": "14:30",
+   "region": "CA",
+   "event": "S&P Global Manufacturing PMI",
+   "consensus": "",
+   "prior": "50.1",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:c3c23082-edfc-4f82-91c8-14d65778bf93",
+   "date": "2027-01-05",
+   "time_utc": "00:01",
+   "region": "UK",
+   "event": "BRC Like-For-Like Retail Sales (YoY)",
+   "consensus": "",
+   "prior": "0.2%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:2944034f-2d4e-45e5-99c3-d5ccef9badbf",
+   "date": "2027-01-05",
+   "time_utc": "03:35",
+   "region": "JP",
+   "event": "10-y Bond Auction",
+   "consensus": "",
+   "prior": "2.779%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:f3a678fd-7fa9-4899-ab81-91809375ff65",
+   "date": "2027-01-05",
+   "time_utc": "07:30",
+   "region": "CH",
+   "event": "Consumer Price Index (MoM)",
+   "consensus": "",
+   "prior": "\u22120.3%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:1940e064-8bfc-4210-92ae-d0c9ecd81b1b",
+   "date": "2027-01-05",
+   "time_utc": "07:30",
+   "region": "CH",
+   "event": "Consumer Price Index (YoY)",
+   "consensus": "1.3%",
+   "prior": "1.4%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:a6753f8f-7c27-4885-94cd-f693f8521580",
+   "date": "2027-01-05",
+   "time_utc": "07:45",
+   "region": "FR",
+   "event": "Consumer Price Index (EU norm) (YoY)",
+   "consensus": "",
+   "prior": "3.1%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:85c35464-dc45-4dd3-abbf-8f6bde9b8c5c",
+   "date": "2027-01-05",
+   "time_utc": "08:55",
+   "region": "DE",
+   "event": "Unemployment Change",
+   "consensus": "",
+   "prior": "9.0",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:0d0334fb-e17e-4394-9f97-b243570c6ba4",
+   "date": "2027-01-05",
+   "time_utc": "08:55",
+   "region": "DE",
+   "event": "Unemployment Rate s.a.",
+   "consensus": "",
+   "prior": "6.4%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:f265e663-667d-4336-9722-b2337d5f38b4",
+   "date": "2027-01-05",
+   "time_utc": "10:00",
+   "region": "IT",
+   "event": "Consumer Price Index (EU Norm) (YoY)",
+   "consensus": "",
+   "prior": "5.6%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:11d2b0a8-060f-4730-8d8f-a8adb4e9c4f2",
+   "date": "2027-01-05",
+   "time_utc": "10:00",
+   "region": "IT",
+   "event": "Consumer Price Index (YoY)",
+   "consensus": "",
+   "prior": "5.4%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:634ac09f-a9e1-4139-aa52-f5173904d720",
+   "date": "2027-01-05",
+   "time_utc": "13:00",
+   "region": "DE",
+   "event": "Consumer Price Index (MoM)",
+   "consensus": "",
+   "prior": "\u22120.5%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:10dccf06-010a-47e0-a6b8-a60f865bfb88",
+   "date": "2027-01-05",
+   "time_utc": "13:00",
+   "region": "DE",
+   "event": "Consumer Price Index (YoY)",
+   "consensus": "",
+   "prior": "2.6%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:26eaa3c9-91ff-48cf-b3ab-e2494e2cd838",
+   "date": "2027-01-05",
+   "time_utc": "13:00",
+   "region": "DE",
+   "event": "Harmonized Index of Consumer Prices (MoM)",
+   "consensus": "",
+   "prior": "\u22120.6%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:655e730b-ba4d-4a83-a0df-be78d1ebfa5c",
+   "date": "2027-01-05",
+   "time_utc": "13:00",
+   "region": "DE",
+   "event": "Harmonized Index of Consumer Prices (YoY)",
+   "consensus": "",
+   "prior": "2.7%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:32059714-d592-49b8-bd74-eb242994f4ce",
+   "date": "2027-01-05",
+   "time_utc": "15:00",
+   "region": "US",
+   "event": "ISM Manufacturing Employment Index",
+   "consensus": "",
+   "prior": "54.2",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:aa5d6a14-d213-4ec0-ba62-f26596db3c2d",
+   "date": "2027-01-05",
+   "time_utc": "15:00",
+   "region": "US",
+   "event": "ISM Manufacturing New Orders Index",
+   "consensus": "",
+   "prior": "56.9",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:11142892-63d4-4722-993a-052125f49c2a",
+   "date": "2027-01-05",
+   "time_utc": "15:00",
+   "region": "US",
+   "event": "ISM Manufacturing PMI",
+   "consensus": "55.1",
+   "prior": "55.4",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:01ee7c7e-2e50-40b8-ba5a-52e00f999f98",
+   "date": "2027-01-05",
+   "time_utc": "15:00",
+   "region": "US",
+   "event": "ISM Manufacturing Prices Paid",
+   "consensus": "69.5",
+   "prior": "70.2",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:6acaa0c9-2418-4f73-968e-c6237bfd449c",
+   "date": "2027-01-05",
+   "time_utc": "15:00",
+   "region": "US",
+   "event": "JOLTS Job Openings",
+   "consensus": "7.75",
+   "prior": "7.739",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:9c7fdd01-c359-41e2-816d-c70b7d836503",
+   "date": "2027-01-05",
+   "time_utc": "22:00",
+   "region": "AU",
+   "event": "S&P Global Composite PMI",
+   "consensus": "",
+   "prior": "42.4",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:53af9f42-12e7-442f-827b-f53ba9f23100",
+   "date": "2027-01-05",
+   "time_utc": "22:00",
+   "region": "AU",
+   "event": "S&P Global Services PMI",
+   "consensus": "",
+   "prior": "42.4",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:5ea7bbec-0f64-46b0-b4a8-c8104444c689",
+   "date": "2027-01-06",
+   "time_utc": "00:30",
+   "region": "AU",
+   "event": "Consumer Price Index (MoM)",
+   "consensus": "",
+   "prior": "0.5%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:2339ea18-73bb-4049-abc2-a262063c0520",
+   "date": "2027-01-06",
+   "time_utc": "00:30",
+   "region": "AU",
+   "event": "Consumer Price Index (YoY)",
+   "consensus": "4.5%",
+   "prior": "4.9%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:7f4d6087-651c-4ce4-9252-36a228375be7",
+   "date": "2027-01-06",
+   "time_utc": "00:30",
+   "region": "AU",
+   "event": "Trimmed Mean CPI (MoM)",
+   "consensus": "",
+   "prior": "0.5%",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:9f7376bd-57d0-4698-a385-19a4df822afe",
+   "date": "2027-01-06",
+   "time_utc": "00:30",
+   "region": "AU",
+   "event": "Trimmed Mean CPI (YoY)",
+   "consensus": "",
+   "prior": "3.8%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:cac81470-8dad-4ab7-86d5-7b7077931bb9",
+   "date": "2027-01-06",
+   "time_utc": "01:45",
+   "region": "CN",
+   "event": "RatingDog Services PMI",
+   "consensus": "",
+   "prior": "51.4",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:5cb1bfc0-ebe0-4063-a7dc-c7efe867fd5d",
+   "date": "2027-01-06",
+   "time_utc": "05:00",
+   "region": "IN",
+   "event": "HSBC Composite PMI",
+   "consensus": "",
+   "prior": "58.2",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:243e6148-9a53-45cf-95c6-a6bf81554fe9",
+   "date": "2027-01-06",
+   "time_utc": "05:00",
+   "region": "IN",
+   "event": "HSBC Services PMI",
+   "consensus": "",
+   "prior": "57.6",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:bd86b1f0-ffce-45ee-8737-d1fb30012d8e",
+   "date": "2027-01-06",
+   "time_utc": "08:15",
+   "region": "ES",
+   "event": "HCOB Services PMI",
+   "consensus": "",
+   "prior": "51.5",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:7a4ef25c-dec4-4c44-a9a4-de0168976a4d",
+   "date": "2027-01-06",
+   "time_utc": "08:55",
+   "region": "DE",
+   "event": "HCOB Composite PMI",
+   "consensus": "",
+   "prior": "53.1",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:fc1489bb-41f5-455f-95f3-38d2aea119fa",
+   "date": "2027-01-06",
+   "time_utc": "08:55",
+   "region": "DE",
+   "event": "HCOB Services PMI",
+   "consensus": "",
+   "prior": "52.3",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:1adec18b-e6ae-46f9-89f5-9d4eb83be8b5",
+   "date": "2027-01-06",
+   "time_utc": "09:00",
+   "region": "EZ",
+   "event": "HCOB Composite PMI",
+   "consensus": "",
+   "prior": "51.3",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:70708fbc-7b97-4027-b71d-87803f72a46b",
+   "date": "2027-01-06",
+   "time_utc": "10:00",
+   "region": "EZ",
+   "event": "Core Harmonized Index of Consumer Prices (MoM)",
+   "consensus": "",
+   "prior": "\u22120.7%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:e5267de7-5c7f-4217-9134-e09c04ce3218",
+   "date": "2027-01-06",
+   "time_utc": "10:00",
+   "region": "EZ",
+   "event": "Core Harmonized Index of Consumer Prices (YoY)",
+   "consensus": "",
+   "prior": "2.4%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:96a88e3f-37bf-4e72-bf8b-7a0b2fa2a510",
+   "date": "2027-01-06",
+   "time_utc": "10:00",
+   "region": "EZ",
+   "event": "Harmonized Index of Consumer Prices (MoM)",
+   "consensus": "",
+   "prior": "\u22120.6%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:10d0bad0-e95e-423c-9368-281899409be6",
+   "date": "2027-01-06",
+   "time_utc": "10:00",
+   "region": "EZ",
+   "event": "Harmonized Index of Consumer Prices (YoY)",
+   "consensus": "",
+   "prior": "3.7%",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:124d9773-9579-4afa-8bc1-0ebf0e48c525",
+   "date": "2027-01-06",
+   "time_utc": "13:15",
+   "region": "US",
+   "event": "ADP Employment Change",
+   "consensus": "45.0",
+   "prior": "76.0",
+   "importance": "high"
+  },
+  {
+   "id": "fxs:48002cb4-4d76-4408-a455-75c9a138e04d",
+   "date": "2027-01-06",
+   "time_utc": "13:30",
+   "region": "US",
+   "event": "Fed's Barkin speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:693858c9-a05e-4208-8353-a6b7ead42782",
+   "date": "2027-01-06",
+   "time_utc": "14:45",
+   "region": "US",
+   "event": "S&P Global Composite PMI",
+   "consensus": "",
+   "prior": "51.3",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:80d49a52-6a74-4a5a-a0c5-45c456f52274",
+   "date": "2027-01-06",
+   "time_utc": "18:00",
+   "region": "US",
+   "event": "Fed's Daly speech",
+   "consensus": "",
+   "prior": "",
+   "importance": "medium"
+  },
+  {
+   "id": "fxs:336a5856-bcae-477d-aeb2-9f028c9d6047",
+   "date": "2027-01-06",
+   "time_utc": "23:30",
+   "region": "JP",
+   "event": "Labor Cash Earnings (YoY)",
+   "consensus": "",
+   "prior": "3.6%",
+   "importance": "medium"
+  }
+ ]
+}
