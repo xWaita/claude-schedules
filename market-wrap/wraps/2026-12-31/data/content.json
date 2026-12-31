@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-31",
+  "edition": "weekday",
+  "headline": "Iran strike talk and a copper tariff drive the 10-year to 5.20% as Wall Street ends 2026 lower",
+  "dek": "The S&P 500 fell 0.90% on the final session, with 88% of its members lower, after reports that Trump is weighing new Iran strikes lifted crude more than 5% and Treasury yields jumped 14–16bp. A surprise 15% tariff on refined copper sent Comex copper up 10.92%; the S&P still finished 2026 up 6.1%.",
+  "takeaways": [
+    "<b>US 10Y +14.4bp to 5.20%</b>: the first year-end close above 5% since 2001 (CNBC). Oil-driven inflation worry and hawkish Fed minutes drove the sell-off in thin holiday trade; the 5Y rose 16.1bp and MOVE jumped 13.15%.",
+    "<b>Copper +10.92% to $6.026</b>: Trump signed a 15% tariff on imported refined copper from 1 January, rising to 30% in 2028. Comex rose as much as 18% intraday; Freeport-McMoRan gained 12.5%.",
+    "<b>WTI +5.61%, Brent (March) +7.1% like-for-like</b>: the NYT and Axios reported the White House is weighing major new strikes on Iran, with no decision yet. The move overrode Tuesday's 5.0m-barrel crude build. Brent ends 2026 up about 48%, its biggest annual gain since 2021.",
+    "<b>S&amp;P 500 −0.90%, Nasdaq 100 −1.05%</b>: industrials and tech led losses and airlines sank (JetBlue −13.1%). The S&amp;P's 2026 gain of 6.1% is its weakest since 2022, and it fell in each of the last four months.",
+    "<b>DXY +0.43% to 107.46</b>: the highest since March 2025 and the dollar's best year since 2015. EUR/USD fell 0.84% to 1.0540, a 22-month low, and USD/JPY held 162.75 with Japan on holiday."
+  ],
+  "sections": [
+    {
+      "id": "equities",
+      "title": "Equities",
+      "body_html": "<p>Wall Street ended 2026 on a broad sell-off: about 88% of S&amp;P 500 members fell (AP). The S&amp;P 500 lost 0.90%, the Nasdaq 100 1.05% and the Russell 2000 0.90%. Oil's jump on Iran strike reports and the 10-year's move to 5.20% drove it; industrials and technology led the losses and financials held up best (Motley Fool). Chipmakers stayed heavy ahead of the US chip export law, which takes effect on 2 January (Nvidia −1.3%, Micron −2.6%).</p><p>The tape split along the day's two shocks. Copper producers rallied on the tariff (Freeport-McMoRan +12.5%, Southern Copper +4.5%) while fuel users fell (JetBlue −13.1%, Frontier −10.3%). Regional banks (KRE) and homebuilders (ITB) sat at multi-month lows as yields rose (CNBC). After the bell, the White House announced a 35% tariff on Canadian cars and parts; Ford, GM and Stellantis fell in late trade (NBC).</p><p>Full year (AP): S&amp;P 500 +6.1%, Dow +3.0%, Nasdaq Composite +5.4%, Russell 2000 +5.6%. The S&amp;P fell in each of September to December, the first four-month losing streak to end a year since 1941 (NBC). Energy was the best sector at about +40%. The SOX ended the year about +31% despite falling nearly 27% in Q4, and Nvidia lost about 28% for the year (Reuters via Archyde, single source).</p><p>Europe outperformed the US for a second year: the STOXX 600 rose 0.10% on the day and 11.79% in 2026, its fourth straight annual gain, while Germany and Italy were closed. In Asia, Tokyo and Seoul were shut. The Hang Seng rose 0.2% in a half-day session and Shanghai rose 0.8%. China closed a weak year: the CSI 300 lost nearly 14% and the Hang Seng more than 11%. India's Sensex rose 0.86%, led by metals and autos (Kotak; the page was not opened). Hang Seng, Shanghai and Sensex rows on the dashboard show 30 December closes; the 31 December closes are listed below.</p>",
+      "extra_rows": [
+        {"label": "Nasdaq Composite", "value": "24,493.17", "change": "−1.0%", "direction": "down", "note": "+5.4% in 2026 (AP); NBC gives +5.3%"},
+        {"label": "S&P 500, 2026", "change": "+6.1% YTD", "direction": "up", "note": "AP; weakest year since 2022"},
+        {"label": "Dow Jones, 2026", "change": "+3.0% YTD", "direction": "up", "note": "AP"},
+        {"label": "Russell 2000, 2026", "change": "+5.6% YTD", "direction": "up", "note": "AP"},
+        {"label": "Freeport-McMoRan", "change": "+12.5%", "direction": "up", "note": "refined-copper tariff"},
+        {"label": "JetBlue", "change": "−13.1%", "direction": "down", "note": "oil jump"},
+        {"label": "Nvidia", "change": "−1.3%", "direction": "down", "note": "about −28% in 2026 (single source)"},
+        {"label": "Hang Seng (31 Dec)", "value": "22,773.48", "change": "+0.2%", "direction": "up", "note": "half-day session"},
+        {"label": "Shanghai Composite (31 Dec)", "value": "3,610.97", "change": "+0.8%", "direction": "up", "note": "AP"},
+        {"label": "Sensex (31 Dec)", "value": "82,249.19", "change": "+0.86%", "direction": "up", "note": "metals, autos lead (Kotak)"}
+      ]
+    },
+    {
+      "id": "rates",
+      "title": "Rates",
+      "body_html": "<p>Treasuries sold off across the curve. The 10-year rose 14.4bp to 5.20%, its first year-end close above 5% since 2001, and the 5-year rose 16.1bp to 5.031% (CNBC). The 2-year rose more than 14bp to 4.983%, so 2s10s held near 22bp: a parallel shift. The 20-year reached 5.62%, 9bp below its 7 October high (Wolf Street). The trigger was oil's jump on the NYT report that the White House is weighing renewed strikes on Iran. Thin holiday trade, Tuesday's hawkish minutes, which showed almost all officials expecting further hikes, and worry about deficits and AI-related issuance amplified it.</p><p>Futures price about 85% for a 25bp hike to 4.25–4.50% at the 26–27 January FOMC (secondary sources; CNBC cites 87%), and about 60% for hikes at both January and March (Euronews). Initial claims were 188k against a 190k Reuters poll, but cyberattacks limited filings in about 15 states, which muddies the read. Continuing claims fell to 1.637m, the lowest since February 2023.</p><p>Abroad, the 10-year gilt hit 5.155%, a three-week high, on the same oil-led inflation worry. Bund markets were closed (10-year 3.29%). The JGB 10-year closed 2026 at 2.775% on 30 December, up more than 70bp on the year and the highest year-end since 1995.</p>",
+      "extra_rows": [
+        {"label": "UST 2Y", "value": "4.983%", "change": "+14bp", "direction": "up", "note": "CNBC: up more than 14bp"},
+        {"label": "UST 20Y", "value": "5.62%", "change": "+12bp", "direction": "up", "note": "Oct 7 high 5.71% (Wolf Street)"},
+        {"label": "UK Gilt 10Y", "value": "5.155%", "direction": "up", "note": "three-week high, intraday (Euronews)"},
+        {"label": "German Bund 10Y", "value": "3.29%", "direction": "flat", "note": "market closed 31 Dec"},
+        {"label": "JGB 10Y", "value": "2.775%", "note": "30 Dec close; Japan shut; +70bp+ in 2026"},
+        {"label": "Fed Jan hike odds", "value": "≈85%", "note": "+25bp to 4.25–4.50%; CNBC cites 87%"}
+      ]
+    },
+    {
+      "id": "fx",
+      "title": "FX",
+      "body_html": "<p>The dollar closed its best year since 2015. The DXY rose 0.43% to 107.46 and touched 107.47, the highest since March 2025, on the jump in yields and expectations of fewer ECB than Fed hikes in 2027. EUR/USD fell 0.84% to 1.0540, a 22-month low. GBP/USD fell 0.43% and AUD/USD 0.27%; no currency-specific driver was reported for either.</p><p>USD/JPY rose 0.23% to 162.75 with Tokyo on holiday. An oil shock hurts Japan's terms of trade, and thin New Year trade keeps intervention risk live. A jump to 162.05 on 30 December drew unconfirmed talk of official buying, and some strategists see action only above 164. USD/CNY was flat at 6.6543.</p>",
+      "extra_rows": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities",
+      "body_html": "<p><b>Copper</b> rose 10.92% to $6.026/lb, its biggest one-day gain since July 2025, after Trump signed a 15% tariff on imported refined copper from 1 January, rising to 30% from 2028 (White House, NBC). Comex rose as much as 18% overnight. LME three-month copper rose as much as 8% to $12,962/t before paring, so the Comex premium over London widened. ING's Ewa Manthey noted that large US inventories can limit import demand, so US prices need not rise the full 15%.</p><p><b>Oil</b> jumped on Axios and NYT reports that Trump met his security team on 30 December about renewed major strikes on Iran; no decision has been made. Iran claims seven tankers caught fire after hitting mines in Hormuz (unverified). WTI February settled at $80.87, up 5.9%. Brent's February contract expired on 30 December. The dashboard's Brent row has rolled to March, so its +3.71% compares two contracts: like-for-like, March settled at $90.33, up 7.1% (single source for the base). The 5.0m-barrel US crude build reported on Wednesday was ignored. For 2026, Brent rose about 48% and WTI about 41% on settles, the biggest annual gains since 2021; analysts polled still see a 2027 Brent average of $82.33 and a surplus of about 2.5m b/d.</p><p><b>Gold</b> rose 1.56% to $3,588.90 despite higher yields and a firmer dollar, but ends 2026 down 17.33%, its biggest annual fall since 2013 (Kitco). <b>Silver</b> rose 5.63%; no source gives a specific cause. <b>Natural gas</b> fell 1.86% to $2.697 on record output, mild forecasts into early January and a smaller-than-normal 79 bcf storage draw (Reuters).</p>",
+      "extra_rows": [
+        {"label": "Brent March, like-for-like", "value": "$90.33", "change": "+7.1%", "direction": "up", "note": "settle; dashboard 1D spans the Feb→Mar roll"},
+        {"label": "WTI February settle", "value": "$80.87", "change": "+5.9%", "direction": "up", "note": "settle vs dashboard last trade"},
+        {"label": "LME copper 3M (intraday high)", "value": "$12,962/t", "change": "+8%", "direction": "up", "note": "highest since Nov 13; pared later"},
+        {"label": "US gas storage", "value": "−79 bcf", "note": "week to Dec 25; 5-yr avg −112 bcf"}
+      ]
+    },
+    {
+      "id": "crypto",
+      "title": "Crypto",
+      "body_html": "<p>Bitcoin was near flat at $49,505 (−0.18%) after a round trip. It topped $51,000 early in the day on progress toward quantum-safe upgrades: Bitcoin developers moved the Waystone proposal toward rough consensus, and Vitalik Buterin outlined a path to quantum-safe Ethereum signatures (CoinDesk). It then fell back below $50,000 as the 10-year jumped. ETH rose 1.63% to $1,604 after touching $1,645, and privacy coins led: DASH rose more than 20% and ZEC traded near $1,000. Total crypto market value fell 1.44% to $1.83tn.</p><p>Spot bitcoin ETFs took in $53.1m on 30 December but lost $7.33bn in 2026 through that day (SoSoValue), their first negative year. Bitcoin ends 2026 down 43.43%, from a high above $97,000 on 14 January. On security, five US agencies, including the NSA and NIST, named at-risk cryptography such as ECDSA P-256 and Ed25519, citing AI-assisted cryptanalysis. Coinbase put its 25 December Solana deposit-bug loss at $87.5m of corporate funds. The GENIUS Act stablecoin regime takes effect on 18 January.</p>",
+      "extra_rows": [
+        {"label": "US spot BTC ETF flows (30 Dec)", "change": "+$53.1m", "direction": "up", "note": "FBTC +$56.7m, IBIT −$8.7m"},
+        {"label": "US spot BTC ETF flows, 2026", "change": "−$7.33bn YTD", "direction": "down", "note": "through Dec 30; first negative year (SoSoValue)"},
+        {"label": "BTC 24h liquidations", "value": "$409.0m", "note": "shorts $337.9m; pre-selloff, CoinGlass"}
+      ]
+    },
+    {
+      "id": "vol-credit",
+      "title": "Volatility & credit",
+      "body_html": "<p>Rate volatility led. MOVE jumped 13.15% to 100.29 as yields spiked, while the VIX rose 5.17% to 17.69. Credit ETFs tracked duration: LQD fell 1.07% and HYG 0.66%. The latest ICE BofA spreads are for 30 December: IG OAS 96bp (flat) and HY OAS 356bp (+5bp); figures for 31 December are not yet published.</p>",
+      "extra_rows": [
+        {"label": "US IG OAS", "value": "96bp", "change": "0bp", "direction": "flat", "note": "30 Dec, ICE BofA via FRED"},
+        {"label": "US HY OAS", "value": "356bp", "change": "+5bp", "direction": "up", "note": "30 Dec, ICE BofA via FRED"}
+      ]
+    }
+  ],
+  "events": [
+    {"title": "White House weighs new strikes on Iran", "impact": "high", "body_html": "<p>The NYT and Axios reported that Trump met his security team on 30 December about renewed major strikes on Iran; no decision has been made, and Tehran says it is ready to respond. Iran claims seven tankers hit mines in Hormuz (unverified). Crude jumped 6–7% and pulled Treasury yields and the dollar higher: the risk premium is back.</p>"},
+    {"title": "US imposes a 15% tariff on refined copper", "impact": "high", "body_html": "<p>A proclamation signed on 30 December puts a 15% tariff on imported refined copper and alloys from 1 January, rising to 30% from 2028. Comex copper rose 10.92% and its premium over LME widened. Miners rallied, but ING warns large US inventories can blunt the pass-through.</p>"},
+    {"title": "10-year Treasury ends a year above 5% for the first time since 2001", "impact": "high", "body_html": "<p>Yields rose 14–16bp across the curve in thin trade as the oil spike added to Tuesday's hawkish minutes. It keeps a January hike priced near 85% and leaves rate-sensitive stocks at multi-month lows.</p>"},
+    {"title": "35% US tariff on Canadian cars and parts", "impact": "medium", "body_html": "<p>Announced after the close (NBC); Ford, GM and Stellantis fell in late trade. It adds an auto-sector and CAD risk to Monday's open.</p>"},
+    {"title": "Jobless claims 188k, distorted by cyberattacks", "impact": "low", "body_html": "<p>Initial claims were 188k against a 190k poll; continuing claims fell to 1.637m, the lowest since February 2023. Cyberattacks limited filings in about 15 states, so the labour signal waits for payrolls on 8 January.</p>"}
+  ],
+  "calendar_include": [
+    "fxs:01ee7c7e-2e50-40b8-ba5a-52e00f999f98",
+    "fxs:6acaa0c9-2418-4f73-968e-c6237bfd449c",
+    "fxs:2944034f-2d4e-45e5-99c3-d5ccef9badbf",
+    "fxs:48002cb4-4d76-4408-a455-75c9a138e04d",
+    "fxs:80d49a52-6a74-4a5a-a0c5-45c456f52274",
+    "fxs:47c0be33-c14f-4340-b42a-a1be6302ca95",
+    "fxs:8248d600-9194-465f-aa1f-3a66e7ff1751",
+    "fxs:e8abc21c-06b7-4bb6-b0e5-98914a5df8c4"
+  ],
+  "calendar": [
+    {"date": "2027-01-01", "time_utc": "", "region": "US", "event": "New Year's Day: markets closed in US, UK, Japan, China, Hong Kong, Australia", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2027-01-01", "time_utc": "", "region": "US", "event": "15% tariff on imported refined copper takes effect", "consensus": "", "prior": "", "importance": "high"},
+    {"date": "2027-01-02", "time_utc": "", "region": "US", "event": "Chip export law takes effect (Saturday; one AP-cited report says 1 Jan)", "consensus": "", "prior": "", "importance": "high"},
+    {"date": "2027-01-02", "time_utc": "", "region": "US", "event": "Tesla Q4 deliveries (date unconfirmed); company-compiled consensus, vehicles", "consensus": "481,871", "prior": "418,227", "importance": "medium"},
+    {"date": "2027-01-03", "time_utc": "17:00", "region": "US", "event": "120th Congress convenes; House Speaker vote", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2027-01-04", "time_utc": "", "region": "CN", "event": "China and Hong Kong markets reopen; Tokyo reopening expected (unconfirmed)", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2027-01-05", "time_utc": "18:00", "region": "US", "event": "CES: AMD press conference (Intel keynote 23:00 UTC)", "consensus": "", "prior": "", "importance": "medium"},
+    {"date": "2027-01-06", "time_utc": "", "region": "US", "event": "Constellation Brands earnings, after close", "consensus": "$2.72–2.74", "prior": "$3.06", "importance": "medium"},
+    {"date": "2027-01-06", "time_utc": "", "region": "UK", "event": "Next plc trading update", "consensus": "", "prior": "", "importance": "low"},
+    {"date": "2027-01-06", "time_utc": "", "region": "US", "event": "Hyperliquid (HYPE) token unlock, ~9.92m tokens (~$624–669m)", "consensus": "", "prior": "", "importance": "medium"}
+  ],
+  "outlook": {
+    "horizon": "Week of 4 Jan",
+    "summary_html": "<p>The first week of 2027 turns on three events that feed each other. The <b>Iran strike decision</b> sets oil, and oil now sets Treasury yields: a strike that lifts Brent toward $95 would push the 10-year further above 5.20% and harden <b>January hike pricing</b> before ISM (5 Jan), ISM services (7 Jan) and payrolls (8 Jan, consensus +67k to +80k). The <b>chip export law</b> takes effect on Saturday 2 January, and China's reply is likely by Monday's reopening. A measured first step is the advisers' base case, but rare-earth curbs would hit semis and the KOSPI just as higher yields weigh on valuations. The skew is toward higher yields, a firmer dollar and weaker equities; the main relief path is a quiet Iran weekend that lets crude give back its premium.</p>",
+    "net": [
+      {"key": "BRENT", "lean": "up", "event": "iran-oil", "level": "$86", "why": "Pre-report settle area; holding above keeps the strike premium in"},
+      {"key": "US10Y", "lean": "up", "event": "jan-hike-data", "level": "5.21%", "why": "Wednesday's intraday high; the 20-year's October high is 5.71%"},
+      {"key": "DXY", "lean": "up", "event": "jan-hike-data", "level": "107.47", "why": "Highest since March 2025; a break opens 108"},
+      {"key": "NDX", "lean": "down", "event": "chip-curbs", "level": "27,000", "why": "Round number below Wednesday's 27,264 close"},
+      {"key": "KOSPI", "lean": "down", "event": "chip-curbs", "level": "5,100", "why": "Round number; Samsung prelims due early January"},
+      {"key": "GOLD", "lean": "two-way", "event": "iran-oil", "level": "$3,600", "why": "Round number; haven bid against higher real yields"},
+      {"key": "USDJPY", "lean": "up", "event": "jan-hike-data", "level": "164.00", "why": "Where strategists see MoF intervention"},
+      {"key": "COPPER", "lean": "two-way", "event": "chip-curbs", "level": "$6.00", "why": "Round number; tariff live 1 Jan, profit-taking risk"}
+    ],
+    "events": [
+      {
+        "id": "iran-oil",
+        "title": "US Iran strike decision vs a building oil glut",
+        "when": "ongoing",
+        "time_utc": "",
+        "resolves": "A White House decision on strikes, or a verified Gulf supply loss",
+        "why": "Crude jumped 6–7% on the reports alone, and oil is now driving Treasury yields.",
+        "scenarios": [
+          {"id": "premium-returns", "name": "US strikes or a supply hit keep the risk premium in", "probability": "50%", "body_html": "<p>Strikes are ordered or a Gulf loading or pipeline outage is verified. Brent March holds above $88; confirmed by an official announcement or by tanker-tracking data.</p>"},
+          {"id": "truce-hopes-hold", "name": "No strikes; flows hold and Brent drifts lower", "probability": "42%", "body_html": "<p>The decision drags on with no new supply loss, and the glut narrative returns. Brent slips back toward $85; confirmed by steady Hormuz transits and another US stock build.</p>"},
+          {"id": "deal-confirmed", "name": "De-escalation confirmed; crude breaks lower", "probability": "8%", "body_html": "<p>Washington rules out strikes or talks resume. Brent falls below $82; confirmed by official statements from both sides.</p>"}
+        ],
+        "assets": [
+          {"key": "BRENT", "moves": {"premium-returns": {"dir": "up", "target": "$92–98"}, "truce-hopes-hold": {"dir": "down", "target": "$84–88"}, "deal-confirmed": {"dir": "down", "target": "<$82"}}},
+          {"key": "WTI", "moves": {"premium-returns": {"dir": "up", "target": "$83–88"}, "truce-hopes-hold": {"dir": "down", "target": "$75–79"}, "deal-confirmed": {"dir": "down", "target": "<$74"}}},
+          {"key": "US10Y", "moves": {"premium-returns": {"dir": "up", "target": "5.25–5.35%"}, "truce-hopes-hold": {"dir": "down", "target": "5.05–5.15%"}, "deal-confirmed": {"dir": "down", "target": "<5.05%"}}},
+          {"key": "GOLD", "moves": {"premium-returns": {"dir": "up"}, "truce-hopes-hold": {"dir": "flat"}, "deal-confirmed": {"dir": "down"}}}
+        ]
+      },
+      {
+        "id": "jan-hike-data",
+        "title": "First 2027 US data vs ≈85% January hike pricing",
+        "when": "2027-01-08",
+        "time_utc": "13:30",
+        "resolves": "",
+        "why": "ISM, JOLTS, ISM services and payrolls arrive with a January hike almost fully priced and the 10-year at 5.20%.",
+        "scenarios": [
+          {"id": "hike-holds", "name": "Data steady; January hike stays ≈85%", "probability": "52%", "body_html": "<p>Payrolls land near the +67k to +80k consensus and ISM holds about 55. The front end stays pinned; confirmed by the 2-year holding near 5%.</p>"},
+          {"id": "data-soft", "name": "Data soften; January odds fall", "probability": "26%", "body_html": "<p>Payrolls miss sharply or unemployment jumps above 4.1%. January odds drop below 70%; confirmed by a 2-year rally of 10bp or more.</p>"},
+          {"id": "hot-prices", "name": "Hot prices paid revives 50bp talk", "probability": "22%", "body_html": "<p>ISM prices paid tops the 69.5 consensus as oil feeds through. Talk of a 50bp move surfaces; confirmed by March hike odds rising above 80%.</p>"}
+        ],
+        "assets": [
+          {"key": "US10Y", "moves": {"hike-holds": {"dir": "flat", "target": "5.10–5.25%"}, "data-soft": {"dir": "down", "target": "<5.05%"}, "hot-prices": {"dir": "up", "target": "5.30%+"}}},
+          {"key": "DXY", "moves": {"hike-holds": {"dir": "up", "target": "107–108"}, "data-soft": {"dir": "down", "target": "<106.5"}, "hot-prices": {"dir": "up", "target": "108+"}}},
+          {"key": "SPX", "moves": {"hike-holds": {"dir": "flat"}, "data-soft": {"dir": "up"}, "hot-prices": {"dir": "down", "target": "<7,150"}}},
+          {"key": "USDJPY", "moves": {"hike-holds": {"dir": "up"}, "data-soft": {"dir": "down", "target": "<160"}, "hot-prices": {"dir": "up", "target": "164 (MoF line)"}}}
+        ]
+      },
+      {
+        "id": "chip-curbs",
+        "title": "Chip export law and China's response",
+        "when": "2027-01-02",
+        "time_utc": "",
+        "resolves": "",
+        "why": "The law takes effect on Saturday, and China's suspended rare-earth controls lapse on 10 January.",
+        "scenarios": [
+          {"id": "measured-response", "name": "Law takes effect; China answers with measured steps", "probability": "55%", "body_html": "<p>Beijing issues an early-warning or entity-list step and holds harsher tools in reserve, as its advisers expect. Confirmed by a MOFCOM statement without new export curbs.</p>"},
+          {"id": "rare-earth-retaliation", "name": "China curbs rare-earth exports", "probability": "30%", "body_html": "<p>China lets the rare-earth pause lapse or widens the curbs. Confirmed by a MOFCOM notice before or on 10 January.</p>"},
+          {"id": "selloff-fades", "name": "China holds fire under the truce; chips recover", "probability": "15%", "body_html": "<p>No response through the week, and semis rebound from Q4's 27% drawdown. Confirmed by the SOX outperforming the S&amp;P 500.</p>"}
+        ],
+        "assets": [
+          {"key": "NDX", "moves": {"measured-response": {"dir": "flat"}, "rare-earth-retaliation": {"dir": "down", "target": "<26,500"}, "selloff-fades": {"dir": "up", "target": "27,800+"}}},
+          {"key": "KOSPI", "moves": {"measured-response": {"dir": "flat"}, "rare-earth-retaliation": {"dir": "down", "target": "<5,000"}, "selloff-fades": {"dir": "up", "target": "5,300+"}}},
+          {"key": "USDCNY", "moves": {"measured-response": {"dir": "flat"}, "rare-earth-retaliation": {"dir": "up"}, "selloff-fades": {"dir": "down"}}},
+          {"label": "Nvidia", "moves": {"measured-response": {"dir": "flat"}, "rare-earth-retaliation": {"dir": "down"}, "selloff-fades": {"dir": "up"}}}
+        ]
+      }
+    ],
+    "calls": [
+      {"id": "20261231-1", "text": "Brent holds $86 through the first week of 2027", "horizon": "week", "check": "BRENT >= 86 on 2027-01-08", "event": "iran-oil"},
+      {"id": "20261231-2", "text": "The US 10Y ends the first week of 2027 at or above 5.10%", "horizon": "week", "check": "US10Y >= 5.10 on 2027-01-08", "event": "jan-hike-data"},
+      {"id": "20261231-3", "text": "The DXY ends the first week of 2027 at or above 107.00", "horizon": "week", "check": "DXY >= 107 on 2027-01-08", "event": "jan-hike-data"},
+      {"id": "20261231-4", "text": "The S&P 500 ends the first week of 2027 below 7,350", "horizon": "week", "check": "SPX < 7350 on 2027-01-08", "event": "chip-curbs"},
+      {"id": "20261231-5", "text": "Copper holds $5.70 through the first week of 2027", "horizon": "week", "check": "COPPER >= 5.70 on 2027-01-08"}
+    ]
+  },
+  "scorecard": {
+    "wrap_date": "2026-12-30",
+    "items": [
+      {"id": "20261230-1", "text": "The S&P 500 ends 2026 below 7,350", "result": "hit", "note": "Closed 7,265.61, −0.90%"},
+      {"id": "20261230-2", "text": "USD/JPY holds 162.00 through the first week of 2027", "result": "pending", "note": "162.75 now; resolves 8 Jan", "horizon": "week", "check": "USDJPY >= 162 on 2027-01-08"},
+      {"id": "20261230-3", "text": "Brent ends the first week of 2027 below $86", "result": "pending", "note": "90.26 now after the Iran jump; resolves 8 Jan", "horizon": "week", "check": "BRENT < 86 on 2027-01-08"},
+      {"id": "20261230-4", "text": "Gold ends the first week of 2027 below $3,600", "result": "pending", "note": "3,588.90 now; resolves 8 Jan", "horizon": "week", "check": "GOLD < 3600 on 2027-01-08"},
+      {"id": "20261230-5", "text": "The KOSPI ends the first week of 2027 below 5,300", "result": "pending", "note": "5,177.80 (30 Dec); resolves 8 Jan", "horizon": "week", "check": "KOSPI < 5300 on 2027-01-08"},
+      {"id": "20261229-1", "text": "The DXY ends the year at or above 106.50", "result": "hit", "note": "Closed 107.46"},
+      {"id": "20261229-2", "text": "Gold ends the year below $3,600", "result": "hit", "note": "Closed 3,588.90"},
+      {"id": "20261229-3", "text": "Brent (March) ends the year below $89", "result": "miss", "note": "Closed 90.26; March settled $90.33"},
+      {"id": "20261229-5", "text": "EUR/USD ends the year below 1.0700", "result": "hit", "note": "Closed 1.0540"},
+      {"id": "20261228-1", "text": "USD/JPY ends the year at or above 162.00", "result": "hit", "note": "Closed 162.75"},
+      {"id": "20261228-2", "text": "Natural gas ends the year below $3.00", "result": "hit", "note": "Closed 2.697"},
+      {"id": "20261228-3", "text": "The S&P 500 ends the year at or above 7,350", "result": "miss", "note": "Closed 7,265.61"},
+      {"id": "20261228-4", "text": "Gold ends the year below $3,650", "result": "hit", "note": "Closed 3,588.90"},
+      {"id": "20261228-5", "text": "Brent ends the year at or above $86", "result": "hit", "note": "Closed 90.26"},
+      {"id": "20261227-1", "text": "The Nasdaq 100 ends the year below 28,000", "result": "hit", "note": "Closed 27,264.36"},
+      {"id": "20261227-2", "text": "USD/CNY ends the year at or above 6.67", "result": "miss", "note": "Closed 6.6543"},
+      {"id": "20261227-3", "text": "WTI ends the year below $82", "result": "hit", "note": "Closed 80.64"},
+      {"id": "20261227-4", "text": "Bitcoin ends the year below $52,000", "result": "hit", "note": "49,505.31 at run time"},
+      {"id": "20261225-1", "text": "The Nasdaq 100 ends the year below 28,300", "result": "hit", "note": "Closed 27,264.36"},
+      {"id": "20261225-2", "text": "Brent ends the year at or above $88", "result": "hit", "note": "Closed 90.26"},
+      {"id": "20261225-3", "text": "USD/JPY ends the year at or above 160.50", "result": "hit", "note": "Closed 162.75"},
+      {"id": "20261225-4", "text": "Bitcoin ends the year at or above $48,000", "result": "hit", "note": "49,505.31 at run time"},
+      {"id": "20261224-1", "text": "The S&P 500 ends the year at or above 7,400", "result": "miss", "note": "Closed 7,265.61"},
+      {"id": "20261224-2", "text": "The VIX ends the year below 17", "result": "miss", "note": "Closed 17.69"},
+      {"id": "20261224-3", "text": "Bitcoin holds $45,000 through year-end", "result": "hit", "note": "49,505.31 at run time"},
+      {"id": "20261224-4", "text": "WTI ends the year below $84", "result": "hit", "note": "Closed 80.64"},
+      {"id": "20261224-5", "text": "Gold ends the year below $3,750", "result": "hit", "note": "Closed 3,588.90"},
+      {"id": "20261223-1", "text": "Brent holds $85 through year-end", "result": "hit", "note": "Closed 90.26"},
+      {"id": "20261223-2", "text": "The Nasdaq 100 ends the year above 27,500", "result": "miss", "note": "Closed 27,264.36"},
+      {"id": "20261223-3", "text": "The S&P 500 ends the year at or above 7,300", "result": "miss", "note": "Closed 7,265.61"},
+      {"id": "20261223-4", "text": "The US 10Y ends the year at or above 5.00%", "result": "hit", "note": "Closed 5.20%"},
+      {"id": "20261223-5", "text": "USD/JPY ends the year below 162.50", "result": "miss", "note": "Closed 162.75"}
+    ]
+  },
+  "sources": [
+    {"title": "Treasury yields jump on Iran war worries", "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html", "publisher": "CNBC", "date": "2026-12-31"},
+    {"title": "Long-term Treasury yields spike", "url": "https://wolfstreet.com/2026/12/31/long-term-treasury-yields-spike-20-year-treasury-yield-to-5-62-10-year-to-5-21-it-started-two-weeks-ago/", "publisher": "Wolf Street", "date": "2026-12-31"},
+    {"title": "Dollar hits highest since March 2025; 10-year yield climbs to 5.21%", "url": "https://unbiasedheadlines.com/article/dollar-hits-highest-level-since-march-2025-10-year-yield-climbs-to-521", "publisher": "Unbiased Headlines", "date": "2026-12-31"},
+    {"title": "Oil prices jump more than 5%", "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years", "publisher": "Euronews", "date": "2026-12-31"},
+    {"title": "Trump reportedly considering fresh wave of strikes on Iran", "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say", "publisher": "Euronews", "date": "2026-12-31"},
+    {"title": "Trump mulls new Iran strikes as more tankers hit in Hormuz", "url": "https://www.newarab.com/news/trump-mulls-new-iran-strikes-more-tankers-hit-hormuz", "publisher": "The New Arab", "date": "2026-12-31"},
+    {"title": "Japan's Nikkei completes 20% annual surge as yen tumbles", "url": "https://www.rte.ie/news/business/2026/1230/1604306-japans-nikkei-completes-20-annual-surge-as-yen-tumbles", "publisher": "RTE/Reuters", "date": "2026-12-30"},
+    {"title": "US weekly jobless claims edged up last week", "url": "https://kelo.com/2026/12/31/us-weekly-jobless-claims-edged-up-last-week/", "publisher": "Reuters via KELO", "date": "2026-12-31"},
+    {"title": "China official PMI December", "url": "https://english.news.cn/20261231/db434f18f7e940d180275fc16d507b00/c.html", "publisher": "Xinhua", "date": "2026-12-31"},
+    {"title": "Fed minutes signal rate hikes", "url": "https://www.thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes/", "publisher": "The National", "date": "2026-12-30"},
+    {"title": "ICE BofA US IG and HY OAS", "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2,BAMLC0A0CM&cosd=2026-12-18", "publisher": "FRED", "date": "2026-12-30"},
+    {"title": "Trump shocks markets with copper tariffs", "url": "https://www.aol.com/articles/trump-shocks-markets-copper-tariffs-130058000.html", "publisher": "NBC News via AOL", "date": "2026-12-31"},
+    {"title": "Copper price surges on US tariff", "url": "https://www.tradingkey.com/analysis/commodities/metal/262366097-copper-price-donald-trump-us-tariff-tradingkey", "publisher": "TradingKey", "date": "2026-12-31"},
+    {"title": "Fact sheet: protecting the American copper refining industry", "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/", "publisher": "White House", "date": "2026-12-30"},
+    {"title": "Brent settles at $90.33 and WTI at $80.87 as Iran strike fears lift oil", "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo", "publisher": "The Circuitry", "date": "2026-12-31"},
+    {"title": "US natural gas futures set to end 2026 on a low note", "url": "https://boereport.com/2026/12/31/us-natural-gas-futures-set-to-end-2026-on-a-low-note-as-oversupply-weaker-demand-weigh/", "publisher": "Reuters via BOE Report", "date": "2026-12-31"},
+    {"title": "Precious metals rally; copper surges on new import tariff", "url": "https://kitco.com/news/article/2026-12-31/precious-metals-rally-us-jobless-claims-rise-copper-surges-new-import", "publisher": "Kitco", "date": "2026-12-31"},
+    {"title": "Major US stock indexes: how they fared", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html", "publisher": "AP via Yahoo Finance", "date": "2026-12-31"},
+    {"title": "Trump copper tariffs, oil and Iran hit markets", "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217", "publisher": "NBC News", "date": "2026-12-31"},
+    {"title": "Stock market today, Dec 31", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/", "publisher": "Motley Fool", "date": "2026-12-31"},
+    {"title": "Asian markets mixed as Tokyo closes for holiday", "url": "https://www.wsls.com/business/2026/12/31/tokyo-and-some-other-asian-markets-are-closed-for-a-holiday-while-those-that-are-open-trade-mixed/", "publisher": "AP via WSLS", "date": "2026-12-31"},
+    {"title": "Wall Street indexes slide; annual gain remains", "url": "https://www.archyde.com/wall-street-indexes-slide-500-annual-gain-remains-around/", "publisher": "Archyde", "date": "2026-12-31"},
+    {"title": "Stock market today live updates", "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html", "publisher": "CNBC", "date": "2026-12-31"},
+    {"title": "European stocks mixed in final session of 2026", "url": "https://www.economies.com/markets/europe-news/european-stocks-mixed-in-final-session-of-2026-as-annual-gains-approach-12-51439", "publisher": "Economies.com", "date": "2026-12-31"},
+    {"title": "Closing bell 31 December 2026", "url": "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/", "publisher": "Kotak Neo", "date": "2026-12-31"},
+    {"title": "Bitcoin jumps above $51,000; ZEC and DASH steal the show", "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show", "publisher": "CoinDesk", "date": "2026-12-31"},
+    {"title": "NYE day massacre: bond market melts down, hitting bitcoin", "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes", "publisher": "CoinDesk", "date": "2026-12-31"},
+    {"title": "Bitcoin ETFs post first year of net outflows", "url": "https://coinmarketcap.com/academy/article/bitcoin-etfs-first-year-net-outflows-2026", "publisher": "CoinMarketCap", "date": "2026-12-31"},
+    {"title": "What happened in crypto today", "url": "https://cointelegraph.com/news/what-happened-in-crypto-today", "publisher": "Cointelegraph", "date": "2026-12-31"},
+    {"title": "Coinbase says Solana deposit bug behind $87.5m hack", "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds", "publisher": "CoinDesk", "date": "2026-12-30"},
+    {"title": "Stock market next week: outlook for Jan 4–8, 2027", "url": "https://cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html", "publisher": "CNBC", "date": "2026-12-31"},
+    {"title": "Jobs data could provide early 2027 jolt for US stocks", "url": "https://finance.yahoo.com/markets/stocks/articles/jobs-data-could-early-2027-110133448.html", "publisher": "Reuters via Yahoo Finance", "date": "2026-12-31"},
+    {"title": "China plans early-warning response to US chip law, advisers say", "url": "https://aiweekly.co/alerts/china-plans-early-warning-response-to-us-chip-law-advisers-say", "publisher": "AI Weekly/Bloomberg", "date": "2026-12-31"},
+    {"title": "Tesla Q4 2026 delivery consensus", "url": "https://driveteslacanada.ca/news/tesla-q4-2026-delivery-consensus/", "publisher": "Drive Tesla", "date": "2026-12-29"},
+    {"title": "Constellation Brands earnings 6 January 2027", "url": "https://admiralmarkets.com/analytics/traders-blog/constellation-brands-earnings-6-january-2027", "publisher": "Admiral Markets"},
+    {"title": "Week ahead 4 January 2027", "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027", "publisher": "Admiral Markets"},
+    {"title": "US Congress opens Jan 3 with Speaker vote", "url": "https://www.riotimesonline.com/us-congress-opens-jan-3-speaker-vote/", "publisher": "Rio Times"},
+    {"title": "Hyperliquid HYPE unlock January 6, 2027", "url": "https://blog.kcex.com/markets/hyperliquid-hype-unlock-january-6-2027-early-january-token-unlocks/", "publisher": "KCEX"}
+  ]
+}
